@@ -289,42 +289,10 @@
   },
   {
     "rank": 10,
-    "name": "Jake Bates",
-    "team": "DET",
-    "position": "K",
-    "position_rank": "K10",
-    "bye": "6",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11539.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "11539",
-    "fp_id": 26075,
-    "tff_rank": null,
-    "agg_rank": 10.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 11,
     "name": "Jason Sanders",
     "team": "NYJ",
     "position": "K",
-    "position_rank": "K11",
+    "position_rank": "K10",
     "bye": "13",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/5119.jpg",
     "injury_status": "",
@@ -348,8 +316,40 @@
     "sleeper_id": "5119",
     "fp_id": 17533,
     "tff_rank": null,
+    "agg_rank": 10.0,
+    "rank_change": 1
+  },
+  {
+    "rank": 11,
+    "name": "Jake Bates",
+    "team": "DET",
+    "position": "K",
+    "position_rank": "K11",
+    "bye": "6",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11539.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "11539",
+    "fp_id": 26075,
+    "tff_rank": null,
     "agg_rank": 11.0,
-    "rank_change": 0
+    "rank_change": -1
   },
   {
     "rank": 12,
@@ -600,7 +600,25 @@
       "cbs": null,
       "sleeper": null
     },
-    "news": [],
+    "news": [
+      {
+        "source": "espn",
+        "headline": "Andy Reid: Chiefs benching struggling Harrison Butker in favor of Justin Tucker",
+        "description": "Chiefs coach Andy Reid told reporters that the team is changing kickers: Justin Tucker will kick Thursday night vs. the Rams instead of Harrison Butker.",
+        "story": "",
+        "url": "https://www.espn.com/nfl/story/_/id/50634772/chiefs-benching-struggling-kicker-butker-favor-tucker",
+        "timestamp": "2026-11-29T18:23:59Z",
+        "player_names": [
+          "Harrison Butker",
+          "Justin Tucker"
+        ],
+        "player_name": "Harrison Butker",
+        "teams": [
+          "Kansas City Chiefs"
+        ],
+        "type": "HeadlineNews"
+      }
+    ],
     "sleeper_id": "4227",
     "fp_id": 16712,
     "tff_rank": null,
@@ -609,10 +627,42 @@
   },
   {
     "rank": 20,
+    "name": "Spencer Shrader",
+    "team": "IND",
+    "position": "K",
+    "position_rank": "K20",
+    "bye": "13",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12185.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "12185",
+    "fp_id": 26763,
+    "tff_rank": null,
+    "agg_rank": 20.0,
+    "rank_change": 3
+  },
+  {
+    "rank": 21,
     "name": "Matt Gay",
     "team": "LV",
     "position": "K",
-    "position_rank": "K20",
+    "position_rank": "K21",
     "bye": "13",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/6083.jpg",
     "injury_status": "",
@@ -636,40 +686,8 @@
     "sleeper_id": "6083",
     "fp_id": 18545,
     "tff_rank": null,
-    "agg_rank": 20.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 21,
-    "name": "Eddy Pineiro",
-    "team": "SF",
-    "position": "K",
-    "position_rank": "K21",
-    "bye": "8",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/5189.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "5189",
-    "fp_id": 17575,
-    "tff_rank": null,
     "agg_rank": 21.0,
-    "rank_change": 0
+    "rank_change": -1
   },
   {
     "rank": 22,
@@ -705,12 +723,12 @@
   },
   {
     "rank": 23,
-    "name": "Spencer Shrader",
-    "team": "IND",
+    "name": "Eddy Pineiro",
+    "team": "SF",
     "position": "K",
     "position_rank": "K23",
-    "bye": "13",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12185.jpg",
+    "bye": "8",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/5189.jpg",
     "injury_status": "",
     "player_status": "Active",
     "ecr": {
@@ -729,11 +747,11 @@
       "sleeper": null
     },
     "news": [],
-    "sleeper_id": "12185",
-    "fp_id": 26763,
+    "sleeper_id": "5189",
+    "fp_id": 17575,
     "tff_rank": null,
     "agg_rank": 23.0,
-    "rank_change": 0
+    "rank_change": -2
   },
   {
     "rank": 24,
@@ -961,42 +979,10 @@
   },
   {
     "rank": 31,
-    "name": "Jake Moody",
-    "team": "ATL",
-    "position": "K",
-    "position_rank": "K31",
-    "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/10937.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "10937",
-    "fp_id": 24009,
-    "tff_rank": null,
-    "agg_rank": 31.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 32,
     "name": "Andy Borregales",
     "team": "NE",
     "position": "K",
-    "position_rank": "K32",
+    "position_rank": "K31",
     "bye": "11",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12713.jpg",
     "injury_status": "",
@@ -1020,7 +1006,39 @@
     "sleeper_id": "12713",
     "fp_id": 27291,
     "tff_rank": null,
+    "agg_rank": 31.0,
+    "rank_change": 1
+  },
+  {
+    "rank": 32,
+    "name": "Jake Moody",
+    "team": "ATL",
+    "position": "K",
+    "position_rank": "K32",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/10937.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "10937",
+    "fp_id": 24009,
+    "tff_rank": null,
     "agg_rank": 32.0,
-    "rank_change": 0
+    "rank_change": -1
   }
 ]
