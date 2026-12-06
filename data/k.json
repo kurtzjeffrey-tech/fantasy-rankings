@@ -65,74 +65,10 @@
   },
   {
     "rank": 3,
-    "name": "Cam Little",
-    "team": "JAX",
-    "position": "K",
-    "position_rank": "K3",
-    "bye": "7",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11786.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "11786",
-    "fp_id": 26475,
-    "tff_rank": null,
-    "agg_rank": 3.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 4,
-    "name": "Ka'imi Fairbairn",
-    "team": "HOU",
-    "position": "K",
-    "position_rank": "K4",
-    "bye": "8",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/3451.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "3451",
-    "fp_id": 15756,
-    "tff_rank": null,
-    "agg_rank": 4.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 5,
     "name": "Jason Myers",
     "team": "SEA",
     "position": "K",
-    "position_rank": "K5",
+    "position_rank": "K3",
     "bye": "11",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/2747.jpg",
     "injury_status": "",
@@ -156,8 +92,72 @@
     "sleeper_id": "2747",
     "fp_id": 14003,
     "tff_rank": null,
+    "agg_rank": 3.0,
+    "rank_change": 2
+  },
+  {
+    "rank": 4,
+    "name": "Cam Little",
+    "team": "JAX",
+    "position": "K",
+    "position_rank": "K4",
+    "bye": "7",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11786.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "11786",
+    "fp_id": 26475,
+    "tff_rank": null,
+    "agg_rank": 4.0,
+    "rank_change": -1
+  },
+  {
+    "rank": 5,
+    "name": "Ka'imi Fairbairn",
+    "team": "HOU",
+    "position": "K",
+    "position_rank": "K5",
+    "bye": "8",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/3451.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "3451",
+    "fp_id": 15756,
+    "tff_rank": null,
     "agg_rank": 5.0,
-    "rank_change": 0
+    "rank_change": -1
   },
   {
     "rank": 6,
@@ -257,42 +257,10 @@
   },
   {
     "rank": 9,
-    "name": "Drew Stevens",
-    "team": "WAS",
-    "position": "K",
-    "position_rank": "K9",
-    "bye": "7",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13968.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "13968",
-    "fp_id": 28175,
-    "tff_rank": null,
-    "agg_rank": 9.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 10,
     "name": "Brandon Aubrey",
     "team": "DAL",
     "position": "K",
-    "position_rank": "K10",
+    "position_rank": "K9",
     "bye": "14",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11533.jpg",
     "injury_status": "",
@@ -316,8 +284,40 @@
     "sleeper_id": "11533",
     "fp_id": 26068,
     "tff_rank": null,
+    "agg_rank": 9.0,
+    "rank_change": 1
+  },
+  {
+    "rank": 10,
+    "name": "Drew Stevens",
+    "team": "WAS",
+    "position": "K",
+    "position_rank": "K10",
+    "bye": "7",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13968.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "13968",
+    "fp_id": 28175,
+    "tff_rank": null,
     "agg_rank": 10.0,
-    "rank_change": 0
+    "rank_change": -1
   },
   {
     "rank": 11,
