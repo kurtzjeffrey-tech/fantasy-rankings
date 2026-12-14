@@ -225,74 +225,10 @@
   },
   {
     "rank": 8,
-    "name": "Spencer Shrader",
-    "team": "IND",
-    "position": "K",
-    "position_rank": "K8",
-    "bye": "13",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12185.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "12185",
-    "fp_id": 26763,
-    "tff_rank": null,
-    "agg_rank": 8.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 9,
-    "name": "Chase McLaughlin",
-    "team": "TB",
-    "position": "K",
-    "position_rank": "K9",
-    "bye": "10",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/6650.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "6650",
-    "fp_id": 19058,
-    "tff_rank": null,
-    "agg_rank": 9.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 10,
     "name": "Jason Myers",
     "team": "SEA",
     "position": "K",
-    "position_rank": "K10",
+    "position_rank": "K8",
     "bye": "11",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/2747.jpg",
     "injury_status": "",
@@ -316,8 +252,72 @@
     "sleeper_id": "2747",
     "fp_id": 14003,
     "tff_rank": null,
+    "agg_rank": 8.0,
+    "rank_change": 2
+  },
+  {
+    "rank": 9,
+    "name": "Spencer Shrader",
+    "team": "IND",
+    "position": "K",
+    "position_rank": "K9",
+    "bye": "13",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12185.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "12185",
+    "fp_id": 26763,
+    "tff_rank": null,
+    "agg_rank": 9.0,
+    "rank_change": -1
+  },
+  {
+    "rank": 10,
+    "name": "Chase McLaughlin",
+    "team": "TB",
+    "position": "K",
+    "position_rank": "K10",
+    "bye": "10",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/6650.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "6650",
+    "fp_id": 19058,
+    "tff_rank": null,
     "agg_rank": 10.0,
-    "rank_change": 0
+    "rank_change": -1
   },
   {
     "rank": 11,
@@ -376,7 +376,29 @@
       "cbs": null,
       "sleeper": null
     },
-    "news": [],
+    "news": [
+      {
+        "source": "espn",
+        "headline": "Denver Broncos vs. New York Jets: Game Highlights",
+        "description": "Denver Broncos vs. New York Jets: Game Highlights",
+        "story": "",
+        "url": "https://www.espn.com/video/clip/_/id/50773382/game-highlights",
+        "timestamp": "2026-12-13T21:52:03Z",
+        "player_names": [
+          "Geno Smith",
+          "Bo Nix",
+          "Jonah Coleman",
+          "Courtland Sutton",
+          "Wil Lutz"
+        ],
+        "player_name": "Geno Smith",
+        "teams": [
+          "Denver Broncos",
+          "New York Jets"
+        ],
+        "type": "Media"
+      }
+    ],
     "sleeper_id": "3678",
     "fp_id": 16026,
     "tff_rank": null,
@@ -408,7 +430,30 @@
       "cbs": null,
       "sleeper": null
     },
-    "news": [],
+    "news": [
+      {
+        "source": "espn",
+        "headline": "Houston Texans vs. Washington Commanders: Game Highlight",
+        "description": "Houston Texans vs. Washington Commanders: Game Highlight",
+        "story": "",
+        "url": "https://www.espn.com/video/clip/_/id/50773590/game-highlight",
+        "timestamp": "2026-12-13T22:09:39Z",
+        "player_names": [
+          "Xavier Hutchinson",
+          "Austin Ekeler",
+          "Drew Stevens",
+          "John Bates",
+          "Nico Collins",
+          "Sonny Styles"
+        ],
+        "player_name": "Xavier Hutchinson",
+        "teams": [
+          "Washington Commanders",
+          "Houston Texans"
+        ],
+        "type": "Media"
+      }
+    ],
     "sleeper_id": "13968",
     "fp_id": 28175,
     "tff_rank": null,
@@ -449,42 +494,10 @@
   },
   {
     "rank": 15,
-    "name": "Ryan Fitzgerald",
-    "team": "CAR",
-    "position": "K",
-    "position_rank": "K15",
-    "bye": "5",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12961.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "12961",
-    "fp_id": 27261,
-    "tff_rank": null,
-    "agg_rank": 15.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 16,
     "name": "Eddy Pineiro",
     "team": "SF",
     "position": "K",
-    "position_rank": "K16",
+    "position_rank": "K15",
     "bye": "8",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/5189.jpg",
     "injury_status": "",
@@ -508,8 +521,40 @@
     "sleeper_id": "5189",
     "fp_id": 17575,
     "tff_rank": null,
+    "agg_rank": 15.0,
+    "rank_change": 1
+  },
+  {
+    "rank": 16,
+    "name": "Ryan Fitzgerald",
+    "team": "CAR",
+    "position": "K",
+    "position_rank": "K16",
+    "bye": "5",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12961.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "12961",
+    "fp_id": 27261,
+    "tff_rank": null,
     "agg_rank": 16.0,
-    "rank_change": 0
+    "rank_change": -1
   },
   {
     "rank": 17,
@@ -609,42 +654,10 @@
   },
   {
     "rank": 20,
-    "name": "Chris Boswell",
-    "team": "PIT",
-    "position": "K",
-    "position_rank": "K20",
-    "bye": "9",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/1945.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "1945",
-    "fp_id": 13029,
-    "tff_rank": null,
-    "agg_rank": 20.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 21,
     "name": "Cameron Dicker",
     "team": "LAC",
     "position": "K",
-    "position_rank": "K21",
+    "position_rank": "K20",
     "bye": "7",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8259.jpg",
     "injury_status": "",
@@ -668,8 +681,40 @@
     "sleeper_id": "8259",
     "fp_id": 23901,
     "tff_rank": null,
+    "agg_rank": 20.0,
+    "rank_change": 1
+  },
+  {
+    "rank": 21,
+    "name": "Chris Boswell",
+    "team": "PIT",
+    "position": "K",
+    "position_rank": "K21",
+    "bye": "9",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/1945.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "1945",
+    "fp_id": 13029,
+    "tff_rank": null,
     "agg_rank": 21.0,
-    "rank_change": 0
+    "rank_change": -1
   },
   {
     "rank": 22,
@@ -839,7 +884,7 @@
     "position_rank": "K27",
     "bye": "8",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11653.jpg",
-    "injury_status": "Questionable",
+    "injury_status": "",
     "player_status": "Active",
     "ecr": {
       "avg": null,
@@ -920,24 +965,7 @@
       "cbs": null,
       "sleeper": null
     },
-    "news": [
-      {
-        "source": "espn",
-        "headline": "Falcons sign K Jake Moody to 2-year extension",
-        "description": "The Falcons have signed kicker Jake Moody to a two-year extension. Moody joined the team in November.",
-        "story": "",
-        "url": "https://www.espn.com/nfl/story/_/id/50752803/falcons-sign-k-jake-moody-2-year-extension",
-        "timestamp": "2026-12-11T17:15:48Z",
-        "player_names": [
-          "Jake Moody"
-        ],
-        "player_name": "Jake Moody",
-        "teams": [
-          "Atlanta Falcons"
-        ],
-        "type": "HeadlineNews"
-      }
-    ],
+    "news": [],
     "sleeper_id": "10937",
     "fp_id": 24009,
     "tff_rank": null,
@@ -974,38 +1002,6 @@
     "fp_id": 17420,
     "tff_rank": null,
     "agg_rank": 30.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 31,
-    "name": "Harrison Butker",
-    "team": "KC",
-    "position": "K",
-    "position_rank": "K31",
-    "bye": "5",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/4227.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "4227",
-    "fp_id": 16712,
-    "tff_rank": null,
-    "agg_rank": 31.0,
     "rank_change": 0
   }
 ]
