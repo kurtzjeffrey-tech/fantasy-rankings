@@ -61,7 +61,7 @@
     "fp_id": 26763,
     "tff_rank": null,
     "agg_rank": 2.0,
-    "rank_change": 1
+    "rank_change": 0
   },
   {
     "rank": 3,
@@ -93,7 +93,7 @@
     "fp_id": 26341,
     "tff_rank": null,
     "agg_rank": 3.0,
-    "rank_change": 1
+    "rank_change": 0
   },
   {
     "rank": 4,
@@ -125,7 +125,7 @@
     "fp_id": 19760,
     "tff_rank": null,
     "agg_rank": 4.0,
-    "rank_change": -2
+    "rank_change": 0
   },
   {
     "rank": 5,
@@ -161,42 +161,10 @@
   },
   {
     "rank": 6,
-    "name": "Cam Little",
-    "team": "JAX",
-    "position": "K",
-    "position_rank": "K6",
-    "bye": "7",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11786.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "11786",
-    "fp_id": 26475,
-    "tff_rank": null,
-    "agg_rank": 6.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 7,
     "name": "Brandon Aubrey",
     "team": "DAL",
     "position": "K",
-    "position_rank": "K7",
+    "position_rank": "K6",
     "bye": "14",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11533.jpg",
     "injury_status": "",
@@ -220,8 +188,40 @@
     "sleeper_id": "11533",
     "fp_id": 26068,
     "tff_rank": null,
+    "agg_rank": 6.0,
+    "rank_change": 1
+  },
+  {
+    "rank": 7,
+    "name": "Cam Little",
+    "team": "JAX",
+    "position": "K",
+    "position_rank": "K7",
+    "bye": "7",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11786.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "11786",
+    "fp_id": 26475,
+    "tff_rank": null,
     "agg_rank": 7.0,
-    "rank_change": 0
+    "rank_change": -1
   },
   {
     "rank": 8,
@@ -263,7 +263,7 @@
     "position_rank": "K9",
     "bye": "9",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/1945.jpg",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "player_status": "Active",
     "ecr": {
       "avg": null,
@@ -417,42 +417,10 @@
   },
   {
     "rank": 14,
-    "name": "Jason Myers",
-    "team": "SEA",
-    "position": "K",
-    "position_rank": "K14",
-    "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/2747.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "2747",
-    "fp_id": 14003,
-    "tff_rank": null,
-    "agg_rank": 14.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 15,
     "name": "Wil Lutz",
     "team": "DEN",
     "position": "K",
-    "position_rank": "K15",
+    "position_rank": "K14",
     "bye": "10",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/3678.jpg",
     "injury_status": "",
@@ -476,8 +444,40 @@
     "sleeper_id": "3678",
     "fp_id": 16026,
     "tff_rank": null,
+    "agg_rank": 14.0,
+    "rank_change": 1
+  },
+  {
+    "rank": 15,
+    "name": "Jason Myers",
+    "team": "SEA",
+    "position": "K",
+    "position_rank": "K15",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/2747.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "2747",
+    "fp_id": 14003,
+    "tff_rank": null,
     "agg_rank": 15.0,
-    "rank_change": 0
+    "rank_change": -1
   },
   {
     "rank": 16,
@@ -541,7 +541,7 @@
     "fp_id": 17575,
     "tff_rank": null,
     "agg_rank": 17.0,
-    "rank_change": 1
+    "rank_change": 0
   },
   {
     "rank": 18,
@@ -573,7 +573,7 @@
     "fp_id": 26075,
     "tff_rank": null,
     "agg_rank": 18.0,
-    "rank_change": -1
+    "rank_change": 0
   },
   {
     "rank": 19,
@@ -701,46 +701,14 @@
     "fp_id": 27261,
     "tff_rank": null,
     "agg_rank": 22.0,
-    "rank_change": 1
+    "rank_change": 0
   },
   {
     "rank": 23,
-    "name": "Dominic Zvada",
-    "team": "NYG",
-    "position": "K",
-    "position_rank": "K23",
-    "bye": "8",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13833.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "13833",
-    "fp_id": 28176,
-    "tff_rank": null,
-    "agg_rank": 23.0,
-    "rank_change": -1
-  },
-  {
-    "rank": 24,
     "name": "Andre Szmyt",
     "team": "CLE",
     "position": "K",
-    "position_rank": "K24",
+    "position_rank": "K23",
     "bye": "11",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11261.jpg",
     "injury_status": "",
@@ -764,8 +732,58 @@
     "sleeper_id": "11261",
     "fp_id": 25713,
     "tff_rank": null,
+    "agg_rank": 23.0,
+    "rank_change": 1
+  },
+  {
+    "rank": 24,
+    "name": "Dominic Zvada",
+    "team": "NYG",
+    "position": "K",
+    "position_rank": "K24",
+    "bye": "8",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13833.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [
+      {
+        "source": "espn",
+        "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
+        "description": "Amid rookie Dominic Zvada's kicking struggles this season, the Giants are switching to Ben Sauls for Sunday's game against the Browns, coach John Harbaugh said.",
+        "story": "",
+        "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles",
+        "timestamp": "2026-12-16T22:04:08Z",
+        "player_names": [
+          "Ben Sauls",
+          "Dominic Zvada"
+        ],
+        "player_name": "Ben Sauls",
+        "teams": [
+          "New York Giants"
+        ],
+        "type": "HeadlineNews"
+      }
+    ],
+    "sleeper_id": "13833",
+    "fp_id": 28176,
+    "tff_rank": null,
     "agg_rank": 24.0,
-    "rank_change": 0
+    "rank_change": -1
   },
   {
     "rank": 25,
@@ -833,42 +851,10 @@
   },
   {
     "rank": 27,
-    "name": "Andy Borregales",
-    "team": "NE",
-    "position": "K",
-    "position_rank": "K27",
-    "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12713.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "12713",
-    "fp_id": 27291,
-    "tff_rank": null,
-    "agg_rank": 27.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 28,
     "name": "Riley Patterson",
     "team": "BAL",
     "position": "K",
-    "position_rank": "K28",
+    "position_rank": "K27",
     "bye": "13",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7922.jpg",
     "injury_status": "",
@@ -892,17 +878,17 @@
     "sleeper_id": "7922",
     "fp_id": 23370,
     "tff_rank": null,
-    "agg_rank": 28.0,
-    "rank_change": 0
+    "agg_rank": 27.0,
+    "rank_change": 1
   },
   {
-    "rank": 29,
-    "name": "Charlie Smyth",
-    "team": "NO",
+    "rank": 28,
+    "name": "Andy Borregales",
+    "team": "NE",
     "position": "K",
-    "position_rank": "K29",
-    "bye": "8",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11653.jpg",
+    "position_rank": "K28",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12713.jpg",
     "injury_status": "",
     "player_status": "Active",
     "ecr": {
@@ -921,18 +907,18 @@
       "sleeper": null
     },
     "news": [],
-    "sleeper_id": "11653",
-    "fp_id": 26444,
+    "sleeper_id": "12713",
+    "fp_id": 27291,
     "tff_rank": null,
-    "agg_rank": 29.0,
-    "rank_change": 0
+    "agg_rank": 28.0,
+    "rank_change": -1
   },
   {
-    "rank": 30,
+    "rank": 29,
     "name": "Jake Moody",
     "team": "ATL",
     "position": "K",
-    "position_rank": "K30",
+    "position_rank": "K29",
     "bye": "11",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/10937.jpg",
     "injury_status": "",
@@ -956,18 +942,18 @@
     "sleeper_id": "10937",
     "fp_id": 24009,
     "tff_rank": null,
-    "agg_rank": 30.0,
-    "rank_change": 0
+    "agg_rank": 29.0,
+    "rank_change": 1
   },
   {
-    "rank": 31,
-    "name": "Jake Elliott",
-    "team": "PHI",
+    "rank": 30,
+    "name": "Charlie Smyth",
+    "team": "NO",
     "position": "K",
-    "position_rank": "K31",
-    "bye": "10",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/4195.jpg",
-    "injury_status": "",
+    "position_rank": "K30",
+    "bye": "8",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11653.jpg",
+    "injury_status": "Questionable",
     "player_status": "Active",
     "ecr": {
       "avg": null,
@@ -985,18 +971,18 @@
       "sleeper": null
     },
     "news": [],
-    "sleeper_id": "4195",
-    "fp_id": 16540,
+    "sleeper_id": "11653",
+    "fp_id": 26444,
     "tff_rank": null,
-    "agg_rank": 31.0,
-    "rank_change": 0
+    "agg_rank": 30.0,
+    "rank_change": -1
   },
   {
-    "rank": 32,
+    "rank": 31,
     "name": "Daniel Carlson",
     "team": "MIA",
     "position": "K",
-    "position_rank": "K32",
+    "position_rank": "K31",
     "bye": "6",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/5095.jpg",
     "injury_status": "",
@@ -1020,8 +1006,40 @@
     "sleeper_id": "5095",
     "fp_id": 17420,
     "tff_rank": null,
+    "agg_rank": 31.0,
+    "rank_change": 1
+  },
+  {
+    "rank": 32,
+    "name": "Jake Elliott",
+    "team": "PHI",
+    "position": "K",
+    "position_rank": "K32",
+    "bye": "10",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/4195.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "4195",
+    "fp_id": 16540,
+    "tff_rank": null,
     "agg_rank": 32.0,
-    "rank_change": 0
+    "rank_change": -1
   },
   {
     "rank": 33,
