@@ -1,60 +1,10 @@
 [
   {
     "rank": 1,
-    "name": "Jahmyr Gibbs",
-    "team": "DET",
-    "position": "RB",
-    "position_rank": "RB1",
-    "bye": "6",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/9221.jpg",
-    "injury_status": "Questionable",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [
-      {
-        "source": "espn",
-        "headline": "Stephen A.: Lions-Vikings is contingent on Jahmyr Gibbs' availability",
-        "description": "Stephen A.: Lions-Vikings is contingent on Jahmyr Gibbs' availability",
-        "story": "",
-        "url": "https://www.espn.com/video/clip/_/id/50809814/lions-vikings-contingent-jahmyr-gibbs-availability",
-        "timestamp": "2026-12-17T16:13:39Z",
-        "player_names": [
-          "Jahmyr Gibbs"
-        ],
-        "player_name": "Jahmyr Gibbs",
-        "teams": [
-          "Detroit Lions",
-          "Minnesota Vikings"
-        ],
-        "type": "Media"
-      }
-    ],
-    "sleeper_id": "9221",
-    "fp_id": 22968,
-    "tff_rank": 1,
-    "agg_rank": 1.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 2,
     "name": "Chuba Hubbard",
     "team": "CAR",
     "position": "RB",
-    "position_rank": "RB2",
+    "position_rank": "RB1",
     "bye": "5",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7594.jpg",
     "injury_status": "",
@@ -78,8 +28,58 @@
     "sleeper_id": "7594",
     "fp_id": 19792,
     "tff_rank": 32,
-    "agg_rank": 17.0,
-    "rank_change": 0
+    "agg_rank": 16.5,
+    "rank_change": 1
+  },
+  {
+    "rank": 2,
+    "name": "Jahmyr Gibbs",
+    "team": "DET",
+    "position": "RB",
+    "position_rank": "RB2",
+    "bye": "6",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/9221.jpg",
+    "injury_status": "Questionable",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [
+      {
+        "source": "espn",
+        "headline": "Lions' Jahmyr Gibbs says ankle feels '90-95%,' trending toward return",
+        "description": "Lions star Jahmyr Gibbs is trending toward playing Sunday night against the Vikings after missing last week's win over the Titans due to a low ankle sprain.",
+        "story": "",
+        "url": "https://www.espn.com/nfl/story/_/id/50812796/lions-rb-jahmyr-gibbs-trending-return-vs-vikings",
+        "timestamp": "2026-12-18T12:01:22Z",
+        "player_names": [
+          "Jahmyr Gibbs"
+        ],
+        "player_name": "Jahmyr Gibbs",
+        "teams": [
+          "Detroit Lions",
+          "Minnesota Vikings"
+        ],
+        "type": "HeadlineNews"
+      }
+    ],
+    "sleeper_id": "9221",
+    "fp_id": 22968,
+    "tff_rank": 1,
+    "agg_rank": 1.5,
+    "rank_change": -1
   },
   {
     "rank": 3,
@@ -138,7 +138,34 @@
       "cbs": null,
       "sleeper": null
     },
-    "news": [],
+    "news": [
+      {
+        "source": "espn",
+        "headline": "What to know for Week 15: Ride with Prescott and Bryant, Harvey impresses",
+        "description": "Adam Rank catches you up on the vital information and insight to make your toughest lineup decisions.",
+        "story": "",
+        "url": "https://www.espn.com/fantasy/football/story/_/id/50799342/fantasy-football-lineup-sit-start-nfl-week-15",
+        "timestamp": "2026-12-18T13:32:12Z",
+        "player_names": [
+          "Dak Prescott",
+          "Jordan Love",
+          "Caleb Williams",
+          "Cam Ward",
+          "Sam Darnold",
+          "Baker Mayfield",
+          "Kenneth Walker III",
+          "Blake Corum",
+          "RJ Harvey",
+          "Pat Bryant",
+          "George Pickens",
+          "Konata Mumpfield",
+          "Tommy Tremble"
+        ],
+        "player_name": "Dak Prescott",
+        "teams": [],
+        "type": "Story"
+      }
+    ],
     "sleeper_id": "8151",
     "fp_id": 23021,
     "tff_rank": null,
@@ -175,7 +202,7 @@
     "fp_id": 23133,
     "tff_rank": 2,
     "agg_rank": 3.5,
-    "rank_change": 1
+    "rank_change": 0
   },
   {
     "rank": 6,
@@ -207,7 +234,7 @@
     "fp_id": 19217,
     "tff_rank": 5,
     "agg_rank": 5.5,
-    "rank_change": -1
+    "rank_change": 0
   },
   {
     "rank": 7,
@@ -237,11 +264,37 @@
     "news": [
       {
         "source": "espn",
-        "headline": "Fantasy football buzz: Judkins remains sidelined, could sit out again in Week 15",
-        "description": "Raheim Sanders and Dylan Sampson shined in Week 14 and could be asked for an encore on Sunday vs. the Giants.",
+        "headline": "What to know for Week 15: Ride with Prescott and Bryant, Harvey impresses",
+        "description": "Adam Rank catches you up on the vital information and insight to make your toughest lineup decisions.",
+        "story": "",
+        "url": "https://www.espn.com/fantasy/football/story/_/id/50799342/fantasy-football-lineup-sit-start-nfl-week-15",
+        "timestamp": "2026-12-18T13:32:12Z",
+        "player_names": [
+          "Dak Prescott",
+          "Jordan Love",
+          "Caleb Williams",
+          "Cam Ward",
+          "Sam Darnold",
+          "Baker Mayfield",
+          "Kenneth Walker III",
+          "Blake Corum",
+          "RJ Harvey",
+          "Pat Bryant",
+          "George Pickens",
+          "Konata Mumpfield",
+          "Tommy Tremble"
+        ],
+        "player_name": "Dak Prescott",
+        "teams": [],
+        "type": "Story"
+      },
+      {
+        "source": "espn",
+        "headline": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+        "description": "Fantasy managers counting on 49ers players should start rooting for the Bears to keep winning.",
         "story": "",
         "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-        "timestamp": "2026-12-17T19:55:55Z",
+        "timestamp": "2026-12-18T13:50:15Z",
         "player_names": [
           "Chase Brown",
           "Raheim Sanders",
@@ -280,29 +333,10 @@
           "Quinshon Judkins"
         ],
         "player_name": "Chase Brown",
-        "teams": [],
-        "type": "Story"
-      },
-      {
-        "source": "espn",
-        "headline": "Fantasy football: Players to trade for, trade away in dynasty leagues",
-        "description": "With the fantasy regular season behind us, many in dynasty leagues are left looking ahead to next season and how to improve their team.",
-        "story": "",
-        "url": "https://www.espn.com/fantasy/football/story/_/id/50800222/fantasy-football-dynasty-league-trade",
-        "timestamp": "2026-12-17T11:44:38Z",
-        "player_names": [
-          "Jeremiyah Love",
-          "Pat Bryant",
-          "George Pickens",
-          "Ted Hurst III",
-          "Jayden Daniels",
-          "Blake Corum",
-          "Christian Watson",
-          "Javonte Williams",
-          "AJ Brown"
+        "teams": [
+          "San Francisco 49ers",
+          "Los Angeles Chargers"
         ],
-        "player_name": "Jeremiyah Love",
-        "teams": [],
         "type": "Story"
       }
     ],
@@ -340,11 +374,11 @@
     "news": [
       {
         "source": "espn",
-        "headline": "Fantasy football buzz: Judkins remains sidelined, could sit out again in Week 15",
-        "description": "Raheim Sanders and Dylan Sampson shined in Week 14 and could be asked for an encore on Sunday vs. the Giants.",
+        "headline": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+        "description": "Fantasy managers counting on 49ers players should start rooting for the Bears to keep winning.",
         "story": "",
         "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-        "timestamp": "2026-12-17T19:55:55Z",
+        "timestamp": "2026-12-18T13:50:15Z",
         "player_names": [
           "Chase Brown",
           "Raheim Sanders",
@@ -383,7 +417,10 @@
           "Quinshon Judkins"
         ],
         "player_name": "Chase Brown",
-        "teams": [],
+        "teams": [
+          "San Francisco 49ers",
+          "Los Angeles Chargers"
+        ],
         "type": "Story"
       }
     ],
@@ -453,11 +490,30 @@
     "news": [
       {
         "source": "espn",
-        "headline": "Fantasy football buzz: Judkins remains sidelined, could sit out again in Week 15",
-        "description": "Raheim Sanders and Dylan Sampson shined in Week 14 and could be asked for an encore on Sunday vs. the Giants.",
+        "headline": "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson",
+        "description": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
+        "story": "",
+        "url": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
+        "timestamp": "2026-12-18T15:55:22Z",
+        "player_names": [
+          "Anthony Richardson Sr",
+          "Zach Charbonnet",
+          "DJ Moore",
+          "Dak Prescott",
+          "Jacory Croskey-Merritt",
+          "DeVonta Smith"
+        ],
+        "player_name": "Anthony Richardson Sr",
+        "teams": [],
+        "type": "Story"
+      },
+      {
+        "source": "espn",
+        "headline": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+        "description": "Fantasy managers counting on 49ers players should start rooting for the Bears to keep winning.",
         "story": "",
         "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-        "timestamp": "2026-12-17T19:55:55Z",
+        "timestamp": "2026-12-18T13:50:15Z",
         "player_names": [
           "Chase Brown",
           "Raheim Sanders",
@@ -496,8 +552,28 @@
           "Quinshon Judkins"
         ],
         "player_name": "Chase Brown",
-        "teams": [],
+        "teams": [
+          "San Francisco 49ers",
+          "Los Angeles Chargers"
+        ],
         "type": "Story"
+      },
+      {
+        "source": "espn",
+        "headline": "Seahawks' Zach Charbonnet set to face Eagles as knee issue not deemed serious",
+        "description": "The Seahawks expect Zach Charbonnet to play against the Eagles on Saturday at Lincoln Financial Field despite listing the running back as questionable.",
+        "story": "",
+        "url": "https://www.espn.com/nfl/story/_/id/50812976/seahawks-zach-charbonnet-knee-set-face-eagles",
+        "timestamp": "2026-12-18T12:00:38Z",
+        "player_names": [
+          "Zach Charbonnet",
+          "DeMarcus Lawrence"
+        ],
+        "player_name": "Zach Charbonnet",
+        "teams": [
+          "Seattle Seahawks"
+        ],
+        "type": "HeadlineNews"
       }
     ],
     "sleeper_id": "9753",
@@ -508,91 +584,10 @@
   },
   {
     "rank": 11,
-    "name": "Jonah Coleman",
-    "team": "DEN",
-    "position": "RB",
-    "position_rank": "RB11",
-    "bye": "10",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13345.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [
-      {
-        "source": "espn",
-        "headline": "Fantasy football buzz: Judkins remains sidelined, could sit out again in Week 15",
-        "description": "Raheim Sanders and Dylan Sampson shined in Week 14 and could be asked for an encore on Sunday vs. the Giants.",
-        "story": "",
-        "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-        "timestamp": "2026-12-17T19:55:55Z",
-        "player_names": [
-          "Chase Brown",
-          "Raheim Sanders",
-          "Dylan Sampson",
-          "Tony Pollard",
-          "Gunnar Helm",
-          "Kyle Monangai",
-          "Luther Burden III",
-          "Breece Hall",
-          "Jonah Coleman",
-          "RJ Harvey",
-          "Pat Bryant",
-          "Saquon Barkley",
-          "Tank Bigsby",
-          "Woody Marks",
-          "Jawhar Jordan",
-          "Jacory Croskey-Merritt",
-          "Travis Etienne Jr",
-          "Juwan Johnson",
-          "Ted Hurst III",
-          "Emeka Egbuka",
-          "Cade Otton",
-          "Omarion Hampton",
-          "Ladd McConkey",
-          "Quentin Johnston",
-          "Tre Tucker",
-          "Blake Corum",
-          "Kyren Williams",
-          "Zach Charbonnet",
-          "Cam Skattebo",
-          "Josh Jacobs",
-          "Khalil Shakir",
-          "Sean Tucker",
-          "Bucky Irving",
-          "Josh Williams",
-          "Quinshon Judkins"
-        ],
-        "player_name": "Chase Brown",
-        "teams": [],
-        "type": "Story"
-      }
-    ],
-    "sleeper_id": "13345",
-    "fp_id": 27320,
-    "tff_rank": 50,
-    "agg_rank": 30.5,
-    "rank_change": 0
-  },
-  {
-    "rank": 12,
     "name": "Josh Jacobs",
     "team": "GB",
     "position": "RB",
-    "position_rank": "RB12",
+    "position_rank": "RB11",
     "bye": "11",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/5850.jpg",
     "injury_status": "Questionable",
@@ -615,11 +610,11 @@
     "news": [
       {
         "source": "espn",
-        "headline": "Fantasy football buzz: Judkins remains sidelined, could sit out again in Week 15",
-        "description": "Raheim Sanders and Dylan Sampson shined in Week 14 and could be asked for an encore on Sunday vs. the Giants.",
+        "headline": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+        "description": "Fantasy managers counting on 49ers players should start rooting for the Bears to keep winning.",
         "story": "",
         "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-        "timestamp": "2026-12-17T19:55:55Z",
+        "timestamp": "2026-12-18T13:50:15Z",
         "player_names": [
           "Chase Brown",
           "Raheim Sanders",
@@ -658,15 +653,102 @@
           "Quinshon Judkins"
         ],
         "player_name": "Chase Brown",
-        "teams": [],
+        "teams": [
+          "San Francisco 49ers",
+          "Los Angeles Chargers"
+        ],
         "type": "Story"
       }
     ],
     "sleeper_id": "5850",
     "fp_id": 18269,
     "tff_rank": 55,
-    "agg_rank": 33.5,
-    "rank_change": 0
+    "agg_rank": 33.0,
+    "rank_change": 1
+  },
+  {
+    "rank": 12,
+    "name": "Jonah Coleman",
+    "team": "DEN",
+    "position": "RB",
+    "position_rank": "RB12",
+    "bye": "10",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13345.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [
+      {
+        "source": "espn",
+        "headline": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+        "description": "Fantasy managers counting on 49ers players should start rooting for the Bears to keep winning.",
+        "story": "",
+        "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+        "timestamp": "2026-12-18T13:50:15Z",
+        "player_names": [
+          "Chase Brown",
+          "Raheim Sanders",
+          "Dylan Sampson",
+          "Tony Pollard",
+          "Gunnar Helm",
+          "Kyle Monangai",
+          "Luther Burden III",
+          "Breece Hall",
+          "Jonah Coleman",
+          "RJ Harvey",
+          "Pat Bryant",
+          "Saquon Barkley",
+          "Tank Bigsby",
+          "Woody Marks",
+          "Jawhar Jordan",
+          "Jacory Croskey-Merritt",
+          "Travis Etienne Jr",
+          "Juwan Johnson",
+          "Ted Hurst III",
+          "Emeka Egbuka",
+          "Cade Otton",
+          "Omarion Hampton",
+          "Ladd McConkey",
+          "Quentin Johnston",
+          "Tre Tucker",
+          "Blake Corum",
+          "Kyren Williams",
+          "Zach Charbonnet",
+          "Cam Skattebo",
+          "Josh Jacobs",
+          "Khalil Shakir",
+          "Sean Tucker",
+          "Bucky Irving",
+          "Josh Williams",
+          "Quinshon Judkins"
+        ],
+        "player_name": "Chase Brown",
+        "teams": [
+          "San Francisco 49ers",
+          "Los Angeles Chargers"
+        ],
+        "type": "Story"
+      }
+    ],
+    "sleeper_id": "13345",
+    "fp_id": 27320,
+    "tff_rank": 50,
+    "agg_rank": 31.0,
+    "rank_change": -1
   },
   {
     "rank": 13,
@@ -696,11 +778,11 @@
     "news": [
       {
         "source": "espn",
-        "headline": "Fantasy football buzz: Judkins remains sidelined, could sit out again in Week 15",
-        "description": "Raheim Sanders and Dylan Sampson shined in Week 14 and could be asked for an encore on Sunday vs. the Giants.",
+        "headline": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+        "description": "Fantasy managers counting on 49ers players should start rooting for the Bears to keep winning.",
         "story": "",
         "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-        "timestamp": "2026-12-17T19:55:55Z",
+        "timestamp": "2026-12-18T13:50:15Z",
         "player_names": [
           "Chase Brown",
           "Raheim Sanders",
@@ -739,28 +821,11 @@
           "Quinshon Judkins"
         ],
         "player_name": "Chase Brown",
-        "teams": [],
-        "type": "Story"
-      },
-      {
-        "source": "espn",
-        "headline": "Stephen A.: Biggest threat to Bills in AFC is the Bengals",
-        "description": "Stephen A.: Biggest threat to Bills in AFC is the Bengals",
-        "story": "",
-        "url": "https://www.espn.com/video/clip/_/id/50810705/biggest-threat-bills-afc-bengals",
-        "timestamp": "2026-12-17T18:21:51Z",
-        "player_names": [
-          "Chase Brown",
-          "Ja'Marr Chase",
-          "Tee Higgins",
-          "Joe Burrow"
-        ],
-        "player_name": "Chase Brown",
         "teams": [
-          "Cincinnati Bengals",
-          "Buffalo Bills"
+          "San Francisco 49ers",
+          "Los Angeles Chargers"
         ],
-        "type": "Media"
+        "type": "Story"
       }
     ],
     "sleeper_id": "9224",
@@ -794,30 +859,7 @@
       "cbs": null,
       "sleeper": null
     },
-    "news": [
-      {
-        "source": "espn",
-        "headline": "Fantasy football: Players to trade for, trade away in dynasty leagues",
-        "description": "With the fantasy regular season behind us, many in dynasty leagues are left looking ahead to next season and how to improve their team.",
-        "story": "",
-        "url": "https://www.espn.com/fantasy/football/story/_/id/50800222/fantasy-football-dynasty-league-trade",
-        "timestamp": "2026-12-17T11:44:38Z",
-        "player_names": [
-          "Jeremiyah Love",
-          "Pat Bryant",
-          "George Pickens",
-          "Ted Hurst III",
-          "Jayden Daniels",
-          "Blake Corum",
-          "Christian Watson",
-          "Javonte Williams",
-          "AJ Brown"
-        ],
-        "player_name": "Jeremiyah Love",
-        "teams": [],
-        "type": "Story"
-      }
-    ],
+    "news": [],
     "sleeper_id": "7588",
     "fp_id": 22739,
     "tff_rank": 17,
@@ -881,27 +923,12 @@
       "cbs": null,
       "sleeper": null
     },
-    "news": [
-      {
-        "source": "espn",
-        "headline": "Field Yates pushes back on Jaylen Warren as a lineup lock",
-        "description": "Field Yates pushes back on Jaylen Warren as a lineup lock",
-        "story": "",
-        "url": "https://www.espn.com/video/clip/_/id/50809773/field-yates-pushes-back-jaylen-warren-lineup-lock",
-        "timestamp": "2026-12-17T16:25:00Z",
-        "player_names": [
-          "Jaylen Warren"
-        ],
-        "player_name": "Jaylen Warren",
-        "teams": [],
-        "type": "Media"
-      }
-    ],
+    "news": [],
     "sleeper_id": "8228",
     "fp_id": 24209,
     "tff_rank": 29,
     "agg_rank": 22.5,
-    "rank_change": 1
+    "rank_change": 0
   },
   {
     "rank": 17,
@@ -928,12 +955,30 @@
       "cbs": null,
       "sleeper": null
     },
-    "news": [],
+    "news": [
+      {
+        "source": "espn",
+        "headline": "Jaguars hope their rushing success continues with Bhayshul Tuten, J.K. Dobbins",
+        "description": "The Jaguars 1-2 punch at running back was on display vs. the Steelers. But can it continue vs. the Texans on Sunday -- and the rest of the way?",
+        "story": "",
+        "url": "https://www.espn.com/nfl/story/_/id/50802990/jaguars-run-game-success-rb-bhayshul-tuten-jk-dobbins",
+        "timestamp": "2026-12-18T11:00:22Z",
+        "player_names": [
+          "JK Dobbins",
+          "Bhayshul Tuten"
+        ],
+        "player_name": "JK Dobbins",
+        "teams": [
+          "Jacksonville Jaguars"
+        ],
+        "type": "Story"
+      }
+    ],
     "sleeper_id": "12490",
     "fp_id": 27297,
     "tff_rank": 21,
     "agg_rank": 19.0,
-    "rank_change": -1
+    "rank_change": 0
   },
   {
     "rank": 18,
@@ -963,11 +1008,30 @@
     "news": [
       {
         "source": "espn",
-        "headline": "Fantasy football buzz: Judkins remains sidelined, could sit out again in Week 15",
-        "description": "Raheim Sanders and Dylan Sampson shined in Week 14 and could be asked for an encore on Sunday vs. the Giants.",
+        "headline": "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson",
+        "description": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
+        "story": "",
+        "url": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
+        "timestamp": "2026-12-18T15:55:22Z",
+        "player_names": [
+          "Anthony Richardson Sr",
+          "Zach Charbonnet",
+          "DJ Moore",
+          "Dak Prescott",
+          "Jacory Croskey-Merritt",
+          "DeVonta Smith"
+        ],
+        "player_name": "Anthony Richardson Sr",
+        "teams": [],
+        "type": "Story"
+      },
+      {
+        "source": "espn",
+        "headline": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+        "description": "Fantasy managers counting on 49ers players should start rooting for the Bears to keep winning.",
         "story": "",
         "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-        "timestamp": "2026-12-17T19:55:55Z",
+        "timestamp": "2026-12-18T13:50:15Z",
         "player_names": [
           "Chase Brown",
           "Raheim Sanders",
@@ -1006,7 +1070,10 @@
           "Quinshon Judkins"
         ],
         "player_name": "Chase Brown",
-        "teams": [],
+        "teams": [
+          "San Francisco 49ers",
+          "Los Angeles Chargers"
+        ],
         "type": "Story"
       }
     ],
@@ -1018,12 +1085,12 @@
   },
   {
     "rank": 19,
-    "name": "D'Andre Swift",
-    "team": "CHI",
+    "name": "Sean Tucker",
+    "team": "TB",
     "position": "RB",
     "position_rank": "RB19",
     "bye": "10",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/6790.jpg",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/9506.jpg",
     "injury_status": "",
     "player_status": "Active",
     "ecr": {
@@ -1044,48 +1111,100 @@
     "news": [
       {
         "source": "espn",
-        "headline": "Bears RB D'Andre Swift to return to lineup vs. Bills",
-        "description": "Bears running back D'Andre Swift will be back in the lineup Saturday against the Bills after missing last week's win over the Dolphins.",
+        "headline": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+        "description": "Fantasy managers counting on 49ers players should start rooting for the Bears to keep winning.",
         "story": "",
-        "url": "https://www.espn.com/nfl/story/_/id/50811854/bears-rb-dandre-swift-return-lineup-vs-bills",
-        "timestamp": "2026-12-17T21:04:23Z",
+        "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+        "timestamp": "2026-12-18T13:50:15Z",
         "player_names": [
-          "D'Andre Swift"
-        ],
-        "player_name": "D'Andre Swift",
-        "teams": [
-          "Chicago Bears"
-        ],
-        "type": "HeadlineNews"
-      },
-      {
-        "source": "espn",
-        "headline": "How D'Andre Swift affects Kyle Monangai's fantasy stock for Week 15",
-        "description": "How D'Andre Swift affects Kyle Monangai's fantasy stock for Week 15",
-        "story": "",
-        "url": "https://www.espn.com/video/clip/_/id/50809789/how-dandre-swift-affects-kyle-monangai-fantasy-stock-week-15",
-        "timestamp": "2026-12-17T16:24:10Z",
-        "player_names": [
+          "Chase Brown",
+          "Raheim Sanders",
+          "Dylan Sampson",
+          "Tony Pollard",
+          "Gunnar Helm",
           "Kyle Monangai",
-          "D'Andre Swift"
+          "Luther Burden III",
+          "Breece Hall",
+          "Jonah Coleman",
+          "RJ Harvey",
+          "Pat Bryant",
+          "Saquon Barkley",
+          "Tank Bigsby",
+          "Woody Marks",
+          "Jawhar Jordan",
+          "Jacory Croskey-Merritt",
+          "Travis Etienne Jr",
+          "Juwan Johnson",
+          "Ted Hurst III",
+          "Emeka Egbuka",
+          "Cade Otton",
+          "Omarion Hampton",
+          "Ladd McConkey",
+          "Quentin Johnston",
+          "Tre Tucker",
+          "Blake Corum",
+          "Kyren Williams",
+          "Zach Charbonnet",
+          "Cam Skattebo",
+          "Josh Jacobs",
+          "Khalil Shakir",
+          "Sean Tucker",
+          "Bucky Irving",
+          "Josh Williams",
+          "Quinshon Judkins"
         ],
-        "player_name": "Kyle Monangai",
-        "teams": [],
-        "type": "Media"
+        "player_name": "Chase Brown",
+        "teams": [
+          "San Francisco 49ers",
+          "Los Angeles Chargers"
+        ],
+        "type": "Story"
       }
     ],
-    "sleeper_id": "6790",
-    "fp_id": 19210,
-    "tff_rank": 14,
-    "agg_rank": 16.5,
-    "rank_change": 0
+    "sleeper_id": "9506",
+    "fp_id": 23679,
+    "tff_rank": 85,
+    "agg_rank": 52.0,
+    "rank_change": 5
   },
   {
     "rank": 20,
+    "name": "D'Andre Swift",
+    "team": "CHI",
+    "position": "RB",
+    "position_rank": "RB20",
+    "bye": "10",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/6790.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "6790",
+    "fp_id": 19210,
+    "tff_rank": 14,
+    "agg_rank": 17.0,
+    "rank_change": -1
+  },
+  {
+    "rank": 21,
     "name": "Rhamondre Stevenson",
     "team": "NE",
     "position": "RB",
-    "position_rank": "RB20",
+    "position_rank": "RB21",
     "bye": "11",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7611.jpg",
     "injury_status": "Questionable",
@@ -1109,40 +1228,8 @@
     "sleeper_id": "7611",
     "fp_id": 22726,
     "tff_rank": 26,
-    "agg_rank": 23.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 21,
-    "name": "Derrick Henry",
-    "team": "BAL",
-    "position": "RB",
-    "position_rank": "RB21",
-    "bye": "13",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/3198.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "3198",
-    "fp_id": 15514,
-    "tff_rank": 9,
-    "agg_rank": 15.0,
-    "rank_change": 1
+    "agg_rank": 23.5,
+    "rank_change": -1
   },
   {
     "rank": 22,
@@ -1172,11 +1259,11 @@
     "news": [
       {
         "source": "espn",
-        "headline": "Fantasy football buzz: Judkins remains sidelined, could sit out again in Week 15",
-        "description": "Raheim Sanders and Dylan Sampson shined in Week 14 and could be asked for an encore on Sunday vs. the Giants.",
+        "headline": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+        "description": "Fantasy managers counting on 49ers players should start rooting for the Bears to keep winning.",
         "story": "",
         "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-        "timestamp": "2026-12-17T19:55:55Z",
+        "timestamp": "2026-12-18T13:50:15Z",
         "player_names": [
           "Chase Brown",
           "Raheim Sanders",
@@ -1215,7 +1302,10 @@
           "Quinshon Judkins"
         ],
         "player_name": "Chase Brown",
-        "teams": [],
+        "teams": [
+          "San Francisco 49ers",
+          "Los Angeles Chargers"
+        ],
         "type": "Story"
       }
     ],
@@ -1223,14 +1313,46 @@
     "fp_id": 22982,
     "tff_rank": 15,
     "agg_rank": 18.5,
-    "rank_change": -1
+    "rank_change": 0
   },
   {
     "rank": 23,
+    "name": "Derrick Henry",
+    "team": "BAL",
+    "position": "RB",
+    "position_rank": "RB23",
+    "bye": "13",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/3198.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "3198",
+    "fp_id": 15514,
+    "tff_rank": 9,
+    "agg_rank": 16.0,
+    "rank_change": -2
+  },
+  {
+    "rank": 24,
     "name": "Omarion Hampton",
     "team": "LAC",
     "position": "RB",
-    "position_rank": "RB23",
+    "position_rank": "RB24",
     "bye": "7",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12507.jpg",
     "injury_status": "",
@@ -1253,11 +1375,11 @@
     "news": [
       {
         "source": "espn",
-        "headline": "Fantasy football buzz: Judkins remains sidelined, could sit out again in Week 15",
-        "description": "Raheim Sanders and Dylan Sampson shined in Week 14 and could be asked for an encore on Sunday vs. the Giants.",
+        "headline": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+        "description": "Fantasy managers counting on 49ers players should start rooting for the Bears to keep winning.",
         "story": "",
         "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-        "timestamp": "2026-12-17T19:55:55Z",
+        "timestamp": "2026-12-18T13:50:15Z",
         "player_names": [
           "Chase Brown",
           "Raheim Sanders",
@@ -1296,198 +1418,25 @@
           "Quinshon Judkins"
         ],
         "player_name": "Chase Brown",
-        "teams": [],
+        "teams": [
+          "San Francisco 49ers",
+          "Los Angeles Chargers"
+        ],
         "type": "Story"
       }
     ],
     "sleeper_id": "12507",
     "fp_id": 25395,
     "tff_rank": 10,
-    "agg_rank": 16.5,
-    "rank_change": 0
-  },
-  {
-    "rank": 24,
-    "name": "Sean Tucker",
-    "team": "TB",
-    "position": "RB",
-    "position_rank": "RB24",
-    "bye": "10",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/9506.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [
-      {
-        "source": "espn",
-        "headline": "Fantasy football buzz: Judkins remains sidelined, could sit out again in Week 15",
-        "description": "Raheim Sanders and Dylan Sampson shined in Week 14 and could be asked for an encore on Sunday vs. the Giants.",
-        "story": "",
-        "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-        "timestamp": "2026-12-17T19:55:55Z",
-        "player_names": [
-          "Chase Brown",
-          "Raheim Sanders",
-          "Dylan Sampson",
-          "Tony Pollard",
-          "Gunnar Helm",
-          "Kyle Monangai",
-          "Luther Burden III",
-          "Breece Hall",
-          "Jonah Coleman",
-          "RJ Harvey",
-          "Pat Bryant",
-          "Saquon Barkley",
-          "Tank Bigsby",
-          "Woody Marks",
-          "Jawhar Jordan",
-          "Jacory Croskey-Merritt",
-          "Travis Etienne Jr",
-          "Juwan Johnson",
-          "Ted Hurst III",
-          "Emeka Egbuka",
-          "Cade Otton",
-          "Omarion Hampton",
-          "Ladd McConkey",
-          "Quentin Johnston",
-          "Tre Tucker",
-          "Blake Corum",
-          "Kyren Williams",
-          "Zach Charbonnet",
-          "Cam Skattebo",
-          "Josh Jacobs",
-          "Khalil Shakir",
-          "Sean Tucker",
-          "Bucky Irving",
-          "Josh Williams",
-          "Quinshon Judkins"
-        ],
-        "player_name": "Chase Brown",
-        "teams": [],
-        "type": "Story"
-      }
-    ],
-    "sleeper_id": "9506",
-    "fp_id": 23679,
-    "tff_rank": 85,
-    "agg_rank": 54.5,
-    "rank_change": 8
-  },
-  {
-    "rank": 25,
-    "name": "RJ Harvey",
-    "team": "DEN",
-    "position": "RB",
-    "position_rank": "RB25",
-    "bye": "10",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12489.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [
-      {
-        "source": "espn",
-        "headline": "Fantasy football buzz: Judkins remains sidelined, could sit out again in Week 15",
-        "description": "Raheim Sanders and Dylan Sampson shined in Week 14 and could be asked for an encore on Sunday vs. the Giants.",
-        "story": "",
-        "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-        "timestamp": "2026-12-17T19:55:55Z",
-        "player_names": [
-          "Chase Brown",
-          "Raheim Sanders",
-          "Dylan Sampson",
-          "Tony Pollard",
-          "Gunnar Helm",
-          "Kyle Monangai",
-          "Luther Burden III",
-          "Breece Hall",
-          "Jonah Coleman",
-          "RJ Harvey",
-          "Pat Bryant",
-          "Saquon Barkley",
-          "Tank Bigsby",
-          "Woody Marks",
-          "Jawhar Jordan",
-          "Jacory Croskey-Merritt",
-          "Travis Etienne Jr",
-          "Juwan Johnson",
-          "Ted Hurst III",
-          "Emeka Egbuka",
-          "Cade Otton",
-          "Omarion Hampton",
-          "Ladd McConkey",
-          "Quentin Johnston",
-          "Tre Tucker",
-          "Blake Corum",
-          "Kyren Williams",
-          "Zach Charbonnet",
-          "Cam Skattebo",
-          "Josh Jacobs",
-          "Khalil Shakir",
-          "Sean Tucker",
-          "Bucky Irving",
-          "Josh Williams",
-          "Quinshon Judkins"
-        ],
-        "player_name": "Chase Brown",
-        "teams": [],
-        "type": "Story"
-      },
-      {
-        "source": "espn",
-        "headline": "Why Daniel Dopp is in on RJ Harvey in Week 15",
-        "description": "Why Daniel Dopp is in on RJ Harvey in Week 15",
-        "story": "",
-        "url": "https://www.espn.com/video/clip/_/id/50809843/why-daniel-dopp-rj-harvey-week-15",
-        "timestamp": "2026-12-17T16:15:23Z",
-        "player_names": [
-          "RJ Harvey"
-        ],
-        "player_name": "RJ Harvey",
-        "teams": [],
-        "type": "Media"
-      }
-    ],
-    "sleeper_id": "12489",
-    "fp_id": 27142,
-    "tff_rank": 39,
-    "agg_rank": 32.0,
+    "agg_rank": 17.0,
     "rank_change": -1
   },
   {
-    "rank": 26,
+    "rank": 25,
     "name": "Cam Skattebo",
     "team": "NYG",
     "position": "RB",
-    "position_rank": "RB26",
+    "position_rank": "RB25",
     "bye": "8",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12481.jpg",
     "injury_status": "",
@@ -1510,11 +1459,11 @@
     "news": [
       {
         "source": "espn",
-        "headline": "Fantasy football buzz: Judkins remains sidelined, could sit out again in Week 15",
-        "description": "Raheim Sanders and Dylan Sampson shined in Week 14 and could be asked for an encore on Sunday vs. the Giants.",
+        "headline": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+        "description": "Fantasy managers counting on 49ers players should start rooting for the Bears to keep winning.",
         "story": "",
         "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-        "timestamp": "2026-12-17T19:55:55Z",
+        "timestamp": "2026-12-18T13:50:15Z",
         "player_names": [
           "Chase Brown",
           "Raheim Sanders",
@@ -1553,22 +1502,219 @@
           "Quinshon Judkins"
         ],
         "player_name": "Chase Brown",
-        "teams": [],
+        "teams": [
+          "San Francisco 49ers",
+          "Los Angeles Chargers"
+        ],
         "type": "Story"
       }
     ],
     "sleeper_id": "12481",
     "fp_id": 27166,
     "tff_rank": 20,
-    "agg_rank": 23.0,
-    "rank_change": 0
+    "agg_rank": 22.5,
+    "rank_change": 1
+  },
+  {
+    "rank": 26,
+    "name": "RJ Harvey",
+    "team": "DEN",
+    "position": "RB",
+    "position_rank": "RB26",
+    "bye": "10",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12489.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [
+      {
+        "source": "espn",
+        "headline": "What to know for Week 15: Ride with Prescott and Bryant, Harvey impresses",
+        "description": "Adam Rank catches you up on the vital information and insight to make your toughest lineup decisions.",
+        "story": "",
+        "url": "https://www.espn.com/fantasy/football/story/_/id/50799342/fantasy-football-lineup-sit-start-nfl-week-15",
+        "timestamp": "2026-12-18T13:32:12Z",
+        "player_names": [
+          "Dak Prescott",
+          "Jordan Love",
+          "Caleb Williams",
+          "Cam Ward",
+          "Sam Darnold",
+          "Baker Mayfield",
+          "Kenneth Walker III",
+          "Blake Corum",
+          "RJ Harvey",
+          "Pat Bryant",
+          "George Pickens",
+          "Konata Mumpfield",
+          "Tommy Tremble"
+        ],
+        "player_name": "Dak Prescott",
+        "teams": [],
+        "type": "Story"
+      },
+      {
+        "source": "espn",
+        "headline": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+        "description": "Fantasy managers counting on 49ers players should start rooting for the Bears to keep winning.",
+        "story": "",
+        "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+        "timestamp": "2026-12-18T13:50:15Z",
+        "player_names": [
+          "Chase Brown",
+          "Raheim Sanders",
+          "Dylan Sampson",
+          "Tony Pollard",
+          "Gunnar Helm",
+          "Kyle Monangai",
+          "Luther Burden III",
+          "Breece Hall",
+          "Jonah Coleman",
+          "RJ Harvey",
+          "Pat Bryant",
+          "Saquon Barkley",
+          "Tank Bigsby",
+          "Woody Marks",
+          "Jawhar Jordan",
+          "Jacory Croskey-Merritt",
+          "Travis Etienne Jr",
+          "Juwan Johnson",
+          "Ted Hurst III",
+          "Emeka Egbuka",
+          "Cade Otton",
+          "Omarion Hampton",
+          "Ladd McConkey",
+          "Quentin Johnston",
+          "Tre Tucker",
+          "Blake Corum",
+          "Kyren Williams",
+          "Zach Charbonnet",
+          "Cam Skattebo",
+          "Josh Jacobs",
+          "Khalil Shakir",
+          "Sean Tucker",
+          "Bucky Irving",
+          "Josh Williams",
+          "Quinshon Judkins"
+        ],
+        "player_name": "Chase Brown",
+        "teams": [
+          "San Francisco 49ers",
+          "Los Angeles Chargers"
+        ],
+        "type": "Story"
+      }
+    ],
+    "sleeper_id": "12489",
+    "fp_id": 27142,
+    "tff_rank": 39,
+    "agg_rank": 32.5,
+    "rank_change": -1
   },
   {
     "rank": 27,
+    "name": "Kyren Williams",
+    "team": "LAR",
+    "position": "RB",
+    "position_rank": "RB27",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8150.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [
+      {
+        "source": "espn",
+        "headline": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+        "description": "Fantasy managers counting on 49ers players should start rooting for the Bears to keep winning.",
+        "story": "",
+        "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+        "timestamp": "2026-12-18T13:50:15Z",
+        "player_names": [
+          "Chase Brown",
+          "Raheim Sanders",
+          "Dylan Sampson",
+          "Tony Pollard",
+          "Gunnar Helm",
+          "Kyle Monangai",
+          "Luther Burden III",
+          "Breece Hall",
+          "Jonah Coleman",
+          "RJ Harvey",
+          "Pat Bryant",
+          "Saquon Barkley",
+          "Tank Bigsby",
+          "Woody Marks",
+          "Jawhar Jordan",
+          "Jacory Croskey-Merritt",
+          "Travis Etienne Jr",
+          "Juwan Johnson",
+          "Ted Hurst III",
+          "Emeka Egbuka",
+          "Cade Otton",
+          "Omarion Hampton",
+          "Ladd McConkey",
+          "Quentin Johnston",
+          "Tre Tucker",
+          "Blake Corum",
+          "Kyren Williams",
+          "Zach Charbonnet",
+          "Cam Skattebo",
+          "Josh Jacobs",
+          "Khalil Shakir",
+          "Sean Tucker",
+          "Bucky Irving",
+          "Josh Williams",
+          "Quinshon Judkins"
+        ],
+        "player_name": "Chase Brown",
+        "teams": [
+          "San Francisco 49ers",
+          "Los Angeles Chargers"
+        ],
+        "type": "Story"
+      }
+    ],
+    "sleeper_id": "8150",
+    "fp_id": 23059,
+    "tff_rank": 16,
+    "agg_rank": 21.5,
+    "rank_change": 1
+  },
+  {
+    "rank": 28,
     "name": "Kyle Monangai",
     "team": "CHI",
     "position": "RB",
-    "position_rank": "RB27",
+    "position_rank": "RB28",
     "bye": "10",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12534.jpg",
     "injury_status": "",
@@ -1591,11 +1737,11 @@
     "news": [
       {
         "source": "espn",
-        "headline": "Fantasy football buzz: Judkins remains sidelined, could sit out again in Week 15",
-        "description": "Raheim Sanders and Dylan Sampson shined in Week 14 and could be asked for an encore on Sunday vs. the Giants.",
+        "headline": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+        "description": "Fantasy managers counting on 49ers players should start rooting for the Bears to keep winning.",
         "story": "",
         "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-        "timestamp": "2026-12-17T19:55:55Z",
+        "timestamp": "2026-12-18T13:50:15Z",
         "player_names": [
           "Chase Brown",
           "Raheim Sanders",
@@ -1634,173 +1780,25 @@
           "Quinshon Judkins"
         ],
         "player_name": "Chase Brown",
-        "teams": [],
-        "type": "Story"
-      },
-      {
-        "source": "espn",
-        "headline": "How D'Andre Swift affects Kyle Monangai's fantasy stock for Week 15",
-        "description": "How D'Andre Swift affects Kyle Monangai's fantasy stock for Week 15",
-        "story": "",
-        "url": "https://www.espn.com/video/clip/_/id/50809789/how-dandre-swift-affects-kyle-monangai-fantasy-stock-week-15",
-        "timestamp": "2026-12-17T16:24:10Z",
-        "player_names": [
-          "Kyle Monangai",
-          "D'Andre Swift"
+        "teams": [
+          "San Francisco 49ers",
+          "Los Angeles Chargers"
         ],
-        "player_name": "Kyle Monangai",
-        "teams": [],
-        "type": "Media"
+        "type": "Story"
       }
     ],
     "sleeper_id": "12534",
     "fp_id": 27131,
     "tff_rank": 37,
-    "agg_rank": 32.0,
-    "rank_change": -2
-  },
-  {
-    "rank": 28,
-    "name": "Kyren Williams",
-    "team": "LAR",
-    "position": "RB",
-    "position_rank": "RB28",
-    "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8150.jpg",
-    "injury_status": "Questionable",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [
-      {
-        "source": "espn",
-        "headline": "Fantasy football buzz: Judkins remains sidelined, could sit out again in Week 15",
-        "description": "Raheim Sanders and Dylan Sampson shined in Week 14 and could be asked for an encore on Sunday vs. the Giants.",
-        "story": "",
-        "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-        "timestamp": "2026-12-17T19:55:55Z",
-        "player_names": [
-          "Chase Brown",
-          "Raheim Sanders",
-          "Dylan Sampson",
-          "Tony Pollard",
-          "Gunnar Helm",
-          "Kyle Monangai",
-          "Luther Burden III",
-          "Breece Hall",
-          "Jonah Coleman",
-          "RJ Harvey",
-          "Pat Bryant",
-          "Saquon Barkley",
-          "Tank Bigsby",
-          "Woody Marks",
-          "Jawhar Jordan",
-          "Jacory Croskey-Merritt",
-          "Travis Etienne Jr",
-          "Juwan Johnson",
-          "Ted Hurst III",
-          "Emeka Egbuka",
-          "Cade Otton",
-          "Omarion Hampton",
-          "Ladd McConkey",
-          "Quentin Johnston",
-          "Tre Tucker",
-          "Blake Corum",
-          "Kyren Williams",
-          "Zach Charbonnet",
-          "Cam Skattebo",
-          "Josh Jacobs",
-          "Khalil Shakir",
-          "Sean Tucker",
-          "Bucky Irving",
-          "Josh Williams",
-          "Quinshon Judkins"
-        ],
-        "player_name": "Chase Brown",
-        "teams": [],
-        "type": "Story"
-      }
-    ],
-    "sleeper_id": "8150",
-    "fp_id": 23059,
-    "tff_rank": 16,
-    "agg_rank": 22.0,
-    "rank_change": 1
-  },
-  {
-    "rank": 29,
-    "name": "Jeremiyah Love",
-    "team": "ARI",
-    "position": "RB",
-    "position_rank": "RB29",
-    "bye": "14",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13287.jpg",
-    "injury_status": "IR",
-    "player_status": "Inactive",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [
-      {
-        "source": "espn",
-        "headline": "Fantasy football: Players to trade for, trade away in dynasty leagues",
-        "description": "With the fantasy regular season behind us, many in dynasty leagues are left looking ahead to next season and how to improve their team.",
-        "story": "",
-        "url": "https://www.espn.com/fantasy/football/story/_/id/50800222/fantasy-football-dynasty-league-trade",
-        "timestamp": "2026-12-17T11:44:38Z",
-        "player_names": [
-          "Jeremiyah Love",
-          "Pat Bryant",
-          "George Pickens",
-          "Ted Hurst III",
-          "Jayden Daniels",
-          "Blake Corum",
-          "Christian Watson",
-          "Javonte Williams",
-          "AJ Brown"
-        ],
-        "player_name": "Jeremiyah Love",
-        "teams": [],
-        "type": "Story"
-      }
-    ],
-    "sleeper_id": "13287",
-    "fp_id": 25403,
-    "tff_rank": 13,
-    "agg_rank": 21.0,
+    "agg_rank": 32.5,
     "rank_change": -1
   },
   {
-    "rank": 30,
+    "rank": 29,
     "name": "Braelon Allen",
     "team": "NYJ",
     "position": "RB",
-    "position_rank": "RB30",
+    "position_rank": "RB29",
     "bye": "13",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11576.jpg",
     "injury_status": "",
@@ -1824,15 +1822,15 @@
     "sleeper_id": "11576",
     "fp_id": 24346,
     "tff_rank": 66,
-    "agg_rank": 48.0,
-    "rank_change": 0
+    "agg_rank": 47.5,
+    "rank_change": 1
   },
   {
-    "rank": 31,
+    "rank": 30,
     "name": "Aaron Jones Sr.",
     "team": "MIN",
     "position": "RB",
-    "position_rank": "RB31",
+    "position_rank": "RB30",
     "bye": "6",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/4199.jpg",
     "injury_status": "",
@@ -1856,15 +1854,15 @@
     "sleeper_id": "4199",
     "fp_id": 16673,
     "tff_rank": 41,
-    "agg_rank": 36.0,
-    "rank_change": -4
+    "agg_rank": 35.5,
+    "rank_change": 1
   },
   {
-    "rank": 32,
+    "rank": 31,
     "name": "Travis Etienne Jr.",
     "team": "NO",
     "position": "RB",
-    "position_rank": "RB32",
+    "position_rank": "RB31",
     "bye": "8",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7543.jpg",
     "injury_status": "",
@@ -1888,8 +1886,40 @@
     "sleeper_id": "7543",
     "fp_id": 19231,
     "tff_rank": 18,
-    "agg_rank": 25.0,
-    "rank_change": -1
+    "agg_rank": 24.5,
+    "rank_change": 1
+  },
+  {
+    "rank": 32,
+    "name": "Jeremiyah Love",
+    "team": "ARI",
+    "position": "RB",
+    "position_rank": "RB32",
+    "bye": "14",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13287.jpg",
+    "injury_status": "IR",
+    "player_status": "Inactive",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "13287",
+    "fp_id": 25403,
+    "tff_rank": 13,
+    "agg_rank": 22.5,
+    "rank_change": -3
   },
   {
     "rank": 33,
@@ -1919,11 +1949,11 @@
     "news": [
       {
         "source": "espn",
-        "headline": "Fantasy football buzz: Judkins remains sidelined, could sit out again in Week 15",
-        "description": "Raheim Sanders and Dylan Sampson shined in Week 14 and could be asked for an encore on Sunday vs. the Giants.",
+        "headline": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+        "description": "Fantasy managers counting on 49ers players should start rooting for the Bears to keep winning.",
         "story": "",
         "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-        "timestamp": "2026-12-17T19:55:55Z",
+        "timestamp": "2026-12-18T13:50:15Z",
         "player_names": [
           "Chase Brown",
           "Raheim Sanders",
@@ -1962,7 +1992,10 @@
           "Quinshon Judkins"
         ],
         "player_name": "Chase Brown",
-        "teams": [],
+        "teams": [
+          "San Francisco 49ers",
+          "Los Angeles Chargers"
+        ],
         "type": "Story"
       }
     ],
@@ -1974,10 +2007,113 @@
   },
   {
     "rank": 34,
+    "name": "Woody Marks",
+    "team": "HOU",
+    "position": "RB",
+    "position_rank": "RB34",
+    "bye": "8",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12474.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [
+      {
+        "source": "espn",
+        "headline": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+        "description": "Fantasy managers counting on 49ers players should start rooting for the Bears to keep winning.",
+        "story": "",
+        "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+        "timestamp": "2026-12-18T13:50:15Z",
+        "player_names": [
+          "Chase Brown",
+          "Raheim Sanders",
+          "Dylan Sampson",
+          "Tony Pollard",
+          "Gunnar Helm",
+          "Kyle Monangai",
+          "Luther Burden III",
+          "Breece Hall",
+          "Jonah Coleman",
+          "RJ Harvey",
+          "Pat Bryant",
+          "Saquon Barkley",
+          "Tank Bigsby",
+          "Woody Marks",
+          "Jawhar Jordan",
+          "Jacory Croskey-Merritt",
+          "Travis Etienne Jr",
+          "Juwan Johnson",
+          "Ted Hurst III",
+          "Emeka Egbuka",
+          "Cade Otton",
+          "Omarion Hampton",
+          "Ladd McConkey",
+          "Quentin Johnston",
+          "Tre Tucker",
+          "Blake Corum",
+          "Kyren Williams",
+          "Zach Charbonnet",
+          "Cam Skattebo",
+          "Josh Jacobs",
+          "Khalil Shakir",
+          "Sean Tucker",
+          "Bucky Irving",
+          "Josh Williams",
+          "Quinshon Judkins"
+        ],
+        "player_name": "Chase Brown",
+        "teams": [
+          "San Francisco 49ers",
+          "Los Angeles Chargers"
+        ],
+        "type": "Story"
+      },
+      {
+        "source": "espn",
+        "headline": "Texans' run game has struggled to find its footing for a second straight season",
+        "description": "Houston traded for David Montgomery in the offseason to try to elevate its run, but the rushing attack has been worse.",
+        "story": "",
+        "url": "https://www.espn.com/nfl/story/_/id/50810492/texans-struggling-run-game-david-montgomery-woody-marks",
+        "timestamp": "2026-12-18T11:00:23Z",
+        "player_names": [
+          "David Montgomery",
+          "CJ Stroud",
+          "Woody Marks",
+          "Joe Mixon"
+        ],
+        "player_name": "David Montgomery",
+        "teams": [
+          "Houston Texans"
+        ],
+        "type": "Story"
+      }
+    ],
+    "sleeper_id": "12474",
+    "fp_id": 27520,
+    "tff_rank": 43,
+    "agg_rank": 38.5,
+    "rank_change": 1
+  },
+  {
+    "rank": 35,
     "name": "Justice Hill",
     "team": "BAL",
     "position": "RB",
-    "position_rank": "RB34",
+    "position_rank": "RB35",
     "bye": "13",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/5995.jpg",
     "injury_status": "",
@@ -2001,89 +2137,8 @@
     "sleeper_id": "5995",
     "fp_id": 18256,
     "tff_rank": 62,
-    "agg_rank": 48.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 35,
-    "name": "Woody Marks",
-    "team": "HOU",
-    "position": "RB",
-    "position_rank": "RB35",
-    "bye": "8",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12474.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [
-      {
-        "source": "espn",
-        "headline": "Fantasy football buzz: Judkins remains sidelined, could sit out again in Week 15",
-        "description": "Raheim Sanders and Dylan Sampson shined in Week 14 and could be asked for an encore on Sunday vs. the Giants.",
-        "story": "",
-        "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-        "timestamp": "2026-12-17T19:55:55Z",
-        "player_names": [
-          "Chase Brown",
-          "Raheim Sanders",
-          "Dylan Sampson",
-          "Tony Pollard",
-          "Gunnar Helm",
-          "Kyle Monangai",
-          "Luther Burden III",
-          "Breece Hall",
-          "Jonah Coleman",
-          "RJ Harvey",
-          "Pat Bryant",
-          "Saquon Barkley",
-          "Tank Bigsby",
-          "Woody Marks",
-          "Jawhar Jordan",
-          "Jacory Croskey-Merritt",
-          "Travis Etienne Jr",
-          "Juwan Johnson",
-          "Ted Hurst III",
-          "Emeka Egbuka",
-          "Cade Otton",
-          "Omarion Hampton",
-          "Ladd McConkey",
-          "Quentin Johnston",
-          "Tre Tucker",
-          "Blake Corum",
-          "Kyren Williams",
-          "Zach Charbonnet",
-          "Cam Skattebo",
-          "Josh Jacobs",
-          "Khalil Shakir",
-          "Sean Tucker",
-          "Bucky Irving",
-          "Josh Williams",
-          "Quinshon Judkins"
-        ],
-        "player_name": "Chase Brown",
-        "teams": [],
-        "type": "Story"
-      }
-    ],
-    "sleeper_id": "12474",
-    "fp_id": 27520,
-    "tff_rank": 43,
-    "agg_rank": 39.0,
-    "rank_change": 1
+    "agg_rank": 48.5,
+    "rank_change": -1
   },
   {
     "rank": 36,
@@ -2113,11 +2168,25 @@
     "news": [
       {
         "source": "espn",
-        "headline": "Fantasy football buzz: Judkins remains sidelined, could sit out again in Week 15",
-        "description": "Raheim Sanders and Dylan Sampson shined in Week 14 and could be asked for an encore on Sunday vs. the Giants.",
+        "headline": "Is Saquon Barkley a fantasy starter vs. the Seahawks?",
+        "description": "Is Saquon Barkley a fantasy starter vs. the Seahawks? ",
+        "story": "",
+        "url": "https://www.espn.com/video/clip/_/id/50818673/is-saquon-barkley-fantasy-starter-vs-seahawks",
+        "timestamp": "2026-12-18T15:57:18Z",
+        "player_names": [
+          "Saquon Barkley"
+        ],
+        "player_name": "Saquon Barkley",
+        "teams": [],
+        "type": "Media"
+      },
+      {
+        "source": "espn",
+        "headline": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+        "description": "Fantasy managers counting on 49ers players should start rooting for the Bears to keep winning.",
         "story": "",
         "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-        "timestamp": "2026-12-17T19:55:55Z",
+        "timestamp": "2026-12-18T13:50:15Z",
         "player_names": [
           "Chase Brown",
           "Raheim Sanders",
@@ -2156,7 +2225,10 @@
           "Quinshon Judkins"
         ],
         "player_name": "Chase Brown",
-        "teams": [],
+        "teams": [
+          "San Francisco 49ers",
+          "Los Angeles Chargers"
+        ],
         "type": "Story"
       }
     ],
@@ -2164,46 +2236,14 @@
     "fp_id": 17240,
     "tff_rank": 11,
     "agg_rank": 23.5,
-    "rank_change": -1
-  },
-  {
-    "rank": 37,
-    "name": "Jordan Mason",
-    "team": "MIN",
-    "position": "RB",
-    "position_rank": "RB37",
-    "bye": "6",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8408.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "8408",
-    "fp_id": 22969,
-    "tff_rank": 36,
-    "agg_rank": 36.5,
     "rank_change": 0
   },
   {
-    "rank": 38,
+    "rank": 37,
     "name": "Tyler Allgeier",
     "team": "ARI",
     "position": "RB",
-    "position_rank": "RB38",
+    "position_rank": "RB37",
     "bye": "14",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8132.jpg",
     "injury_status": "",
@@ -2227,8 +2267,40 @@
     "sleeper_id": "8132",
     "fp_id": 24172,
     "tff_rank": 47,
-    "agg_rank": 42.5,
+    "agg_rank": 42.0,
     "rank_change": 1
+  },
+  {
+    "rank": 38,
+    "name": "Jordan Mason",
+    "team": "MIN",
+    "position": "RB",
+    "position_rank": "RB38",
+    "bye": "6",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8408.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "8408",
+    "fp_id": 22969,
+    "tff_rank": 36,
+    "agg_rank": 37.0,
+    "rank_change": -1
   },
   {
     "rank": 39,
@@ -2260,14 +2332,46 @@
     "fp_id": 16423,
     "tff_rank": 63,
     "agg_rank": 51.0,
-    "rank_change": -1
+    "rank_change": 0
   },
   {
     "rank": 40,
+    "name": "Rico Dowdle",
+    "team": "PIT",
+    "position": "RB",
+    "position_rank": "RB40",
+    "bye": "9",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7021.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "7021",
+    "fp_id": 19647,
+    "tff_rank": 28,
+    "agg_rank": 34.0,
+    "rank_change": 1
+  },
+  {
+    "rank": 41,
     "name": "Raheim Sanders",
     "team": "CLE",
     "position": "RB",
-    "position_rank": "RB40",
+    "position_rank": "RB41",
     "bye": "11",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12472.jpg",
     "injury_status": "",
@@ -2290,11 +2394,11 @@
     "news": [
       {
         "source": "espn",
-        "headline": "Fantasy football buzz: Judkins remains sidelined, could sit out again in Week 15",
-        "description": "Raheim Sanders and Dylan Sampson shined in Week 14 and could be asked for an encore on Sunday vs. the Giants.",
+        "headline": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+        "description": "Fantasy managers counting on 49ers players should start rooting for the Bears to keep winning.",
         "story": "",
         "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-        "timestamp": "2026-12-17T19:55:55Z",
+        "timestamp": "2026-12-18T13:50:15Z",
         "player_names": [
           "Chase Brown",
           "Raheim Sanders",
@@ -2333,47 +2437,18 @@
           "Quinshon Judkins"
         ],
         "player_name": "Chase Brown",
-        "teams": [],
+        "teams": [
+          "San Francisco 49ers",
+          "Los Angeles Chargers"
+        ],
         "type": "Story"
       }
     ],
     "sleeper_id": "12472",
     "fp_id": 24351,
     "tff_rank": null,
-    "agg_rank": 40.0,
-    "rank_change": 4
-  },
-  {
-    "rank": 41,
-    "name": "Rico Dowdle",
-    "team": "PIT",
-    "position": "RB",
-    "position_rank": "RB41",
-    "bye": "9",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7021.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "7021",
-    "fp_id": 19647,
-    "tff_rank": 28,
-    "agg_rank": 34.5,
-    "rank_change": 0
+    "agg_rank": 41.0,
+    "rank_change": -1
   },
   {
     "rank": 42,
@@ -2405,7 +2480,7 @@
     "fp_id": 25885,
     "tff_rank": 76,
     "agg_rank": 59.0,
-    "rank_change": -2
+    "rank_change": 0
   },
   {
     "rank": 43,
@@ -2432,7 +2507,27 @@
       "cbs": null,
       "sleeper": null
     },
-    "news": [],
+    "news": [
+      {
+        "source": "espn",
+        "headline": "49ers take down Chargers to improve to 13-1",
+        "description": "49ers take down Chargers to improve to 13-1",
+        "story": "",
+        "url": "https://www.espn.com/video/clip/_/id/50815370/49ers-take-chargers-improve-13-1",
+        "timestamp": "2026-12-18T04:24:11Z",
+        "player_names": [
+          "Brock Purdy",
+          "Justin Herbert",
+          "Kaelon Black"
+        ],
+        "player_name": "Brock Purdy",
+        "teams": [
+          "Los Angeles Chargers",
+          "San Francisco 49ers"
+        ],
+        "type": "Media"
+      }
+    ],
     "sleeper_id": "13414",
     "fp_id": 28401,
     "tff_rank": 71,
@@ -2441,10 +2536,94 @@
   },
   {
     "rank": 44,
+    "name": "Jawhar Jordan",
+    "team": "HOU",
+    "position": "RB",
+    "position_rank": "RB44",
+    "bye": "8",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11588.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [
+      {
+        "source": "espn",
+        "headline": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+        "description": "Fantasy managers counting on 49ers players should start rooting for the Bears to keep winning.",
+        "story": "",
+        "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+        "timestamp": "2026-12-18T13:50:15Z",
+        "player_names": [
+          "Chase Brown",
+          "Raheim Sanders",
+          "Dylan Sampson",
+          "Tony Pollard",
+          "Gunnar Helm",
+          "Kyle Monangai",
+          "Luther Burden III",
+          "Breece Hall",
+          "Jonah Coleman",
+          "RJ Harvey",
+          "Pat Bryant",
+          "Saquon Barkley",
+          "Tank Bigsby",
+          "Woody Marks",
+          "Jawhar Jordan",
+          "Jacory Croskey-Merritt",
+          "Travis Etienne Jr",
+          "Juwan Johnson",
+          "Ted Hurst III",
+          "Emeka Egbuka",
+          "Cade Otton",
+          "Omarion Hampton",
+          "Ladd McConkey",
+          "Quentin Johnston",
+          "Tre Tucker",
+          "Blake Corum",
+          "Kyren Williams",
+          "Zach Charbonnet",
+          "Cam Skattebo",
+          "Josh Jacobs",
+          "Khalil Shakir",
+          "Sean Tucker",
+          "Bucky Irving",
+          "Josh Williams",
+          "Quinshon Judkins"
+        ],
+        "player_name": "Chase Brown",
+        "teams": [
+          "San Francisco 49ers",
+          "Los Angeles Chargers"
+        ],
+        "type": "Story"
+      }
+    ],
+    "sleeper_id": "11588",
+    "fp_id": 26329,
+    "tff_rank": null,
+    "agg_rank": 44.0,
+    "rank_change": 3
+  },
+  {
+    "rank": 45,
     "name": "Jaylen Wright",
     "team": "MIA",
     "position": "RB",
-    "position_rank": "RB44",
+    "position_rank": "RB45",
     "bye": "6",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11643.jpg",
     "injury_status": "",
@@ -2468,40 +2647,8 @@
     "sleeper_id": "11643",
     "fp_id": 25987,
     "tff_rank": 79,
-    "agg_rank": 61.5,
-    "rank_change": -2
-  },
-  {
-    "rank": 45,
-    "name": "Kaytron Allen",
-    "team": "MIA",
-    "position": "RB",
-    "position_rank": "RB45",
-    "bye": "6",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13405.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "13405",
-    "fp_id": 24362,
-    "tff_rank": 78,
-    "agg_rank": 61.5,
-    "rank_change": 0
+    "agg_rank": 62.0,
+    "rank_change": -1
   },
   {
     "rank": 46,
@@ -2537,91 +2684,10 @@
   },
   {
     "rank": 47,
-    "name": "Jawhar Jordan",
-    "team": "HOU",
-    "position": "RB",
-    "position_rank": "RB47",
-    "bye": "8",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11588.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [
-      {
-        "source": "espn",
-        "headline": "Fantasy football buzz: Judkins remains sidelined, could sit out again in Week 15",
-        "description": "Raheim Sanders and Dylan Sampson shined in Week 14 and could be asked for an encore on Sunday vs. the Giants.",
-        "story": "",
-        "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-        "timestamp": "2026-12-17T19:55:55Z",
-        "player_names": [
-          "Chase Brown",
-          "Raheim Sanders",
-          "Dylan Sampson",
-          "Tony Pollard",
-          "Gunnar Helm",
-          "Kyle Monangai",
-          "Luther Burden III",
-          "Breece Hall",
-          "Jonah Coleman",
-          "RJ Harvey",
-          "Pat Bryant",
-          "Saquon Barkley",
-          "Tank Bigsby",
-          "Woody Marks",
-          "Jawhar Jordan",
-          "Jacory Croskey-Merritt",
-          "Travis Etienne Jr",
-          "Juwan Johnson",
-          "Ted Hurst III",
-          "Emeka Egbuka",
-          "Cade Otton",
-          "Omarion Hampton",
-          "Ladd McConkey",
-          "Quentin Johnston",
-          "Tre Tucker",
-          "Blake Corum",
-          "Kyren Williams",
-          "Zach Charbonnet",
-          "Cam Skattebo",
-          "Josh Jacobs",
-          "Khalil Shakir",
-          "Sean Tucker",
-          "Bucky Irving",
-          "Josh Williams",
-          "Quinshon Judkins"
-        ],
-        "player_name": "Chase Brown",
-        "teams": [],
-        "type": "Story"
-      }
-    ],
-    "sleeper_id": "11588",
-    "fp_id": 26329,
-    "tff_rank": null,
-    "agg_rank": 47.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 48,
     "name": "Austin Ekeler",
     "team": "WAS",
     "position": "RB",
-    "position_rank": "RB48",
+    "position_rank": "RB47",
     "bye": "7",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/4663.jpg",
     "injury_status": "",
@@ -2645,8 +2711,40 @@
     "sleeper_id": "4663",
     "fp_id": 16483,
     "tff_rank": null,
-    "agg_rank": 48.0,
-    "rank_change": 0
+    "agg_rank": 47.0,
+    "rank_change": 1
+  },
+  {
+    "rank": 48,
+    "name": "Kaytron Allen",
+    "team": "MIA",
+    "position": "RB",
+    "position_rank": "RB48",
+    "bye": "6",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13405.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "13405",
+    "fp_id": 24362,
+    "tff_rank": 78,
+    "agg_rank": 63.0,
+    "rank_change": -3
   },
   {
     "rank": 49,
@@ -2714,13 +2812,13 @@
   },
   {
     "rank": 51,
-    "name": "Isiah Pacheco",
-    "team": "DET",
+    "name": "Josh Williams",
+    "team": "TB",
     "position": "RB",
     "position_rank": "RB51",
-    "bye": "6",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8205.jpg",
-    "injury_status": "Questionable",
+    "bye": "10",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12787.jpg",
+    "injury_status": "",
     "player_status": "Active",
     "ecr": {
       "avg": null,
@@ -2737,12 +2835,64 @@
       "cbs": null,
       "sleeper": null
     },
-    "news": [],
-    "sleeper_id": "8205",
-    "fp_id": 24333,
-    "tff_rank": 58,
-    "agg_rank": 54.5,
-    "rank_change": 1
+    "news": [
+      {
+        "source": "espn",
+        "headline": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+        "description": "Fantasy managers counting on 49ers players should start rooting for the Bears to keep winning.",
+        "story": "",
+        "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+        "timestamp": "2026-12-18T13:50:15Z",
+        "player_names": [
+          "Chase Brown",
+          "Raheim Sanders",
+          "Dylan Sampson",
+          "Tony Pollard",
+          "Gunnar Helm",
+          "Kyle Monangai",
+          "Luther Burden III",
+          "Breece Hall",
+          "Jonah Coleman",
+          "RJ Harvey",
+          "Pat Bryant",
+          "Saquon Barkley",
+          "Tank Bigsby",
+          "Woody Marks",
+          "Jawhar Jordan",
+          "Jacory Croskey-Merritt",
+          "Travis Etienne Jr",
+          "Juwan Johnson",
+          "Ted Hurst III",
+          "Emeka Egbuka",
+          "Cade Otton",
+          "Omarion Hampton",
+          "Ladd McConkey",
+          "Quentin Johnston",
+          "Tre Tucker",
+          "Blake Corum",
+          "Kyren Williams",
+          "Zach Charbonnet",
+          "Cam Skattebo",
+          "Josh Jacobs",
+          "Khalil Shakir",
+          "Sean Tucker",
+          "Bucky Irving",
+          "Josh Williams",
+          "Quinshon Judkins"
+        ],
+        "player_name": "Chase Brown",
+        "teams": [
+          "San Francisco 49ers",
+          "Los Angeles Chargers"
+        ],
+        "type": "Story"
+      }
+    ],
+    "sleeper_id": "12787",
+    "fp_id": 27444,
+    "tff_rank": null,
+    "agg_rank": 51.0,
+    "rank_change": 6
   },
   {
     "rank": 52,
@@ -2774,46 +2924,14 @@
     "fp_id": 28108,
     "tff_rank": 52,
     "agg_rank": 52.0,
-    "rank_change": 2
-  },
-  {
-    "rank": 53,
-    "name": "Alvin Kamara",
-    "team": "NO",
-    "position": "RB",
-    "position_rank": "RB53",
-    "bye": "8",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/4035.jpg",
-    "injury_status": "Questionable",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "4035",
-    "fp_id": 16421,
-    "tff_rank": 54,
-    "agg_rank": 53.5,
     "rank_change": 0
   },
   {
-    "rank": 54,
+    "rank": 53,
     "name": "Audric Estime",
     "team": "NO",
     "position": "RB",
-    "position_rank": "RB54",
+    "position_rank": "RB53",
     "bye": "8",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11579.jpg",
     "injury_status": "",
@@ -2837,15 +2955,15 @@
     "sleeper_id": "11579",
     "fp_id": 23054,
     "tff_rank": null,
-    "agg_rank": 54.0,
+    "agg_rank": 53.0,
     "rank_change": 1
   },
   {
-    "rank": 55,
+    "rank": 54,
     "name": "Jonathon Brooks",
     "team": "CAR",
     "position": "RB",
-    "position_rank": "RB55",
+    "position_rank": "RB54",
     "bye": "5",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11583.jpg",
     "injury_status": "",
@@ -2869,15 +2987,15 @@
     "sleeper_id": "11583",
     "fp_id": 26148,
     "tff_rank": 35,
-    "agg_rank": 45.0,
+    "agg_rank": 44.5,
     "rank_change": 1
   },
   {
-    "rank": 56,
+    "rank": 55,
     "name": "Rachaad White",
     "team": "WAS",
     "position": "RB",
-    "position_rank": "RB56",
+    "position_rank": "RB55",
     "bye": "7",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8136.jpg",
     "injury_status": "",
@@ -2901,98 +3019,17 @@
     "sleeper_id": "8136",
     "fp_id": 23891,
     "tff_rank": 40,
-    "agg_rank": 48.0,
+    "agg_rank": 47.5,
     "rank_change": 1
   },
   {
-    "rank": 57,
-    "name": "Josh Williams",
-    "team": "TB",
+    "rank": 56,
+    "name": "Isiah Pacheco",
+    "team": "DET",
     "position": "RB",
-    "position_rank": "RB57",
-    "bye": "10",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12787.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [
-      {
-        "source": "espn",
-        "headline": "Fantasy football buzz: Judkins remains sidelined, could sit out again in Week 15",
-        "description": "Raheim Sanders and Dylan Sampson shined in Week 14 and could be asked for an encore on Sunday vs. the Giants.",
-        "story": "",
-        "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-        "timestamp": "2026-12-17T19:55:55Z",
-        "player_names": [
-          "Chase Brown",
-          "Raheim Sanders",
-          "Dylan Sampson",
-          "Tony Pollard",
-          "Gunnar Helm",
-          "Kyle Monangai",
-          "Luther Burden III",
-          "Breece Hall",
-          "Jonah Coleman",
-          "RJ Harvey",
-          "Pat Bryant",
-          "Saquon Barkley",
-          "Tank Bigsby",
-          "Woody Marks",
-          "Jawhar Jordan",
-          "Jacory Croskey-Merritt",
-          "Travis Etienne Jr",
-          "Juwan Johnson",
-          "Ted Hurst III",
-          "Emeka Egbuka",
-          "Cade Otton",
-          "Omarion Hampton",
-          "Ladd McConkey",
-          "Quentin Johnston",
-          "Tre Tucker",
-          "Blake Corum",
-          "Kyren Williams",
-          "Zach Charbonnet",
-          "Cam Skattebo",
-          "Josh Jacobs",
-          "Khalil Shakir",
-          "Sean Tucker",
-          "Bucky Irving",
-          "Josh Williams",
-          "Quinshon Judkins"
-        ],
-        "player_name": "Chase Brown",
-        "teams": [],
-        "type": "Story"
-      }
-    ],
-    "sleeper_id": "12787",
-    "fp_id": 27444,
-    "tff_rank": null,
-    "agg_rank": 57.0,
-    "rank_change": 2
-  },
-  {
-    "rank": 58,
-    "name": "Quinshon Judkins",
-    "team": "CLE",
-    "position": "RB",
-    "position_rank": "RB58",
-    "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12512.jpg",
+    "position_rank": "RB56",
+    "bye": "6",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8205.jpg",
     "injury_status": "Questionable",
     "player_status": "Active",
     "ecr": {
@@ -3010,68 +3047,19 @@
       "cbs": null,
       "sleeper": null
     },
-    "news": [
-      {
-        "source": "espn",
-        "headline": "Fantasy football buzz: Judkins remains sidelined, could sit out again in Week 15",
-        "description": "Raheim Sanders and Dylan Sampson shined in Week 14 and could be asked for an encore on Sunday vs. the Giants.",
-        "story": "",
-        "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-        "timestamp": "2026-12-17T19:55:55Z",
-        "player_names": [
-          "Chase Brown",
-          "Raheim Sanders",
-          "Dylan Sampson",
-          "Tony Pollard",
-          "Gunnar Helm",
-          "Kyle Monangai",
-          "Luther Burden III",
-          "Breece Hall",
-          "Jonah Coleman",
-          "RJ Harvey",
-          "Pat Bryant",
-          "Saquon Barkley",
-          "Tank Bigsby",
-          "Woody Marks",
-          "Jawhar Jordan",
-          "Jacory Croskey-Merritt",
-          "Travis Etienne Jr",
-          "Juwan Johnson",
-          "Ted Hurst III",
-          "Emeka Egbuka",
-          "Cade Otton",
-          "Omarion Hampton",
-          "Ladd McConkey",
-          "Quentin Johnston",
-          "Tre Tucker",
-          "Blake Corum",
-          "Kyren Williams",
-          "Zach Charbonnet",
-          "Cam Skattebo",
-          "Josh Jacobs",
-          "Khalil Shakir",
-          "Sean Tucker",
-          "Bucky Irving",
-          "Josh Williams",
-          "Quinshon Judkins"
-        ],
-        "player_name": "Chase Brown",
-        "teams": [],
-        "type": "Story"
-      }
-    ],
-    "sleeper_id": "12512",
-    "fp_id": 25391,
-    "tff_rank": 22,
-    "agg_rank": 40.0,
-    "rank_change": -7
+    "news": [],
+    "sleeper_id": "8205",
+    "fp_id": 24333,
+    "tff_rank": 58,
+    "agg_rank": 57.0,
+    "rank_change": -5
   },
   {
-    "rank": 59,
+    "rank": 57,
     "name": "Ty Johnson",
     "team": "BUF",
     "position": "RB",
-    "position_rank": "RB59",
+    "position_rank": "RB57",
     "bye": "7",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/6039.jpg",
     "injury_status": "",
@@ -3095,18 +3083,18 @@
     "sleeper_id": "6039",
     "fp_id": 18406,
     "tff_rank": 65,
-    "agg_rank": 62.0,
-    "rank_change": -1
+    "agg_rank": 61.0,
+    "rank_change": 2
   },
   {
-    "rank": 60,
-    "name": "Corey Kiner",
-    "team": "NE",
+    "rank": 58,
+    "name": "Ollie Gordon II",
+    "team": "MIA",
     "position": "RB",
-    "position_rank": "RB60",
-    "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12491.jpg",
-    "injury_status": "",
+    "position_rank": "RB58",
+    "bye": "6",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12495.jpg",
+    "injury_status": "Questionable",
     "player_status": "Active",
     "ecr": {
       "avg": null,
@@ -3124,18 +3112,50 @@
       "sleeper": null
     },
     "news": [],
-    "sleeper_id": "12491",
-    "fp_id": 22997,
-    "tff_rank": null,
-    "agg_rank": 60.0,
-    "rank_change": 1
+    "sleeper_id": "12495",
+    "fp_id": 25984,
+    "tff_rank": 89,
+    "agg_rank": 73.5,
+    "rank_change": 8
   },
   {
-    "rank": 61,
+    "rank": 59,
+    "name": "Alvin Kamara",
+    "team": "NO",
+    "position": "RB",
+    "position_rank": "RB59",
+    "bye": "8",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/4035.jpg",
+    "injury_status": "Questionable",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "4035",
+    "fp_id": 16421,
+    "tff_rank": 54,
+    "agg_rank": 56.5,
+    "rank_change": -6
+  },
+  {
+    "rank": 60,
     "name": "Keaton Mitchell",
     "team": "LAC",
     "position": "RB",
-    "position_rank": "RB61",
+    "position_rank": "RB60",
     "bye": "7",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/9511.jpg",
     "injury_status": "",
@@ -3159,79 +3179,47 @@
     "sleeper_id": "9511",
     "fp_id": 25360,
     "tff_rank": 46,
-    "agg_rank": 53.5,
-    "rank_change": 2
+    "agg_rank": 53.0,
+    "rank_change": 1
+  },
+  {
+    "rank": 61,
+    "name": "Corey Kiner",
+    "team": "NE",
+    "position": "RB",
+    "position_rank": "RB61",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12491.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "12491",
+    "fp_id": 22997,
+    "tff_rank": null,
+    "agg_rank": 61.0,
+    "rank_change": -1
   },
   {
     "rank": 62,
-    "name": "Devin Singletary",
-    "team": "NYG",
-    "position": "RB",
-    "position_rank": "RB62",
-    "bye": "8",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/6130.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "6130",
-    "fp_id": 18280,
-    "tff_rank": 82,
-    "agg_rank": 72.0,
-    "rank_change": 4
-  },
-  {
-    "rank": 63,
-    "name": "Will Shipley",
-    "team": "PHI",
-    "position": "RB",
-    "position_rank": "RB63",
-    "bye": "10",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11577.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "11577",
-    "fp_id": 22930,
-    "tff_rank": 88,
-    "agg_rank": 75.5,
-    "rank_change": 2
-  },
-  {
-    "rank": 64,
     "name": "Chris Brooks",
     "team": "GB",
     "position": "RB",
-    "position_rank": "RB64",
+    "position_rank": "RB62",
     "bye": "11",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11370.jpg",
     "injury_status": "",
@@ -3255,15 +3243,15 @@
     "sleeper_id": "11370",
     "fp_id": 25823,
     "tff_rank": 70,
-    "agg_rank": 67.0,
-    "rank_change": 3
+    "agg_rank": 66.0,
+    "rank_change": 2
   },
   {
-    "rank": 65,
+    "rank": 63,
     "name": "Tank Bigsby",
     "team": "PHI",
     "position": "RB",
-    "position_rank": "RB65",
+    "position_rank": "RB63",
     "bye": "10",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/9225.jpg",
     "injury_status": "",
@@ -3286,11 +3274,11 @@
     "news": [
       {
         "source": "espn",
-        "headline": "Fantasy football buzz: Judkins remains sidelined, could sit out again in Week 15",
-        "description": "Raheim Sanders and Dylan Sampson shined in Week 14 and could be asked for an encore on Sunday vs. the Giants.",
+        "headline": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+        "description": "Fantasy managers counting on 49ers players should start rooting for the Bears to keep winning.",
         "story": "",
         "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-        "timestamp": "2026-12-17T19:55:55Z",
+        "timestamp": "2026-12-18T13:50:15Z",
         "player_names": [
           "Chase Brown",
           "Raheim Sanders",
@@ -3329,25 +3317,28 @@
           "Quinshon Judkins"
         ],
         "player_name": "Chase Brown",
-        "teams": [],
+        "teams": [
+          "San Francisco 49ers",
+          "Los Angeles Chargers"
+        ],
         "type": "Story"
       }
     ],
     "sleeper_id": "9225",
     "fp_id": 22908,
     "tff_rank": 51,
-    "agg_rank": 58.0,
-    "rank_change": -1
+    "agg_rank": 57.0,
+    "rank_change": 2
   },
   {
-    "rank": 66,
-    "name": "Ollie Gordon II",
-    "team": "MIA",
+    "rank": 64,
+    "name": "Devin Singletary",
+    "team": "NYG",
     "position": "RB",
-    "position_rank": "RB66",
-    "bye": "6",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12495.jpg",
-    "injury_status": "Questionable",
+    "position_rank": "RB64",
+    "bye": "8",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/6130.jpg",
+    "injury_status": "",
     "player_status": "Active",
     "ecr": {
       "avg": null,
@@ -3365,11 +3356,127 @@
       "sleeper": null
     },
     "news": [],
-    "sleeper_id": "12495",
-    "fp_id": 25984,
-    "tff_rank": 89,
-    "agg_rank": 77.5,
-    "rank_change": -4
+    "sleeper_id": "6130",
+    "fp_id": 18280,
+    "tff_rank": 82,
+    "agg_rank": 73.0,
+    "rank_change": -2
+  },
+  {
+    "rank": 65,
+    "name": "Will Shipley",
+    "team": "PHI",
+    "position": "RB",
+    "position_rank": "RB65",
+    "bye": "10",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11577.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "11577",
+    "fp_id": 22930,
+    "tff_rank": 88,
+    "agg_rank": 76.5,
+    "rank_change": -2
+  },
+  {
+    "rank": 66,
+    "name": "Quinshon Judkins",
+    "team": "CLE",
+    "position": "RB",
+    "position_rank": "RB66",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12512.jpg",
+    "injury_status": "Questionable",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [
+      {
+        "source": "espn",
+        "headline": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+        "description": "Fantasy managers counting on 49ers players should start rooting for the Bears to keep winning.",
+        "story": "",
+        "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+        "timestamp": "2026-12-18T13:50:15Z",
+        "player_names": [
+          "Chase Brown",
+          "Raheim Sanders",
+          "Dylan Sampson",
+          "Tony Pollard",
+          "Gunnar Helm",
+          "Kyle Monangai",
+          "Luther Burden III",
+          "Breece Hall",
+          "Jonah Coleman",
+          "RJ Harvey",
+          "Pat Bryant",
+          "Saquon Barkley",
+          "Tank Bigsby",
+          "Woody Marks",
+          "Jawhar Jordan",
+          "Jacory Croskey-Merritt",
+          "Travis Etienne Jr",
+          "Juwan Johnson",
+          "Ted Hurst III",
+          "Emeka Egbuka",
+          "Cade Otton",
+          "Omarion Hampton",
+          "Ladd McConkey",
+          "Quentin Johnston",
+          "Tre Tucker",
+          "Blake Corum",
+          "Kyren Williams",
+          "Zach Charbonnet",
+          "Cam Skattebo",
+          "Josh Jacobs",
+          "Khalil Shakir",
+          "Sean Tucker",
+          "Bucky Irving",
+          "Josh Williams",
+          "Quinshon Judkins"
+        ],
+        "player_name": "Chase Brown",
+        "teams": [
+          "San Francisco 49ers",
+          "Los Angeles Chargers"
+        ],
+        "type": "Story"
+      }
+    ],
+    "sleeper_id": "12512",
+    "fp_id": 25391,
+    "tff_rank": 22,
+    "agg_rank": 44.0,
+    "rank_change": -8
   },
   {
     "rank": 67,
@@ -3401,7 +3508,7 @@
     "fp_id": 11798,
     "tff_rank": null,
     "agg_rank": 67.0,
-    "rank_change": 2
+    "rank_change": 0
   },
   {
     "rank": 68,
@@ -3465,7 +3572,7 @@
     "fp_id": 26191,
     "tff_rank": 72,
     "agg_rank": 70.5,
-    "rank_change": 1
+    "rank_change": 0
   },
   {
     "rank": 70,
@@ -3497,14 +3604,462 @@
     "fp_id": 27165,
     "tff_rank": 75,
     "agg_rank": 72.5,
-    "rank_change": 1
+    "rank_change": 0
   },
   {
     "rank": 71,
+    "name": "Kendre Miller",
+    "team": "DAL",
+    "position": "RB",
+    "position_rank": "RB71",
+    "bye": "14",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/9757.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "9757",
+    "fp_id": 24360,
+    "tff_rank": null,
+    "agg_rank": 71.0,
+    "rank_change": 2
+  },
+  {
+    "rank": 72,
+    "name": "Ameer Abdullah",
+    "team": "JAX",
+    "position": "RB",
+    "position_rank": "RB72",
+    "bye": "7",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/2359.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "2359",
+    "fp_id": 13924,
+    "tff_rank": null,
+    "agg_rank": 72.0,
+    "rank_change": 0
+  },
+  {
+    "rank": 73,
+    "name": "Tyler Badie",
+    "team": "DEN",
+    "position": "RB",
+    "position_rank": "RB73",
+    "bye": "10",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8208.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "8208",
+    "fp_id": 23812,
+    "tff_rank": null,
+    "agg_rank": 73.0,
+    "rank_change": 1
+  },
+  {
+    "rank": 74,
+    "name": "Nicholas Singleton",
+    "team": "TEN",
+    "position": "RB",
+    "position_rank": "RB74",
+    "bye": "9",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13288.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "13288",
+    "fp_id": 24343,
+    "tff_rank": null,
+    "agg_rank": 74.0,
+    "rank_change": 7
+  },
+  {
+    "rank": 75,
+    "name": "DJ Giddens",
+    "team": "IND",
+    "position": "RB",
+    "position_rank": "RB75",
+    "bye": "13",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12471.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "12471",
+    "fp_id": 27097,
+    "tff_rank": 86,
+    "agg_rank": 80.5,
+    "rank_change": 0
+  },
+  {
+    "rank": 76,
+    "name": "LeQuint Allen Jr.",
+    "team": "JAX",
+    "position": "RB",
+    "position_rank": "RB76",
+    "bye": "7",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12544.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "12544",
+    "fp_id": 27285,
+    "tff_rank": 67,
+    "agg_rank": 71.5,
+    "rank_change": 3
+  },
+  {
+    "rank": 77,
+    "name": "Khalil Herbert",
+    "team": "ATL",
+    "position": "RB",
+    "position_rank": "RB77",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7608.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "7608",
+    "fp_id": 22763,
+    "tff_rank": null,
+    "agg_rank": 77.0,
+    "rank_change": -1
+  },
+  {
+    "rank": 78,
+    "name": "Seth McGowan",
+    "team": "IND",
+    "position": "RB",
+    "position_rank": "RB78",
+    "bye": "13",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13424.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "13424",
+    "fp_id": 23079,
+    "tff_rank": 83,
+    "agg_rank": 80.5,
+    "rank_change": 8
+  },
+  {
+    "rank": 79,
+    "name": "Emari Demercado",
+    "team": "HOU",
+    "position": "RB",
+    "position_rank": "RB79",
+    "bye": "8",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11199.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "11199",
+    "fp_id": 25654,
+    "tff_rank": 81,
+    "agg_rank": 80.0,
+    "rank_change": 1
+  },
+  {
+    "rank": 80,
+    "name": "Sione Vaki",
+    "team": "DET",
+    "position": "RB",
+    "position_rank": "RB80",
+    "bye": "6",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11729.jpg",
+    "injury_status": "Questionable",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "11729",
+    "fp_id": 26309,
+    "tff_rank": null,
+    "agg_rank": 80.0,
+    "rank_change": -3
+  },
+  {
+    "rank": 81,
+    "name": "DeeJay Dallas",
+    "team": "MIN",
+    "position": "RB",
+    "position_rank": "RB81",
+    "bye": "6",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/6931.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "6931",
+    "fp_id": 19521,
+    "tff_rank": null,
+    "agg_rank": 81.0,
+    "rank_change": 2
+  },
+  {
+    "rank": 82,
+    "name": "Bam Knight",
+    "team": "ARI",
+    "position": "RB",
+    "position_rank": "RB82",
+    "bye": "14",
+    "headshot_url": "",
+    "injury_status": "",
+    "player_status": "",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": null,
+    "fp_id": 24901,
+    "tff_rank": null,
+    "agg_rank": 82.0,
+    "rank_change": 2
+  },
+  {
+    "rank": 83,
+    "name": "Lan Larison",
+    "team": "NE",
+    "position": "RB",
+    "position_rank": "RB83",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12969.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "12969",
+    "fp_id": 27498,
+    "tff_rank": null,
+    "agg_rank": 83.0,
+    "rank_change": -1
+  },
+  {
+    "rank": 84,
+    "name": "Jam Miller",
+    "team": "ATL",
+    "position": "RB",
+    "position_rank": "RB84",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13403.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "13403",
+    "fp_id": 27326,
+    "tff_rank": null,
+    "agg_rank": 84.0,
+    "rank_change": 5
+  },
+  {
+    "rank": 85,
     "name": "Bucky Irving",
     "team": "TB",
     "position": "RB",
-    "position_rank": "RB71",
+    "position_rank": "RB85",
     "bye": "10",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11584.jpg",
     "injury_status": "Questionable",
@@ -3527,27 +4082,11 @@
     "news": [
       {
         "source": "espn",
-        "headline": "Robinson supporting Irving as RB says on IG, 'I'm not a football player anymore'",
-        "description": "Buccaneers offensive coordinator Zac Robinson said Thursday that everyone on the team is supporting the star running back.",
-        "story": "",
-        "url": "https://www.espn.com/nfl/story/_/id/50811373/buccaneers-oc-zac-robinson-says-supporting-bucky-irving",
-        "timestamp": "2026-12-17T21:54:49Z",
-        "player_names": [
-          "Bucky Irving"
-        ],
-        "player_name": "Bucky Irving",
-        "teams": [
-          "Tampa Bay Buccaneers"
-        ],
-        "type": "HeadlineNews"
-      },
-      {
-        "source": "espn",
-        "headline": "Fantasy football buzz: Judkins remains sidelined, could sit out again in Week 15",
-        "description": "Raheim Sanders and Dylan Sampson shined in Week 14 and could be asked for an encore on Sunday vs. the Giants.",
+        "headline": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+        "description": "Fantasy managers counting on 49ers players should start rooting for the Bears to keep winning.",
         "story": "",
         "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-        "timestamp": "2026-12-17T19:55:55Z",
+        "timestamp": "2026-12-18T13:50:15Z",
         "player_names": [
           "Chase Brown",
           "Raheim Sanders",
@@ -3586,726 +4125,25 @@
           "Quinshon Judkins"
         ],
         "player_name": "Chase Brown",
-        "teams": [],
+        "teams": [
+          "San Francisco 49ers",
+          "Los Angeles Chargers"
+        ],
         "type": "Story"
       }
     ],
     "sleeper_id": "11584",
     "fp_id": 25981,
     "tff_rank": 19,
-    "agg_rank": 45.0,
-    "rank_change": -11
-  },
-  {
-    "rank": 72,
-    "name": "Ameer Abdullah",
-    "team": "JAX",
-    "position": "RB",
-    "position_rank": "RB72",
-    "bye": "7",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/2359.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "2359",
-    "fp_id": 13924,
-    "tff_rank": null,
-    "agg_rank": 72.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 73,
-    "name": "Kendre Miller",
-    "team": "DAL",
-    "position": "RB",
-    "position_rank": "RB73",
-    "bye": "14",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/9757.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "9757",
-    "fp_id": 24360,
-    "tff_rank": null,
-    "agg_rank": 73.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 74,
-    "name": "Tyler Badie",
-    "team": "DEN",
-    "position": "RB",
-    "position_rank": "RB74",
-    "bye": "10",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8208.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "8208",
-    "fp_id": 23812,
-    "tff_rank": null,
-    "agg_rank": 74.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 75,
-    "name": "DJ Giddens",
-    "team": "IND",
-    "position": "RB",
-    "position_rank": "RB75",
-    "bye": "13",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12471.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "12471",
-    "fp_id": 27097,
-    "tff_rank": 86,
-    "agg_rank": 80.5,
-    "rank_change": 3
-  },
-  {
-    "rank": 76,
-    "name": "Khalil Herbert",
-    "team": "ATL",
-    "position": "RB",
-    "position_rank": "RB76",
-    "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7608.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "7608",
-    "fp_id": 22763,
-    "tff_rank": null,
-    "agg_rank": 76.0,
-    "rank_change": 1
-  },
-  {
-    "rank": 77,
-    "name": "Sione Vaki",
-    "team": "DET",
-    "position": "RB",
-    "position_rank": "RB77",
-    "bye": "6",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11729.jpg",
-    "injury_status": "Questionable",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "11729",
-    "fp_id": 26309,
-    "tff_rank": null,
-    "agg_rank": 77.0,
-    "rank_change": -2
-  },
-  {
-    "rank": 78,
-    "name": "Chris Rodriguez Jr.",
-    "team": "JAX",
-    "position": "RB",
-    "position_rank": "RB78",
-    "bye": "7",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/10219.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "10219",
-    "fp_id": 22986,
-    "tff_rank": 44,
-    "agg_rank": 61.0,
-    "rank_change": -2
-  },
-  {
-    "rank": 79,
-    "name": "LeQuint Allen Jr.",
-    "team": "JAX",
-    "position": "RB",
-    "position_rank": "RB79",
-    "bye": "7",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12544.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "12544",
-    "fp_id": 27285,
-    "tff_rank": 67,
-    "agg_rank": 73.0,
-    "rank_change": 4
-  },
-  {
-    "rank": 80,
-    "name": "Emari Demercado",
-    "team": "HOU",
-    "position": "RB",
-    "position_rank": "RB80",
-    "bye": "8",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11199.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "11199",
-    "fp_id": 25654,
-    "tff_rank": 81,
-    "agg_rank": 80.5,
-    "rank_change": -1
-  },
-  {
-    "rank": 81,
-    "name": "Nicholas Singleton",
-    "team": "TEN",
-    "position": "RB",
-    "position_rank": "RB81",
-    "bye": "9",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13288.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "13288",
-    "fp_id": 24343,
-    "tff_rank": 64,
-    "agg_rank": 72.5,
-    "rank_change": 1
-  },
-  {
-    "rank": 82,
-    "name": "Lan Larison",
-    "team": "NE",
-    "position": "RB",
-    "position_rank": "RB82",
-    "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12969.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "12969",
-    "fp_id": 27498,
-    "tff_rank": null,
-    "agg_rank": 82.0,
-    "rank_change": 2
-  },
-  {
-    "rank": 83,
-    "name": "DeeJay Dallas",
-    "team": "MIN",
-    "position": "RB",
-    "position_rank": "RB83",
-    "bye": "6",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/6931.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "6931",
-    "fp_id": 19521,
-    "tff_rank": null,
-    "agg_rank": 83.0,
-    "rank_change": 3
-  },
-  {
-    "rank": 84,
-    "name": "Bam Knight",
-    "team": "ARI",
-    "position": "RB",
-    "position_rank": "RB84",
-    "bye": "14",
-    "headshot_url": "",
-    "injury_status": "",
-    "player_status": "",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": null,
-    "fp_id": 24901,
-    "tff_rank": null,
-    "agg_rank": 84.0,
-    "rank_change": 6
-  },
-  {
-    "rank": 85,
-    "name": "MarShawn Lloyd",
-    "team": "GB",
-    "position": "RB",
-    "position_rank": "RB85",
-    "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11581.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "11581",
-    "fp_id": 23118,
-    "tff_rank": 34,
-    "agg_rank": 59.5,
-    "rank_change": -4
+    "agg_rank": 52.0,
+    "rank_change": -14
   },
   {
     "rank": 86,
-    "name": "Seth McGowan",
-    "team": "IND",
-    "position": "RB",
-    "position_rank": "RB86",
-    "bye": "13",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13424.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "13424",
-    "fp_id": 23079,
-    "tff_rank": 83,
-    "agg_rank": 84.5,
-    "rank_change": -6
-  },
-  {
-    "rank": 87,
-    "name": "Trevor Etienne",
-    "team": "CAR",
-    "position": "RB",
-    "position_rank": "RB87",
-    "bye": "5",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12531.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "12531",
-    "fp_id": 25393,
-    "tff_rank": 87,
-    "agg_rank": 87.0,
-    "rank_change": -2
-  },
-  {
-    "rank": 88,
-    "name": "Amar Johnson",
-    "team": "LAC",
-    "position": "RB",
-    "position_rank": "RB88",
-    "bye": "7",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12928.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "12928",
-    "fp_id": 27696,
-    "tff_rank": null,
-    "agg_rank": 88.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 89,
-    "name": "Jam Miller",
-    "team": "ATL",
-    "position": "RB",
-    "position_rank": "RB89",
-    "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13403.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "13403",
-    "fp_id": 27326,
-    "tff_rank": null,
-    "agg_rank": 89.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 90,
-    "name": "Roschon Johnson",
-    "team": "CHI",
-    "position": "RB",
-    "position_rank": "RB90",
-    "bye": "10",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/10235.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "10235",
-    "fp_id": 25322,
-    "tff_rank": null,
-    "agg_rank": 90.0,
-    "rank_change": -3
-  },
-  {
-    "rank": 91,
-    "name": "Dylan Laube",
-    "team": "LV",
-    "position": "RB",
-    "position_rank": "RB91",
-    "bye": "13",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11574.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "11574",
-    "fp_id": 26194,
-    "tff_rank": null,
-    "agg_rank": 91.0,
-    "rank_change": 2
-  },
-  {
-    "rank": 92,
-    "name": "Jashaun Corbin",
-    "team": "DAL",
-    "position": "RB",
-    "position_rank": "RB92",
-    "bye": "14",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8194.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "8194",
-    "fp_id": 22948,
-    "tff_rank": null,
-    "agg_rank": 92.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 93,
-    "name": "Brian Robinson Jr.",
-    "team": "ATL",
-    "position": "RB",
-    "position_rank": "RB93",
-    "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8154.jpg",
-    "injury_status": "IR",
-    "player_status": "Inactive",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "8154",
-    "fp_id": 20094,
-    "tff_rank": 53,
-    "agg_rank": 73.0,
-    "rank_change": 5
-  },
-  {
-    "rank": 94,
     "name": "Hunter Luepke",
     "team": "DAL",
     "position": "RB",
-    "position_rank": "RB94",
+    "position_rank": "RB86",
     "bye": "14",
     "headshot_url": "",
     "injury_status": "",
@@ -4329,15 +4167,143 @@
     "sleeper_id": null,
     "fp_id": 25941,
     "tff_rank": null,
-    "agg_rank": 94.0,
-    "rank_change": 3
+    "agg_rank": 86.0,
+    "rank_change": 8
   },
   {
-    "rank": 95,
+    "rank": 87,
+    "name": "Dylan Laube",
+    "team": "LV",
+    "position": "RB",
+    "position_rank": "RB87",
+    "bye": "13",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11574.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "11574",
+    "fp_id": 26194,
+    "tff_rank": null,
+    "agg_rank": 87.0,
+    "rank_change": 4
+  },
+  {
+    "rank": 88,
+    "name": "Trevor Etienne",
+    "team": "CAR",
+    "position": "RB",
+    "position_rank": "RB88",
+    "bye": "5",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12531.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "12531",
+    "fp_id": 25393,
+    "tff_rank": 87,
+    "agg_rank": 87.5,
+    "rank_change": -1
+  },
+  {
+    "rank": 89,
+    "name": "Chris Rodriguez Jr.",
+    "team": "JAX",
+    "position": "RB",
+    "position_rank": "RB89",
+    "bye": "7",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/10219.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "10219",
+    "fp_id": 22986,
+    "tff_rank": 44,
+    "agg_rank": 66.5,
+    "rank_change": -11
+  },
+  {
+    "rank": 90,
+    "name": "MarShawn Lloyd",
+    "team": "GB",
+    "position": "RB",
+    "position_rank": "RB90",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11581.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "11581",
+    "fp_id": 23118,
+    "tff_rank": 34,
+    "agg_rank": 62.0,
+    "rank_change": -5
+  },
+  {
+    "rank": 91,
     "name": "Reggie Gilliam",
     "team": "NE",
     "position": "RB",
-    "position_rank": "RB95",
+    "position_rank": "RB91",
     "bye": "11",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7204.jpg",
     "injury_status": "Questionable",
@@ -4361,19 +4327,19 @@
     "sleeper_id": "7204",
     "fp_id": 19844,
     "tff_rank": null,
-    "agg_rank": 95.0,
-    "rank_change": 1
+    "agg_rank": 91.0,
+    "rank_change": 4
   },
   {
-    "rank": 96,
-    "name": "Jaleel McLaughlin",
-    "team": "LAC",
+    "rank": 92,
+    "name": "Brian Robinson Jr.",
+    "team": "ATL",
     "position": "RB",
-    "position_rank": "RB96",
-    "bye": null,
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11439.jpg",
-    "injury_status": "",
-    "player_status": "Active",
+    "position_rank": "RB92",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8154.jpg",
+    "injury_status": "IR",
+    "player_status": "Inactive",
     "ecr": {
       "avg": null,
       "best": null,
@@ -4390,18 +4356,18 @@
       "sleeper": null
     },
     "news": [],
-    "sleeper_id": "11439",
-    "fp_id": 25876,
-    "tff_rank": null,
-    "agg_rank": 96.0,
-    "rank_change": -2
+    "sleeper_id": "8154",
+    "fp_id": 20094,
+    "tff_rank": 53,
+    "agg_rank": 72.5,
+    "rank_change": 1
   },
   {
-    "rank": 97,
+    "rank": 93,
     "name": "Patrick Ricard",
     "team": "NYG",
     "position": "RB",
-    "position_rank": "RB97",
+    "position_rank": "RB93",
     "bye": "8",
     "headshot_url": "",
     "injury_status": "",
@@ -4425,17 +4391,17 @@
     "sleeper_id": null,
     "fp_id": 17145,
     "tff_rank": null,
-    "agg_rank": 97.0,
-    "rank_change": 2
+    "agg_rank": 93.0,
+    "rank_change": 4
   },
   {
-    "rank": 98,
-    "name": "A.J. Dillon",
-    "team": "PHI",
+    "rank": 94,
+    "name": "Roschon Johnson",
+    "team": "CHI",
     "position": "RB",
-    "position_rank": "RB98",
+    "position_rank": "RB94",
     "bye": "10",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/6828.jpg",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/10235.jpg",
     "injury_status": "",
     "player_status": "Active",
     "ecr": {
@@ -4454,11 +4420,139 @@
       "sleeper": null
     },
     "news": [],
-    "sleeper_id": "6828",
-    "fp_id": 19358,
+    "sleeper_id": "10235",
+    "fp_id": 25322,
     "tff_rank": null,
-    "agg_rank": 98.0,
-    "rank_change": 3
+    "agg_rank": 94.0,
+    "rank_change": -4
+  },
+  {
+    "rank": 95,
+    "name": "Amar Johnson",
+    "team": "LAC",
+    "position": "RB",
+    "position_rank": "RB95",
+    "bye": "7",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12928.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "12928",
+    "fp_id": 27696,
+    "tff_rank": null,
+    "agg_rank": 95.0,
+    "rank_change": -7
+  },
+  {
+    "rank": 96,
+    "name": "Lew Nichols III",
+    "team": "PIT",
+    "position": "RB",
+    "position_rank": "RB96",
+    "bye": "9",
+    "headshot_url": "",
+    "injury_status": "",
+    "player_status": "",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": null,
+    "fp_id": 25443,
+    "tff_rank": null,
+    "agg_rank": 96.0,
+    "rank_change": 6
+  },
+  {
+    "rank": 97,
+    "name": "Jashaun Corbin",
+    "team": "DAL",
+    "position": "RB",
+    "position_rank": "RB97",
+    "bye": "14",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8194.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "8194",
+    "fp_id": 22948,
+    "tff_rank": null,
+    "agg_rank": 97.0,
+    "rank_change": -5
+  },
+  {
+    "rank": 98,
+    "name": "Tahj Brooks",
+    "team": "CIN",
+    "position": "RB",
+    "position_rank": "RB98",
+    "bye": "6",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12543.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "12543",
+    "fp_id": 26212,
+    "tff_rank": 93,
+    "agg_rank": 95.5,
+    "rank_change": 8
   },
   {
     "rank": 99,
@@ -4490,16 +4584,16 @@
     "fp_id": 19074,
     "tff_rank": null,
     "agg_rank": 99.0,
-    "rank_change": -4
+    "rank_change": 0
   },
   {
     "rank": 100,
-    "name": "Carlos Washington Jr.",
-    "team": "MIA",
+    "name": "Gregory Desrosiers",
+    "team": "LAC",
     "position": "RB",
     "position_rank": "RB100",
-    "bye": "6",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11186.jpg",
+    "bye": "7",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13603.jpg",
     "injury_status": "",
     "player_status": "Active",
     "ecr": {
@@ -4518,82 +4612,18 @@
       "sleeper": null
     },
     "news": [],
-    "sleeper_id": "11186",
-    "fp_id": 25644,
+    "sleeper_id": "13603",
+    "fp_id": 28510,
     "tff_rank": null,
     "agg_rank": 100.0,
-    "rank_change": 3
-  },
-  {
-    "rank": 101,
-    "name": "Adam Prentice",
-    "team": "DEN",
-    "position": "RB",
-    "position_rank": "RB101",
-    "bye": "10",
-    "headshot_url": "",
-    "injury_status": "",
-    "player_status": "",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": null,
-    "fp_id": 23451,
-    "tff_rank": null,
-    "agg_rank": 101.0,
-    "rank_change": 4
-  },
-  {
-    "rank": 102,
-    "name": "Lew Nichols III",
-    "team": "PIT",
-    "position": "RB",
-    "position_rank": "RB102",
-    "bye": "9",
-    "headshot_url": "",
-    "injury_status": "",
-    "player_status": "",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": null,
-    "fp_id": 25443,
-    "tff_rank": null,
-    "agg_rank": 102.0,
     "rank_change": null
   },
   {
-    "rank": 103,
+    "rank": 101,
     "name": "Jordan James",
     "team": "SF",
     "position": "RB",
-    "position_rank": "RB103",
+    "position_rank": "RB101",
     "bye": "8",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12467.jpg",
     "injury_status": "",
@@ -4617,18 +4647,50 @@
     "sleeper_id": "12467",
     "fp_id": 27310,
     "tff_rank": 59,
-    "agg_rank": 81.0,
-    "rank_change": 5
+    "agg_rank": 80.0,
+    "rank_change": 2
   },
   {
-    "rank": 104,
-    "name": "Kimani Vidal",
-    "team": "LAC",
+    "rank": 102,
+    "name": "Adam Prentice",
+    "team": "DEN",
     "position": "RB",
-    "position_rank": "RB104",
-    "bye": "7",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11647.jpg",
-    "injury_status": "Out",
+    "position_rank": "RB102",
+    "bye": "10",
+    "headshot_url": "",
+    "injury_status": "",
+    "player_status": "",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": null,
+    "fp_id": 23451,
+    "tff_rank": null,
+    "agg_rank": 102.0,
+    "rank_change": -1
+  },
+  {
+    "rank": 103,
+    "name": "Carlos Washington Jr.",
+    "team": "MIA",
+    "position": "RB",
+    "position_rank": "RB103",
+    "bye": "6",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11186.jpg",
+    "injury_status": "",
     "player_status": "Active",
     "ecr": {
       "avg": null,
@@ -4646,18 +4708,18 @@
       "sleeper": null
     },
     "news": [],
-    "sleeper_id": "11647",
-    "fp_id": 26355,
-    "tff_rank": 60,
-    "agg_rank": 82.0,
-    "rank_change": -13
+    "sleeper_id": "11186",
+    "fp_id": 25644,
+    "tff_rank": null,
+    "agg_rank": 103.0,
+    "rank_change": -3
   },
   {
-    "rank": 105,
+    "rank": 104,
     "name": "Isaiah Davis",
     "team": "NYJ",
     "position": "RB",
-    "position_rank": "RB105",
+    "position_rank": "RB104",
     "bye": "13",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11571.jpg",
     "injury_status": "",
@@ -4681,47 +4743,15 @@
     "sleeper_id": "11571",
     "fp_id": 25977,
     "tff_rank": 69,
-    "agg_rank": 87.0,
+    "agg_rank": 86.5,
     "rank_change": 1
   },
   {
-    "rank": 106,
-    "name": "Tahj Brooks",
-    "team": "CIN",
-    "position": "RB",
-    "position_rank": "RB106",
-    "bye": "6",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12543.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "12543",
-    "fp_id": 26212,
-    "tff_rank": 93,
-    "agg_rank": 99.5,
-    "rank_change": 1
-  },
-  {
-    "rank": 107,
+    "rank": 105,
     "name": "Jacob Saylors",
     "team": "DET",
     "position": "RB",
-    "position_rank": "RB107",
+    "position_rank": "RB105",
     "bye": "6",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11237.jpg",
     "injury_status": "",
@@ -4745,79 +4775,15 @@
     "sleeper_id": "11237",
     "fp_id": 25693,
     "tff_rank": 90,
-    "agg_rank": 98.5,
-    "rank_change": -3
+    "agg_rank": 97.5,
+    "rank_change": 2
   },
   {
-    "rank": 108,
-    "name": "Max Bredeson",
-    "team": "MIN",
-    "position": "RB",
-    "position_rank": "RB108",
-    "bye": "6",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13516.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "13516",
-    "fp_id": 28434,
-    "tff_rank": null,
-    "agg_rank": 108.0,
-    "rank_change": null
-  },
-  {
-    "rank": 109,
-    "name": "Michael Carter",
-    "team": "TEN",
-    "position": "RB",
-    "position_rank": "RB109",
-    "bye": "9",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7607.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "7607",
-    "fp_id": 22728,
-    "tff_rank": null,
-    "agg_rank": 109.0,
-    "rank_change": 1
-  },
-  {
-    "rank": 110,
+    "rank": 106,
     "name": "Ronnie Rivers",
     "team": "LAR",
     "position": "RB",
-    "position_rank": "RB110",
+    "position_rank": "RB106",
     "bye": "11",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8195.jpg",
     "injury_status": "",
@@ -4841,15 +4807,111 @@
     "sleeper_id": "8195",
     "fp_id": 23986,
     "tff_rank": null,
-    "agg_rank": 110.0,
+    "agg_rank": 106.0,
+    "rank_change": 4
+  },
+  {
+    "rank": 107,
+    "name": "Max Bredeson",
+    "team": "MIN",
+    "position": "RB",
+    "position_rank": "RB107",
+    "bye": "6",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13516.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "13516",
+    "fp_id": 28434,
+    "tff_rank": null,
+    "agg_rank": 107.0,
     "rank_change": 1
   },
   {
-    "rank": 111,
+    "rank": 108,
+    "name": "Rasheen Ali",
+    "team": "BAL",
+    "position": "RB",
+    "position_rank": "RB108",
+    "bye": "13",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11570.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "11570",
+    "fp_id": 25983,
+    "tff_rank": null,
+    "agg_rank": 108.0,
+    "rank_change": null
+  },
+  {
+    "rank": 109,
+    "name": "A.J. Dillon",
+    "team": "PHI",
+    "position": "RB",
+    "position_rank": "RB109",
+    "bye": "10",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/6828.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "6828",
+    "fp_id": 19358,
+    "tff_rank": null,
+    "agg_rank": 109.0,
+    "rank_change": -11
+  },
+  {
+    "rank": 110,
     "name": "Davon Booth",
     "team": "IND",
     "position": "RB",
-    "position_rank": "RB111",
+    "position_rank": "RB110",
     "bye": "13",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13339.jpg",
     "injury_status": "",
@@ -4873,175 +4935,15 @@
     "sleeper_id": "13339",
     "fp_id": 28121,
     "tff_rank": null,
-    "agg_rank": 111.0,
-    "rank_change": 3
+    "agg_rank": 110.0,
+    "rank_change": 1
   },
   {
-    "rank": 112,
-    "name": "Adam Randall",
-    "team": "BAL",
-    "position": "RB",
-    "position_rank": "RB112",
-    "bye": "13",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13302.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "13302",
-    "fp_id": 24367,
-    "tff_rank": 92,
-    "agg_rank": 102.0,
-    "rank_change": -10
-  },
-  {
-    "rank": 113,
-    "name": "DJ Herman",
-    "team": "MIA",
-    "position": "RB",
-    "position_rank": "RB113",
-    "bye": "6",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/14026.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "14026",
-    "fp_id": 28888,
-    "tff_rank": null,
-    "agg_rank": 113.0,
-    "rank_change": -4
-  },
-  {
-    "rank": 114,
-    "name": "TreVeyon Henderson",
-    "team": "NE",
-    "position": "RB",
-    "position_rank": "RB114",
-    "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12529.jpg",
-    "injury_status": "IR",
-    "player_status": "Inactive",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "12529",
-    "fp_id": 23065,
-    "tff_rank": 24,
-    "agg_rank": 69.0,
-    "rank_change": -2
-  },
-  {
-    "rank": 115,
-    "name": "Julius Chestnut",
-    "team": "TEN",
-    "position": "RB",
-    "position_rank": "RB115",
-    "bye": "9",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8254.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "8254",
-    "fp_id": 24689,
-    "tff_rank": null,
-    "agg_rank": 115.0,
-    "rank_change": null
-  },
-  {
-    "rank": 116,
-    "name": "Evan Hull",
-    "team": "ARI",
-    "position": "RB",
-    "position_rank": "RB116",
-    "bye": "14",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/9220.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "9220",
-    "fp_id": 25325,
-    "tff_rank": null,
-    "agg_rank": 116.0,
-    "rank_change": -3
-  },
-  {
-    "rank": 117,
+    "rank": 111,
     "name": "Jaydn Ott",
     "team": "KC",
     "position": "RB",
-    "position_rank": "RB117",
+    "position_rank": "RB111",
     "bye": "5",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13419.jpg",
     "injury_status": "",
@@ -5065,15 +4967,431 @@
     "sleeper_id": "13419",
     "fp_id": 25394,
     "tff_rank": null,
-    "agg_rank": 117.0,
-    "rank_change": null
+    "agg_rank": 111.0,
+    "rank_change": 6
+  },
+  {
+    "rank": 112,
+    "name": "Julius Chestnut",
+    "team": "TEN",
+    "position": "RB",
+    "position_rank": "RB112",
+    "bye": "9",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8254.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "8254",
+    "fp_id": 24689,
+    "tff_rank": null,
+    "agg_rank": 112.0,
+    "rank_change": 3
+  },
+  {
+    "rank": 113,
+    "name": "Jaleel McLaughlin",
+    "team": "LAC",
+    "position": "RB",
+    "position_rank": "RB113",
+    "bye": null,
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11439.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "11439",
+    "fp_id": 25876,
+    "tff_rank": null,
+    "agg_rank": 113.0,
+    "rank_change": -17
+  },
+  {
+    "rank": 114,
+    "name": "Evan Hull",
+    "team": "ARI",
+    "position": "RB",
+    "position_rank": "RB114",
+    "bye": "14",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/9220.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "9220",
+    "fp_id": 25325,
+    "tff_rank": null,
+    "agg_rank": 114.0,
+    "rank_change": 2
+  },
+  {
+    "rank": 115,
+    "name": "Adam Randall",
+    "team": "BAL",
+    "position": "RB",
+    "position_rank": "RB115",
+    "bye": "13",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13302.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "13302",
+    "fp_id": 24367,
+    "tff_rank": 92,
+    "agg_rank": 103.5,
+    "rank_change": -3
+  },
+  {
+    "rank": 116,
+    "name": "Michael Carter",
+    "team": "TEN",
+    "position": "RB",
+    "position_rank": "RB116",
+    "bye": "9",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7607.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "7607",
+    "fp_id": 22728,
+    "tff_rank": null,
+    "agg_rank": 116.0,
+    "rank_change": -7
+  },
+  {
+    "rank": 117,
+    "name": "TreVeyon Henderson",
+    "team": "NE",
+    "position": "RB",
+    "position_rank": "RB117",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12529.jpg",
+    "injury_status": "IR",
+    "player_status": "Inactive",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "12529",
+    "fp_id": 23065,
+    "tff_rank": 24,
+    "agg_rank": 70.5,
+    "rank_change": -3
   },
   {
     "rank": 118,
+    "name": "Andrew Beck",
+    "team": "NYJ",
+    "position": "RB",
+    "position_rank": "RB118",
+    "bye": "13",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/6323.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "6323",
+    "fp_id": 18748,
+    "tff_rank": null,
+    "agg_rank": 118.0,
+    "rank_change": null
+  },
+  {
+    "rank": 119,
+    "name": "DJ Herman",
+    "team": "MIA",
+    "position": "RB",
+    "position_rank": "RB119",
+    "bye": "6",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/14026.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "14026",
+    "fp_id": 28888,
+    "tff_rank": null,
+    "agg_rank": 119.0,
+    "rank_change": -6
+  },
+  {
+    "rank": 120,
+    "name": "Hassan Haskins",
+    "team": "CLE",
+    "position": "RB",
+    "position_rank": "RB120",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8123.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "8123",
+    "fp_id": 23798,
+    "tff_rank": null,
+    "agg_rank": 120.0,
+    "rank_change": null
+  },
+  {
+    "rank": 121,
+    "name": "Travis Homer",
+    "team": "PIT",
+    "position": "RB",
+    "position_rank": "RB121",
+    "bye": "9",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/6012.jpg",
+    "injury_status": "IR",
+    "player_status": "Inactive",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "6012",
+    "fp_id": 18616,
+    "tff_rank": null,
+    "agg_rank": 121.0,
+    "rank_change": null
+  },
+  {
+    "rank": 122,
+    "name": "Nate Carter",
+    "team": "KC",
+    "position": "RB",
+    "position_rank": "RB122",
+    "bye": "5",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12897.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "12897",
+    "fp_id": 27667,
+    "tff_rank": null,
+    "agg_rank": 122.0,
+    "rank_change": null
+  },
+  {
+    "rank": 123,
+    "name": "Cody Schrader",
+    "team": "DEN",
+    "position": "RB",
+    "position_rank": "RB123",
+    "bye": "10",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11644.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "11644",
+    "fp_id": 26216,
+    "tff_rank": null,
+    "agg_rank": 123.0,
+    "rank_change": null
+  },
+  {
+    "rank": 124,
+    "name": "Phil Mafah",
+    "team": "NYG",
+    "position": "RB",
+    "position_rank": "RB124",
+    "bye": "8",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12738.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "12738",
+    "fp_id": 22928,
+    "tff_rank": null,
+    "agg_rank": 124.0,
+    "rank_change": null
+  },
+  {
+    "rank": 125,
     "name": "Scott Matlock",
     "team": "LAC",
     "position": "RB",
-    "position_rank": "RB118",
+    "position_rank": "RB125",
     "bye": "7",
     "headshot_url": "",
     "injury_status": "",
@@ -5097,7 +5415,103 @@
     "sleeper_id": null,
     "fp_id": 25567,
     "tff_rank": null,
-    "agg_rank": 118.0,
+    "agg_rank": 125.0,
+    "rank_change": -7
+  },
+  {
+    "rank": 126,
+    "name": "Jerome Ford",
+    "team": "ARI",
+    "position": "RB",
+    "position_rank": "RB126",
+    "bye": "14",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8143.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "8143",
+    "fp_id": 22921,
+    "tff_rank": 73,
+    "agg_rank": 99.5,
+    "rank_change": null
+  },
+  {
+    "rank": 127,
+    "name": "Anthony Tyus III",
+    "team": "CAR",
+    "position": "RB",
+    "position_rank": "RB127",
+    "bye": "5",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12939.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "12939",
+    "fp_id": 27700,
+    "tff_rank": null,
+    "agg_rank": 127.0,
+    "rank_change": null
+  },
+  {
+    "rank": 128,
+    "name": "Kene Nwangwu",
+    "team": "NYJ",
+    "position": "RB",
+    "position_rank": "RB128",
+    "bye": "13",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7720.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "7720",
+    "fp_id": 23249,
+    "tff_rank": null,
+    "agg_rank": 128.0,
     "rank_change": null
   }
 ]
