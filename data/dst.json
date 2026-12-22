@@ -1,42 +1,10 @@
 [
   {
     "rank": 1,
-    "name": "Minnesota Vikings",
-    "team": "MIN",
-    "position": "DST",
-    "position_rank": "DST1",
-    "bye": "6",
-    "headshot_url": "",
-    "injury_status": "",
-    "player_status": "",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": null,
-    "fp_id": 8170,
-    "tff_rank": null,
-    "agg_rank": 1.0,
-    "rank_change": 11
-  },
-  {
-    "rank": 2,
     "name": "Houston Texans",
     "team": "HOU",
     "position": "DST",
-    "position_rank": "DST2",
+    "position_rank": "DST1",
     "bye": "8",
     "headshot_url": "",
     "injury_status": "",
@@ -60,8 +28,40 @@
     "sleeper_id": null,
     "fp_id": 8120,
     "tff_rank": null,
+    "agg_rank": 1.0,
+    "rank_change": 1
+  },
+  {
+    "rank": 2,
+    "name": "Minnesota Vikings",
+    "team": "MIN",
+    "position": "DST",
+    "position_rank": "DST2",
+    "bye": "6",
+    "headshot_url": "",
+    "injury_status": "",
+    "player_status": "",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": null,
+    "fp_id": 8170,
+    "tff_rank": null,
     "agg_rank": 2.0,
-    "rank_change": 7
+    "rank_change": -1
   },
   {
     "rank": 3,
@@ -93,7 +93,7 @@
     "fp_id": 8290,
     "tff_rank": null,
     "agg_rank": 3.0,
-    "rank_change": 3
+    "rank_change": 0
   },
   {
     "rank": 4,
@@ -125,12 +125,12 @@
     "fp_id": 8260,
     "tff_rank": null,
     "agg_rank": 4.0,
-    "rank_change": -3
+    "rank_change": 0
   },
   {
     "rank": 5,
-    "name": "Cincinnati Bengals",
-    "team": "CIN",
+    "name": "Detroit Lions",
+    "team": "DET",
     "position": "DST",
     "position_rank": "DST5",
     "bye": "6",
@@ -154,81 +154,17 @@
     },
     "news": [],
     "sleeper_id": null,
-    "fp_id": 8060,
+    "fp_id": 8100,
     "tff_rank": null,
     "agg_rank": 5.0,
-    "rank_change": 13
+    "rank_change": 1
   },
   {
     "rank": 6,
-    "name": "Detroit Lions",
-    "team": "DET",
-    "position": "DST",
-    "position_rank": "DST6",
-    "bye": "6",
-    "headshot_url": "",
-    "injury_status": "",
-    "player_status": "",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": null,
-    "fp_id": 8100,
-    "tff_rank": null,
-    "agg_rank": 6.0,
-    "rank_change": 10
-  },
-  {
-    "rank": 7,
-    "name": "Pittsburgh Steelers",
-    "team": "PIT",
-    "position": "DST",
-    "position_rank": "DST7",
-    "bye": "9",
-    "headshot_url": "",
-    "injury_status": "",
-    "player_status": "",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": null,
-    "fp_id": 8240,
-    "tff_rank": null,
-    "agg_rank": 7.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 8,
     "name": "New Orleans Saints",
     "team": "NO",
     "position": "DST",
-    "position_rank": "DST8",
+    "position_rank": "DST6",
     "bye": "8",
     "headshot_url": "",
     "injury_status": "",
@@ -252,8 +188,72 @@
     "sleeper_id": null,
     "fp_id": 8190,
     "tff_rank": null,
+    "agg_rank": 6.0,
+    "rank_change": 2
+  },
+  {
+    "rank": 7,
+    "name": "New York Jets",
+    "team": "NYJ",
+    "position": "DST",
+    "position_rank": "DST7",
+    "bye": "13",
+    "headshot_url": "",
+    "injury_status": "",
+    "player_status": "",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": null,
+    "fp_id": 8210,
+    "tff_rank": null,
+    "agg_rank": 7.0,
+    "rank_change": 4
+  },
+  {
+    "rank": 8,
+    "name": "Cincinnati Bengals",
+    "team": "CIN",
+    "position": "DST",
+    "position_rank": "DST8",
+    "bye": "6",
+    "headshot_url": "",
+    "injury_status": "",
+    "player_status": "",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": null,
+    "fp_id": 8060,
+    "tff_rank": null,
     "agg_rank": 8.0,
-    "rank_change": 11
+    "rank_change": -3
   },
   {
     "rank": 9,
@@ -285,174 +285,14 @@
     "fp_id": 8070,
     "tff_rank": null,
     "agg_rank": 9.0,
-    "rank_change": 1
-  },
-  {
-    "rank": 10,
-    "name": "San Francisco 49ers",
-    "team": "SF",
-    "position": "DST",
-    "position_rank": "DST10",
-    "bye": "8",
-    "headshot_url": "",
-    "injury_status": "",
-    "player_status": "",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": null,
-    "fp_id": 8270,
-    "tff_rank": null,
-    "agg_rank": 10.0,
-    "rank_change": -5
-  },
-  {
-    "rank": 11,
-    "name": "New York Jets",
-    "team": "NYJ",
-    "position": "DST",
-    "position_rank": "DST11",
-    "bye": "13",
-    "headshot_url": "",
-    "injury_status": "",
-    "player_status": "",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": null,
-    "fp_id": 8210,
-    "tff_rank": null,
-    "agg_rank": 11.0,
     "rank_change": 0
   },
   {
-    "rank": 12,
-    "name": "Jacksonville Jaguars",
-    "team": "JAC",
-    "position": "DST",
-    "position_rank": "DST12",
-    "bye": "7",
-    "headshot_url": "",
-    "injury_status": "",
-    "player_status": "",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": null,
-    "fp_id": 8140,
-    "tff_rank": null,
-    "agg_rank": 12.0,
-    "rank_change": 2
-  },
-  {
-    "rank": 13,
-    "name": "New England Patriots",
-    "team": "NE",
-    "position": "DST",
-    "position_rank": "DST13",
-    "bye": "11",
-    "headshot_url": "",
-    "injury_status": "",
-    "player_status": "",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": null,
-    "fp_id": 8180,
-    "tff_rank": null,
-    "agg_rank": 13.0,
-    "rank_change": 8
-  },
-  {
-    "rank": 14,
-    "name": "Los Angeles Rams",
-    "team": "LAR",
-    "position": "DST",
-    "position_rank": "DST14",
-    "bye": "11",
-    "headshot_url": "",
-    "injury_status": "",
-    "player_status": "",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": null,
-    "fp_id": 8280,
-    "tff_rank": null,
-    "agg_rank": 14.0,
-    "rank_change": 3
-  },
-  {
-    "rank": 15,
+    "rank": 10,
     "name": "Baltimore Ravens",
     "team": "BAL",
     "position": "DST",
-    "position_rank": "DST15",
+    "position_rank": "DST10",
     "bye": "13",
     "headshot_url": "",
     "injury_status": "",
@@ -476,16 +316,16 @@
     "sleeper_id": null,
     "fp_id": 8020,
     "tff_rank": null,
-    "agg_rank": 15.0,
-    "rank_change": 0
+    "agg_rank": 10.0,
+    "rank_change": 5
   },
   {
-    "rank": 16,
-    "name": "Washington Commanders",
-    "team": "WAS",
+    "rank": 11,
+    "name": "Pittsburgh Steelers",
+    "team": "PIT",
     "position": "DST",
-    "position_rank": "DST16",
-    "bye": "7",
+    "position_rank": "DST11",
+    "bye": "9",
     "headshot_url": "",
     "injury_status": "",
     "player_status": "",
@@ -506,49 +346,17 @@
     },
     "news": [],
     "sleeper_id": null,
-    "fp_id": 8310,
+    "fp_id": 8240,
     "tff_rank": null,
-    "agg_rank": 16.0,
-    "rank_change": -8
+    "agg_rank": 11.0,
+    "rank_change": -4
   },
   {
-    "rank": 17,
-    "name": "Carolina Panthers",
-    "team": "CAR",
-    "position": "DST",
-    "position_rank": "DST17",
-    "bye": "5",
-    "headshot_url": "",
-    "injury_status": "",
-    "player_status": "",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": null,
-    "fp_id": 8040,
-    "tff_rank": null,
-    "agg_rank": 17.0,
-    "rank_change": 12
-  },
-  {
-    "rank": 18,
+    "rank": 12,
     "name": "Los Angeles Chargers",
     "team": "LAC",
     "position": "DST",
-    "position_rank": "DST18",
+    "position_rank": "DST12",
     "bye": "7",
     "headshot_url": "",
     "injury_status": "",
@@ -572,8 +380,200 @@
     "sleeper_id": null,
     "fp_id": 8250,
     "tff_rank": null,
+    "agg_rank": 12.0,
+    "rank_change": 6
+  },
+  {
+    "rank": 13,
+    "name": "Carolina Panthers",
+    "team": "CAR",
+    "position": "DST",
+    "position_rank": "DST13",
+    "bye": "5",
+    "headshot_url": "",
+    "injury_status": "",
+    "player_status": "",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": null,
+    "fp_id": 8040,
+    "tff_rank": null,
+    "agg_rank": 13.0,
+    "rank_change": 4
+  },
+  {
+    "rank": 14,
+    "name": "San Francisco 49ers",
+    "team": "SF",
+    "position": "DST",
+    "position_rank": "DST14",
+    "bye": "8",
+    "headshot_url": "",
+    "injury_status": "",
+    "player_status": "",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": null,
+    "fp_id": 8270,
+    "tff_rank": null,
+    "agg_rank": 14.0,
+    "rank_change": -4
+  },
+  {
+    "rank": 15,
+    "name": "New England Patriots",
+    "team": "NE",
+    "position": "DST",
+    "position_rank": "DST15",
+    "bye": "11",
+    "headshot_url": "",
+    "injury_status": "",
+    "player_status": "",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": null,
+    "fp_id": 8180,
+    "tff_rank": null,
+    "agg_rank": 15.0,
+    "rank_change": -2
+  },
+  {
+    "rank": 16,
+    "name": "Los Angeles Rams",
+    "team": "LAR",
+    "position": "DST",
+    "position_rank": "DST16",
+    "bye": "11",
+    "headshot_url": "",
+    "injury_status": "",
+    "player_status": "",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": null,
+    "fp_id": 8280,
+    "tff_rank": null,
+    "agg_rank": 16.0,
+    "rank_change": -2
+  },
+  {
+    "rank": 17,
+    "name": "Jacksonville Jaguars",
+    "team": "JAC",
+    "position": "DST",
+    "position_rank": "DST17",
+    "bye": "7",
+    "headshot_url": "",
+    "injury_status": "",
+    "player_status": "",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": null,
+    "fp_id": 8140,
+    "tff_rank": null,
+    "agg_rank": 17.0,
+    "rank_change": -5
+  },
+  {
+    "rank": 18,
+    "name": "Chicago Bears",
+    "team": "CHI",
+    "position": "DST",
+    "position_rank": "DST18",
+    "bye": "10",
+    "headshot_url": "",
+    "injury_status": "",
+    "player_status": "",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": null,
+    "fp_id": 8050,
+    "tff_rank": null,
     "agg_rank": 18.0,
-    "rank_change": 13
+    "rank_change": 2
   },
   {
     "rank": 19,
@@ -605,15 +605,15 @@
     "fp_id": 8090,
     "tff_rank": null,
     "agg_rank": 19.0,
-    "rank_change": -15
+    "rank_change": 0
   },
   {
     "rank": 20,
-    "name": "Chicago Bears",
-    "team": "CHI",
+    "name": "Washington Commanders",
+    "team": "WAS",
     "position": "DST",
     "position_rank": "DST20",
-    "bye": "10",
+    "bye": "7",
     "headshot_url": "",
     "injury_status": "",
     "player_status": "",
@@ -634,10 +634,10 @@
     },
     "news": [],
     "sleeper_id": null,
-    "fp_id": 8050,
+    "fp_id": 8310,
     "tff_rank": null,
     "agg_rank": 20.0,
-    "rank_change": 7
+    "rank_change": -4
   },
   {
     "rank": 21,
@@ -669,7 +669,7 @@
     "fp_id": 8010,
     "tff_rank": null,
     "agg_rank": 21.0,
-    "rank_change": 1
+    "rank_change": 0
   },
   {
     "rank": 22,
@@ -701,15 +701,15 @@
     "fp_id": 8030,
     "tff_rank": null,
     "agg_rank": 22.0,
-    "rank_change": 4
+    "rank_change": 0
   },
   {
     "rank": 23,
-    "name": "Kansas City Chiefs",
-    "team": "KC",
+    "name": "Tennessee Titans",
+    "team": "TEN",
     "position": "DST",
     "position_rank": "DST23",
-    "bye": "5",
+    "bye": "9",
     "headshot_url": "",
     "injury_status": "",
     "player_status": "",
@@ -730,10 +730,10 @@
     },
     "news": [],
     "sleeper_id": null,
-    "fp_id": 8150,
+    "fp_id": 8300,
     "tff_rank": null,
     "agg_rank": 23.0,
-    "rank_change": -21
+    "rank_change": 2
   },
   {
     "rank": 24,
@@ -765,15 +765,15 @@
     "fp_id": 8110,
     "tff_rank": null,
     "agg_rank": 24.0,
-    "rank_change": -21
+    "rank_change": 0
   },
   {
     "rank": 25,
-    "name": "Tennessee Titans",
-    "team": "TEN",
+    "name": "Kansas City Chiefs",
+    "team": "KC",
     "position": "DST",
     "position_rank": "DST25",
-    "bye": "9",
+    "bye": "5",
     "headshot_url": "",
     "injury_status": "",
     "player_status": "",
@@ -794,49 +794,17 @@
     },
     "news": [],
     "sleeper_id": null,
-    "fp_id": 8300,
+    "fp_id": 8150,
     "tff_rank": null,
     "agg_rank": 25.0,
     "rank_change": -2
   },
   {
     "rank": 26,
-    "name": "Las Vegas Raiders",
-    "team": "LV",
-    "position": "DST",
-    "position_rank": "DST26",
-    "bye": "13",
-    "headshot_url": "",
-    "injury_status": "",
-    "player_status": "",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": null,
-    "fp_id": 8220,
-    "tff_rank": null,
-    "agg_rank": 26.0,
-    "rank_change": 2
-  },
-  {
-    "rank": 27,
     "name": "Miami Dolphins",
     "team": "MIA",
     "position": "DST",
-    "position_rank": "DST27",
+    "position_rank": "DST26",
     "bye": "6",
     "headshot_url": "",
     "injury_status": "",
@@ -860,16 +828,16 @@
     "sleeper_id": null,
     "fp_id": 8160,
     "tff_rank": null,
-    "agg_rank": 27.0,
-    "rank_change": 3
+    "agg_rank": 26.0,
+    "rank_change": 1
   },
   {
-    "rank": 28,
-    "name": "New York Giants",
-    "team": "NYG",
+    "rank": 27,
+    "name": "Las Vegas Raiders",
+    "team": "LV",
     "position": "DST",
-    "position_rank": "DST28",
-    "bye": "8",
+    "position_rank": "DST27",
+    "bye": "13",
     "headshot_url": "",
     "injury_status": "",
     "player_status": "",
@@ -890,17 +858,17 @@
     },
     "news": [],
     "sleeper_id": null,
-    "fp_id": 8200,
+    "fp_id": 8220,
     "tff_rank": null,
-    "agg_rank": 28.0,
-    "rank_change": -15
+    "agg_rank": 27.0,
+    "rank_change": -1
   },
   {
-    "rank": 29,
+    "rank": 28,
     "name": "Philadelphia Eagles",
     "team": "PHI",
     "position": "DST",
-    "position_rank": "DST29",
+    "position_rank": "DST28",
     "bye": "10",
     "headshot_url": "",
     "injury_status": "",
@@ -924,8 +892,40 @@
     "sleeper_id": null,
     "fp_id": 8230,
     "tff_rank": null,
+    "agg_rank": 28.0,
+    "rank_change": 1
+  },
+  {
+    "rank": 29,
+    "name": "New York Giants",
+    "team": "NYG",
+    "position": "DST",
+    "position_rank": "DST29",
+    "bye": "8",
+    "headshot_url": "",
+    "injury_status": "",
+    "player_status": "",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": null,
+    "fp_id": 8200,
+    "tff_rank": null,
     "agg_rank": 29.0,
-    "rank_change": -5
+    "rank_change": -1
   },
   {
     "rank": 30,
@@ -957,7 +957,7 @@
     "fp_id": 8000,
     "tff_rank": null,
     "agg_rank": 30.0,
-    "rank_change": -5
+    "rank_change": 0
   },
   {
     "rank": 31,
@@ -989,7 +989,7 @@
     "fp_id": 8130,
     "tff_rank": null,
     "agg_rank": 31.0,
-    "rank_change": -11
+    "rank_change": 0
   },
   {
     "rank": 32,
