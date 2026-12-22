@@ -359,8 +359,8 @@
     "position_rank": "K12",
     "bye": "7",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13968.jpg",
-    "injury_status": "",
-    "player_status": "Active",
+    "injury_status": "IR",
+    "player_status": "Inactive",
     "ecr": {
       "avg": null,
       "best": null,
@@ -376,7 +376,25 @@
       "cbs": null,
       "sleeper": null
     },
-    "news": [],
+    "news": [
+      {
+        "source": "espn",
+        "headline": "Commanders put K Drew Stevens on IR, may be without WR Treylon Burks vs. Vikings",
+        "description": "The Commanders placed kicker Drew Stevens on injured reserve on Monday and claimed Riley Patterson off waivers from the Ravens.",
+        "story": "",
+        "url": "https://www.espn.com/nfl/story/_/id/50851683/commanders-put-k-stevens-ir-wr-burks",
+        "timestamp": "2026-12-21T22:23:32Z",
+        "player_names": [
+          "Drew Stevens",
+          "Riley Patterson"
+        ],
+        "player_name": "Drew Stevens",
+        "teams": [
+          "Washington Commanders"
+        ],
+        "type": "HeadlineNews"
+      }
+    ],
     "sleeper_id": "13968",
     "fp_id": 28175,
     "tff_rank": null,
@@ -1026,10 +1044,10 @@
   {
     "rank": 33,
     "name": "Riley Patterson",
-    "team": "FA",
+    "team": "WAS",
     "position": "K",
     "position_rank": "K33",
-    "bye": null,
+    "bye": "7",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7922.jpg",
     "injury_status": "",
     "player_status": "Active",
@@ -1048,7 +1066,25 @@
       "cbs": null,
       "sleeper": null
     },
-    "news": [],
+    "news": [
+      {
+        "source": "espn",
+        "headline": "Commanders put K Drew Stevens on IR, may be without WR Treylon Burks vs. Vikings",
+        "description": "The Commanders placed kicker Drew Stevens on injured reserve on Monday and claimed Riley Patterson off waivers from the Ravens.",
+        "story": "",
+        "url": "https://www.espn.com/nfl/story/_/id/50851683/commanders-put-k-stevens-ir-wr-burks",
+        "timestamp": "2026-12-21T22:23:32Z",
+        "player_names": [
+          "Drew Stevens",
+          "Riley Patterson"
+        ],
+        "player_name": "Drew Stevens",
+        "teams": [
+          "Washington Commanders"
+        ],
+        "type": "HeadlineNews"
+      }
+    ],
     "sleeper_id": "7922",
     "fp_id": 23370,
     "tff_rank": null,
