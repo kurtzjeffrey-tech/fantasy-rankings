@@ -24,7 +24,27 @@
       "cbs": null,
       "sleeper": null
     },
-    "news": [],
+    "news": [
+      {
+        "source": "espn",
+        "headline": "Best bets and top prop plays for Rams-Seahawks on Christmas Day",
+        "description": "Odds, analysis and picks to help you bet Rams-Seahawks on Friday night.",
+        "story": "",
+        "url": "https://www.espn.com/espn/betting/story/_/id/50871581/nfl-week-16-odds-rams-seahawks-christmas-preview-bets",
+        "timestamp": "2026-12-24T18:03:04Z",
+        "player_names": [
+          "Matthew Stafford",
+          "Jaxon Smith-Njigba",
+          "Max Klare"
+        ],
+        "player_name": "Matthew Stafford",
+        "teams": [
+          "Los Angeles Rams",
+          "Seattle Seahawks"
+        ],
+        "type": "Story"
+      }
+    ],
     "sleeper_id": "9488",
     "fp_id": 23070,
     "tff_rank": 2,
@@ -88,7 +108,24 @@
       "cbs": null,
       "sleeper": null
     },
-    "news": [],
+    "news": [
+      {
+        "source": "espn",
+        "headline": "Cowboys' CeeDee Lamb upset he has been fined 'well over' $200K",
+        "description": "Cowboys wide receiver CeeDee Lamb voiced his frustration about continually being fined by the NFL this season, saying, \"If you don't want me here just say dat.\"",
+        "story": "",
+        "url": "https://www.espn.com/nfl/story/_/id/50873723/cowboys-ceedee-lamb-upset-fined-well-200k",
+        "timestamp": "2026-12-24T21:49:13Z",
+        "player_names": [
+          "CeeDee Lamb"
+        ],
+        "player_name": "CeeDee Lamb",
+        "teams": [
+          "Dallas Cowboys"
+        ],
+        "type": "HeadlineNews"
+      }
+    ],
     "sleeper_id": "6786",
     "fp_id": 19202,
     "tff_rank": 5,
@@ -135,7 +172,7 @@
     "position_rank": "WR5",
     "bye": "11",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8167.jpg",
-    "injury_status": "Questionable",
+    "injury_status": "",
     "player_status": "Active",
     "ecr": {
       "avg": null,
@@ -152,7 +189,26 @@
       "cbs": null,
       "sleeper": null
     },
-    "news": [],
+    "news": [
+      {
+        "source": "espn",
+        "headline": "Fantasy football Week 16 inactives: Who's in and who's out?",
+        "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+        "story": "",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active",
+        "timestamp": "2026-12-24T23:19:40Z",
+        "player_names": [
+          "Colston Loveland",
+          "Christian Watson",
+          "Josh Jacobs",
+          "Davante Adams",
+          "Zach Charbonnet"
+        ],
+        "player_name": "Colston Loveland",
+        "teams": [],
+        "type": "Story"
+      }
+    ],
     "sleeper_id": "8167",
     "fp_id": 23886,
     "tff_rank": 23,
@@ -317,46 +373,14 @@
     "fp_id": 22916,
     "tff_rank": 15,
     "agg_rank": 12.5,
-    "rank_change": 2
+    "rank_change": 0
   },
   {
     "rank": 11,
-    "name": "Tetairoa McMillan",
-    "team": "CAR",
-    "position": "WR",
-    "position_rank": "WR11",
-    "bye": "5",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12526.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "12526",
-    "fp_id": 25417,
-    "tff_rank": 21,
-    "agg_rank": 16.0,
-    "rank_change": -1
-  },
-  {
-    "rank": 12,
     "name": "Malik Nabers",
     "team": "NYG",
     "position": "WR",
-    "position_rank": "WR12",
+    "position_rank": "WR11",
     "bye": "8",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11632.jpg",
     "injury_status": "",
@@ -380,8 +404,40 @@
     "sleeper_id": "11632",
     "fp_id": 25409,
     "tff_rank": 12,
-    "agg_rank": 12.0,
+    "agg_rank": 11.5,
     "rank_change": 1
+  },
+  {
+    "rank": 12,
+    "name": "Tetairoa McMillan",
+    "team": "CAR",
+    "position": "WR",
+    "position_rank": "WR12",
+    "bye": "5",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12526.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "12526",
+    "fp_id": 25417,
+    "tff_rank": 21,
+    "agg_rank": 16.5,
+    "rank_change": -1
   },
   {
     "rank": 13,
@@ -413,7 +469,7 @@
     "fp_id": 22963,
     "tff_rank": 10,
     "agg_rank": 11.5,
-    "rank_change": -2
+    "rank_change": 0
   },
   {
     "rank": 14,
@@ -440,12 +496,32 @@
       "cbs": null,
       "sleeper": null
     },
-    "news": [],
+    "news": [
+      {
+        "source": "espn",
+        "headline": "Best bets and top prop plays for Bills-Broncos on Christmas Day",
+        "description": "Odds, analysis and picks to help you bet Bills-Broncos on Friday afternoon.",
+        "story": "",
+        "url": "https://www.espn.com/espn/betting/story/_/id/50871444/nfl-week-16-odds-bills-broncos-christmas-preview-bets",
+        "timestamp": "2026-12-24T19:20:46Z",
+        "player_names": [
+          "Josh Allen",
+          "Pat Bryant",
+          "James Cook III"
+        ],
+        "player_name": "Josh Allen",
+        "teams": [
+          "Buffalo Bills",
+          "Denver Broncos"
+        ],
+        "type": "Story"
+      }
+    ],
     "sleeper_id": "12492",
     "fp_id": 27211,
     "tff_rank": 66,
     "agg_rank": 40.0,
-    "rank_change": 3
+    "rank_change": 0
   },
   {
     "rank": 15,
@@ -477,46 +553,14 @@
     "fp_id": 23677,
     "tff_rank": 22,
     "agg_rank": 18.5,
-    "rank_change": -1
+    "rank_change": 0
   },
   {
     "rank": 16,
-    "name": "DeVonta Smith",
-    "team": "PHI",
-    "position": "WR",
-    "position_rank": "WR16",
-    "bye": "10",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7525.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "7525",
-    "fp_id": 19222,
-    "tff_rank": 17,
-    "agg_rank": 16.5,
-    "rank_change": -1
-  },
-  {
-    "rank": 17,
     "name": "Garrett Wilson",
     "team": "NYJ",
     "position": "WR",
-    "position_rank": "WR17",
+    "position_rank": "WR16",
     "bye": "13",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8146.jpg",
     "injury_status": "",
@@ -540,47 +584,15 @@
     "sleeper_id": "8146",
     "fp_id": 23072,
     "tff_rank": 13,
-    "agg_rank": 15.0,
+    "agg_rank": 14.5,
     "rank_change": 1
   },
   {
-    "rank": 18,
-    "name": "Nico Collins",
-    "team": "HOU",
-    "position": "WR",
-    "position_rank": "WR18",
-    "bye": "8",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7569.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "7569",
-    "fp_id": 20130,
-    "tff_rank": 8,
-    "agg_rank": 13.0,
-    "rank_change": 1
-  },
-  {
-    "rank": 19,
+    "rank": 17,
     "name": "Rome Odunze",
     "team": "CHI",
     "position": "WR",
-    "position_rank": "WR19",
+    "position_rank": "WR17",
     "bye": "10",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11620.jpg",
     "injury_status": "",
@@ -604,15 +616,15 @@
     "sleeper_id": "11620",
     "fp_id": 25411,
     "tff_rank": 31,
-    "agg_rank": 25.0,
-    "rank_change": -3
+    "agg_rank": 24.0,
+    "rank_change": 2
   },
   {
-    "rank": 20,
+    "rank": 18,
     "name": "Luther Burden III",
     "team": "CHI",
     "position": "WR",
-    "position_rank": "WR20",
+    "position_rank": "WR18",
     "bye": "10",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12519.jpg",
     "injury_status": "",
@@ -636,8 +648,72 @@
     "sleeper_id": "12519",
     "fp_id": 27016,
     "tff_rank": 26,
-    "agg_rank": 23.0,
-    "rank_change": 0
+    "agg_rank": 22.0,
+    "rank_change": 2
+  },
+  {
+    "rank": 19,
+    "name": "DeVonta Smith",
+    "team": "PHI",
+    "position": "WR",
+    "position_rank": "WR19",
+    "bye": "10",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7525.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "7525",
+    "fp_id": 19222,
+    "tff_rank": 17,
+    "agg_rank": 18.0,
+    "rank_change": -3
+  },
+  {
+    "rank": 20,
+    "name": "Nico Collins",
+    "team": "HOU",
+    "position": "WR",
+    "position_rank": "WR20",
+    "bye": "8",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7569.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "7569",
+    "fp_id": 20130,
+    "tff_rank": 8,
+    "agg_rank": 14.0,
+    "rank_change": -2
   },
   {
     "rank": 21,
@@ -669,7 +745,7 @@
     "fp_id": 17265,
     "tff_rank": 28,
     "agg_rank": 24.5,
-    "rank_change": 1
+    "rank_change": 0
   },
   {
     "rank": 22,
@@ -701,7 +777,7 @@
     "fp_id": 26122,
     "tff_rank": 18,
     "agg_rank": 20.0,
-    "rank_change": -1
+    "rank_change": 0
   },
   {
     "rank": 23,
@@ -807,7 +883,7 @@
     "position_rank": "WR26",
     "bye": "7",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/2449.jpg",
-    "injury_status": "Questionable",
+    "injury_status": "",
     "player_status": "Active",
     "ecr": {
       "avg": null,
@@ -839,7 +915,7 @@
     "position_rank": "WR27",
     "bye": "5",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11646.jpg",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "player_status": "Active",
     "ecr": {
       "avg": null,
@@ -861,7 +937,7 @@
     "fp_id": 26403,
     "tff_rank": 55,
     "agg_rank": 41.0,
-    "rank_change": 2
+    "rank_change": 0
   },
   {
     "rank": 28,
@@ -893,7 +969,7 @@
     "fp_id": 28143,
     "tff_rank": null,
     "agg_rank": 28.0,
-    "rank_change": -1
+    "rank_change": 0
   },
   {
     "rank": 29,
@@ -925,7 +1001,7 @@
     "fp_id": 23107,
     "tff_rank": 40,
     "agg_rank": 34.5,
-    "rank_change": -1
+    "rank_change": 0
   },
   {
     "rank": 30,
@@ -952,35 +1028,12 @@
       "cbs": null,
       "sleeper": null
     },
-    "news": [
-      {
-        "source": "espn",
-        "headline": "Don't be afraid to play these four players (and sit another four) in the fantasy playoffs",
-        "description": "There is no loyalty in fantasy football. It's about giving yourself the best chance to win this week.",
-        "story": "",
-        "url": "https://www.espn.com/fantasy/football/story/_/id/50868562/fantasy-football-playoffs-semifinal-start-sit-nfl-week-16",
-        "timestamp": "2026-12-24T11:37:57Z",
-        "player_names": [
-          "Justin Herbert",
-          "Elic Ayomanor",
-          "RJ Harvey",
-          "Bryce Young",
-          "Breece Hall",
-          "Jayden Daniels",
-          "DK Metcalf"
-        ],
-        "player_name": "Justin Herbert",
-        "teams": [
-          "New Orleans Saints"
-        ],
-        "type": "Story"
-      }
-    ],
+    "news": [],
     "sleeper_id": "12499",
     "fp_id": 27059,
     "tff_rank": 99,
     "agg_rank": 64.5,
-    "rank_change": 1
+    "rank_change": 0
   },
   {
     "rank": 31,
@@ -1007,74 +1060,19 @@
       "cbs": null,
       "sleeper": null
     },
-    "news": [
-      {
-        "source": "espn",
-        "headline": "Don't be afraid to play these four players (and sit another four) in the fantasy playoffs",
-        "description": "There is no loyalty in fantasy football. It's about giving yourself the best chance to win this week.",
-        "story": "",
-        "url": "https://www.espn.com/fantasy/football/story/_/id/50868562/fantasy-football-playoffs-semifinal-start-sit-nfl-week-16",
-        "timestamp": "2026-12-24T11:37:57Z",
-        "player_names": [
-          "Justin Herbert",
-          "Elic Ayomanor",
-          "RJ Harvey",
-          "Bryce Young",
-          "Breece Hall",
-          "Jayden Daniels",
-          "DK Metcalf"
-        ],
-        "player_name": "Justin Herbert",
-        "teams": [
-          "New Orleans Saints"
-        ],
-        "type": "Story"
-      }
-    ],
+    "news": [],
     "sleeper_id": "5846",
     "fp_id": 18219,
     "tff_rank": 34,
     "agg_rank": 32.5,
-    "rank_change": 1
+    "rank_change": 0
   },
   {
     "rank": 32,
-    "name": "Tre Tucker",
-    "team": "LV",
-    "position": "WR",
-    "position_rank": "WR32",
-    "bye": "13",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/10213.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "10213",
-    "fp_id": 25337,
-    "tff_rank": 60,
-    "agg_rank": 46.0,
-    "rank_change": -2
-  },
-  {
-    "rank": 33,
     "name": "Amon-Ra St. Brown",
     "team": "DET",
     "position": "WR",
-    "position_rank": "WR33",
+    "position_rank": "WR32",
     "bye": "6",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7547.jpg",
     "injury_status": "Questionable",
@@ -1098,8 +1096,40 @@
     "sleeper_id": "7547",
     "fp_id": 19799,
     "tff_rank": 4,
-    "agg_rank": 18.5,
-    "rank_change": 10
+    "agg_rank": 18.0,
+    "rank_change": 1
+  },
+  {
+    "rank": 33,
+    "name": "Tre Tucker",
+    "team": "LV",
+    "position": "WR",
+    "position_rank": "WR33",
+    "bye": "13",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/10213.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "10213",
+    "fp_id": 25337,
+    "tff_rank": 60,
+    "agg_rank": 46.5,
+    "rank_change": -1
   },
   {
     "rank": 34,
@@ -1131,7 +1161,7 @@
     "fp_id": 19790,
     "tff_rank": 16,
     "agg_rank": 25.0,
-    "rank_change": 1
+    "rank_change": 0
   },
   {
     "rank": 35,
@@ -1163,7 +1193,7 @@
     "fp_id": 23062,
     "tff_rank": 19,
     "agg_rank": 27.0,
-    "rank_change": -2
+    "rank_change": 0
   },
   {
     "rank": 36,
@@ -1199,42 +1229,10 @@
   },
   {
     "rank": 37,
-    "name": "Josh Downs",
-    "team": "KC",
-    "position": "WR",
-    "position_rank": "WR37",
-    "bye": "5",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/9500.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "9500",
-    "fp_id": 24706,
-    "tff_rank": 47,
-    "agg_rank": 42.0,
-    "rank_change": -3
-  },
-  {
-    "rank": 38,
     "name": "Keenan Allen",
     "team": "SF",
     "position": "WR",
-    "position_rank": "WR38",
+    "position_rank": "WR37",
     "bye": "8",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/1479.jpg",
     "injury_status": "",
@@ -1258,17 +1256,17 @@
     "sleeper_id": "1479",
     "fp_id": 11616,
     "tff_rank": 59,
-    "agg_rank": 48.5,
-    "rank_change": 4
+    "agg_rank": 48.0,
+    "rank_change": 1
   },
   {
-    "rank": 39,
-    "name": "Antonio Williams",
-    "team": "FA",
+    "rank": 38,
+    "name": "Josh Downs",
+    "team": "KC",
     "position": "WR",
-    "position_rank": "WR39",
-    "bye": "7",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7203.jpg",
+    "position_rank": "WR38",
+    "bye": "5",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/9500.jpg",
     "injury_status": "",
     "player_status": "Active",
     "ecr": {
@@ -1287,18 +1285,18 @@
       "sleeper": null
     },
     "news": [],
-    "sleeper_id": "7203",
-    "fp_id": 25418,
-    "tff_rank": 94,
-    "agg_rank": 66.5,
-    "rank_change": -2
+    "sleeper_id": "9500",
+    "fp_id": 24706,
+    "tff_rank": 47,
+    "agg_rank": 42.5,
+    "rank_change": -1
   },
   {
-    "rank": 40,
+    "rank": 39,
     "name": "Quentin Johnston",
     "team": "LAC",
     "position": "WR",
-    "position_rank": "WR40",
+    "position_rank": "WR39",
     "bye": "7",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/9754.jpg",
     "injury_status": "",
@@ -1322,8 +1320,40 @@
     "sleeper_id": "9754",
     "fp_id": 23123,
     "tff_rank": 36,
-    "agg_rank": 38.0,
-    "rank_change": -2
+    "agg_rank": 37.5,
+    "rank_change": 1
+  },
+  {
+    "rank": 40,
+    "name": "Antonio Williams",
+    "team": "FA",
+    "position": "WR",
+    "position_rank": "WR40",
+    "bye": "7",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7203.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "7203",
+    "fp_id": 25418,
+    "tff_rank": 94,
+    "agg_rank": 67.0,
+    "rank_change": -1
   },
   {
     "rank": 41,
@@ -1355,14 +1385,46 @@
     "fp_id": 23113,
     "tff_rank": 14,
     "agg_rank": 27.5,
-    "rank_change": -2
+    "rank_change": 0
   },
   {
     "rank": 42,
+    "name": "Xavier Restrepo",
+    "team": "TEN",
+    "position": "WR",
+    "position_rank": "WR42",
+    "bye": "9",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12520.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "12520",
+    "fp_id": 27066,
+    "tff_rank": null,
+    "agg_rank": 42.0,
+    "rank_change": 3
+  },
+  {
+    "rank": 43,
     "name": "Denzel Boston",
     "team": "CLE",
     "position": "WR",
-    "position_rank": "WR42",
+    "position_rank": "WR43",
     "bye": "11",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13346.jpg",
     "injury_status": "",
@@ -1386,40 +1448,8 @@
     "sleeper_id": "13346",
     "fp_id": 27339,
     "tff_rank": 63,
-    "agg_rank": 52.5,
+    "agg_rank": 53.0,
     "rank_change": -1
-  },
-  {
-    "rank": 43,
-    "name": "Xavier Hutchinson",
-    "team": "HOU",
-    "position": "WR",
-    "position_rank": "WR43",
-    "bye": "8",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/10218.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "10218",
-    "fp_id": 25332,
-    "tff_rank": 102,
-    "agg_rank": 72.5,
-    "rank_change": -3
   },
   {
     "rank": 44,
@@ -1455,12 +1485,12 @@
   },
   {
     "rank": 45,
-    "name": "Xavier Restrepo",
-    "team": "TEN",
+    "name": "Xavier Hutchinson",
+    "team": "HOU",
     "position": "WR",
     "position_rank": "WR45",
-    "bye": "9",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12520.jpg",
+    "bye": "8",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/10218.jpg",
     "injury_status": "",
     "player_status": "Active",
     "ecr": {
@@ -1479,11 +1509,11 @@
       "sleeper": null
     },
     "news": [],
-    "sleeper_id": "12520",
-    "fp_id": 27066,
-    "tff_rank": null,
-    "agg_rank": 45.0,
-    "rank_change": 6
+    "sleeper_id": "10218",
+    "fp_id": 25332,
+    "tff_rank": 102,
+    "agg_rank": 73.5,
+    "rank_change": -2
   },
   {
     "rank": 46,
@@ -1515,16 +1545,16 @@
     "fp_id": 27449,
     "tff_rank": null,
     "agg_rank": 46.0,
-    "rank_change": 8
+    "rank_change": 0
   },
   {
     "rank": 47,
-    "name": "Adonai Mitchell",
-    "team": "NYJ",
+    "name": "Jordyn Tyson",
+    "team": "NO",
     "position": "WR",
     "position_rank": "WR47",
-    "bye": "13",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11625.jpg",
+    "bye": "8",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13281.jpg",
     "injury_status": "",
     "player_status": "Active",
     "ecr": {
@@ -1543,11 +1573,11 @@
       "sleeper": null
     },
     "news": [],
-    "sleeper_id": "11625",
-    "fp_id": 24357,
-    "tff_rank": 73,
-    "agg_rank": 60.0,
-    "rank_change": -2
+    "sleeper_id": "13281",
+    "fp_id": 26035,
+    "tff_rank": 58,
+    "agg_rank": 52.5,
+    "rank_change": 2
   },
   {
     "rank": 48,
@@ -1579,17 +1609,17 @@
     "fp_id": 28141,
     "tff_rank": null,
     "agg_rank": 48.0,
-    "rank_change": -2
+    "rank_change": 0
   },
   {
     "rank": 49,
-    "name": "Jordyn Tyson",
-    "team": "NO",
+    "name": "Adonai Mitchell",
+    "team": "NYJ",
     "position": "WR",
     "position_rank": "WR49",
-    "bye": "8",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13281.jpg",
-    "injury_status": "Questionable",
+    "bye": "13",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11625.jpg",
+    "injury_status": "",
     "player_status": "Active",
     "ecr": {
       "avg": null,
@@ -1607,11 +1637,11 @@
       "sleeper": null
     },
     "news": [],
-    "sleeper_id": "13281",
-    "fp_id": 26035,
-    "tff_rank": 58,
-    "agg_rank": 53.5,
-    "rank_change": 0
+    "sleeper_id": "11625",
+    "fp_id": 24357,
+    "tff_rank": 73,
+    "agg_rank": 61.0,
+    "rank_change": -2
   },
   {
     "rank": 50,
@@ -1643,7 +1673,7 @@
     "fp_id": 23101,
     "tff_rank": 105,
     "agg_rank": 77.5,
-    "rank_change": -2
+    "rank_change": 0
   },
   {
     "rank": 51,
@@ -1675,7 +1705,7 @@
     "fp_id": 23064,
     "tff_rank": 33,
     "agg_rank": 42.0,
-    "rank_change": -4
+    "rank_change": 0
   },
   {
     "rank": 52,
@@ -1739,46 +1769,14 @@
     "fp_id": 25361,
     "tff_rank": 80,
     "agg_rank": 66.5,
-    "rank_change": -3
+    "rank_change": 0
   },
   {
     "rank": 54,
-    "name": "Omar Cooper Jr.",
-    "team": "NYJ",
-    "position": "WR",
-    "position_rank": "WR54",
-    "bye": "13",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13276.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "13276",
-    "fp_id": 28127,
-    "tff_rank": 62,
-    "agg_rank": 58.0,
-    "rank_change": -1
-  },
-  {
-    "rank": 55,
     "name": "Ryan Flournoy",
     "team": "DAL",
     "position": "WR",
-    "position_rank": "WR55",
+    "position_rank": "WR54",
     "bye": "14",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11783.jpg",
     "injury_status": "",
@@ -1802,15 +1800,15 @@
     "sleeper_id": "11783",
     "fp_id": 26398,
     "tff_rank": 82,
-    "agg_rank": 68.5,
-    "rank_change": 0
+    "agg_rank": 68.0,
+    "rank_change": 1
   },
   {
-    "rank": 56,
+    "rank": 55,
     "name": "Malachi Fields",
     "team": "NYG",
     "position": "WR",
-    "position_rank": "WR56",
+    "position_rank": "WR55",
     "bye": "8",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13285.jpg",
     "injury_status": "",
@@ -1834,15 +1832,79 @@
     "sleeper_id": "13285",
     "fp_id": 27994,
     "tff_rank": 71,
-    "agg_rank": 63.5,
+    "agg_rank": 63.0,
     "rank_change": 1
   },
   {
+    "rank": 56,
+    "name": "Mack Hollins",
+    "team": "NE",
+    "position": "WR",
+    "position_rank": "WR56",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/4177.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "4177",
+    "fp_id": 16489,
+    "tff_rank": 113,
+    "agg_rank": 84.5,
+    "rank_change": 2
+  },
+  {
     "rank": 57,
+    "name": "Omar Cooper Jr.",
+    "team": "NYJ",
+    "position": "WR",
+    "position_rank": "WR57",
+    "bye": "13",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13276.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "13276",
+    "fp_id": 28127,
+    "tff_rank": 62,
+    "agg_rank": 59.5,
+    "rank_change": -3
+  },
+  {
+    "rank": 58,
     "name": "Makai Lemon",
     "team": "PHI",
     "position": "WR",
-    "position_rank": "WR57",
+    "position_rank": "WR58",
     "bye": "10",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13294.jpg",
     "injury_status": "",
@@ -1887,79 +1949,15 @@
     "sleeper_id": "13294",
     "fp_id": 25420,
     "tff_rank": 48,
-    "agg_rank": 52.5,
+    "agg_rank": 53.0,
     "rank_change": -1
-  },
-  {
-    "rank": 58,
-    "name": "Mack Hollins",
-    "team": "NE",
-    "position": "WR",
-    "position_rank": "WR58",
-    "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/4177.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "4177",
-    "fp_id": 16489,
-    "tff_rank": 113,
-    "agg_rank": 85.5,
-    "rank_change": 3
   },
   {
     "rank": 59,
-    "name": "DeMario Douglas",
-    "team": "NE",
-    "position": "WR",
-    "position_rank": "WR59",
-    "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/9501.jpg",
-    "injury_status": "Questionable",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "9501",
-    "fp_id": 25304,
-    "tff_rank": 68,
-    "agg_rank": 63.5,
-    "rank_change": -1
-  },
-  {
-    "rank": 60,
     "name": "Ja'Kobi Lane",
     "team": "BAL",
     "position": "WR",
-    "position_rank": "WR60",
+    "position_rank": "WR59",
     "bye": "13",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13293.jpg",
     "injury_status": "",
@@ -1983,17 +1981,17 @@
     "sleeper_id": "13293",
     "fp_id": 27337,
     "tff_rank": 69,
-    "agg_rank": 64.5,
-    "rank_change": 2
+    "agg_rank": 64.0,
+    "rank_change": 1
   },
   {
-    "rank": 61,
-    "name": "Romeo Doubs",
+    "rank": 60,
+    "name": "DeMario Douglas",
     "team": "NE",
     "position": "WR",
-    "position_rank": "WR61",
+    "position_rank": "WR60",
     "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8121.jpg",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/9501.jpg",
     "injury_status": "",
     "player_status": "Active",
     "ecr": {
@@ -2012,50 +2010,18 @@
       "sleeper": null
     },
     "news": [],
-    "sleeper_id": "8121",
-    "fp_id": 23794,
-    "tff_rank": 46,
-    "agg_rank": 53.5,
+    "sleeper_id": "9501",
+    "fp_id": 25304,
+    "tff_rank": 68,
+    "agg_rank": 64.0,
     "rank_change": -1
   },
   {
-    "rank": 62,
-    "name": "Germie Bernard",
-    "team": "PIT",
-    "position": "WR",
-    "position_rank": "WR62",
-    "bye": "9",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13274.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "13274",
-    "fp_id": 26039,
-    "tff_rank": 78,
-    "agg_rank": 70.0,
-    "rank_change": 2
-  },
-  {
-    "rank": 63,
+    "rank": 61,
     "name": "Savion Williams",
     "team": "GB",
     "position": "WR",
-    "position_rank": "WR63",
+    "position_rank": "WR61",
     "bye": "11",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12482.jpg",
     "injury_status": "",
@@ -2101,17 +2067,17 @@
     "sleeper_id": "12482",
     "fp_id": 27144,
     "tff_rank": null,
-    "agg_rank": 63.0,
-    "rank_change": 3
+    "agg_rank": 61.0,
+    "rank_change": 2
   },
   {
-    "rank": 64,
-    "name": "Cooper Kupp",
-    "team": "SEA",
+    "rank": 62,
+    "name": "Germie Bernard",
+    "team": "PIT",
     "position": "WR",
-    "position_rank": "WR64",
-    "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/4039.jpg",
+    "position_rank": "WR62",
+    "bye": "9",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13274.jpg",
     "injury_status": "",
     "player_status": "Active",
     "ecr": {
@@ -2130,18 +2096,50 @@
       "sleeper": null
     },
     "news": [],
-    "sleeper_id": "4039",
-    "fp_id": 16433,
-    "tff_rank": 72,
-    "agg_rank": 68.0,
-    "rank_change": 1
+    "sleeper_id": "13274",
+    "fp_id": 26039,
+    "tff_rank": 78,
+    "agg_rank": 70.0,
+    "rank_change": 0
   },
   {
-    "rank": 65,
+    "rank": 63,
+    "name": "Romeo Doubs",
+    "team": "NE",
+    "position": "WR",
+    "position_rank": "WR63",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8121.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "8121",
+    "fp_id": 23794,
+    "tff_rank": 46,
+    "agg_rank": 54.5,
+    "rank_change": -2
+  },
+  {
+    "rank": 64,
     "name": "Laquon Treadwell",
     "team": "IND",
     "position": "WR",
-    "position_rank": "WR65",
+    "position_rank": "WR64",
     "bye": "13",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/3155.jpg",
     "injury_status": "",
@@ -2165,18 +2163,18 @@
     "sleeper_id": "3155",
     "fp_id": 15495,
     "tff_rank": null,
-    "agg_rank": 65.0,
-    "rank_change": 3
+    "agg_rank": 64.0,
+    "rank_change": 1
   },
   {
-    "rank": 66,
+    "rank": 65,
     "name": "Anthony Gould",
     "team": "IND",
     "position": "WR",
-    "position_rank": "WR66",
+    "position_rank": "WR65",
     "bye": "13",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11762.jpg",
-    "injury_status": "Questionable",
+    "injury_status": "",
     "player_status": "Active",
     "ecr": {
       "avg": null,
@@ -2197,8 +2195,40 @@
     "sleeper_id": "11762",
     "fp_id": 26404,
     "tff_rank": null,
-    "agg_rank": 66.0,
-    "rank_change": 6
+    "agg_rank": 65.0,
+    "rank_change": 1
+  },
+  {
+    "rank": 66,
+    "name": "Cooper Kupp",
+    "team": "SEA",
+    "position": "WR",
+    "position_rank": "WR66",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/4039.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "4039",
+    "fp_id": 16433,
+    "tff_rank": 72,
+    "agg_rank": 69.0,
+    "rank_change": -2
   },
   {
     "rank": 67,
@@ -2262,46 +2292,14 @@
     "fp_id": 16081,
     "tff_rank": 110,
     "agg_rank": 89.0,
-    "rank_change": -5
+    "rank_change": 0
   },
   {
     "rank": 69,
-    "name": "Drake London",
-    "team": "ATL",
-    "position": "WR",
-    "position_rank": "WR69",
-    "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8112.jpg",
-    "injury_status": "Questionable",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "8112",
-    "fp_id": 23163,
-    "tff_rank": 11,
-    "agg_rank": 40.0,
-    "rank_change": -10
-  },
-  {
-    "rank": 70,
     "name": "Zachariah Branch",
     "team": "ATL",
     "position": "WR",
-    "position_rank": "WR70",
+    "position_rank": "WR69",
     "bye": "11",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13320.jpg",
     "injury_status": "",
@@ -2325,79 +2323,47 @@
     "sleeper_id": "13320",
     "fp_id": 25419,
     "tff_rank": 85,
-    "agg_rank": 77.5,
-    "rank_change": 6
+    "agg_rank": 77.0,
+    "rank_change": 1
+  },
+  {
+    "rank": 70,
+    "name": "Drake London",
+    "team": "ATL",
+    "position": "WR",
+    "position_rank": "WR70",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8112.jpg",
+    "injury_status": "Questionable",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "8112",
+    "fp_id": 23163,
+    "tff_rank": 11,
+    "agg_rank": 40.5,
+    "rank_change": -1
   },
   {
     "rank": 71,
-    "name": "Deebo Samuel Sr.",
-    "team": "SF",
-    "position": "WR",
-    "position_rank": "WR71",
-    "bye": "8",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/5872.jpg",
-    "injury_status": "Questionable",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "5872",
-    "fp_id": 18244,
-    "tff_rank": 61,
-    "agg_rank": 66.0,
-    "rank_change": 7
-  },
-  {
-    "rank": 72,
-    "name": "Tre' Harris",
-    "team": "LAC",
-    "position": "WR",
-    "position_rank": "WR72",
-    "bye": "7",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12509.jpg",
-    "injury_status": "Questionable",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "12509",
-    "fp_id": 26215,
-    "tff_rank": 81,
-    "agg_rank": 76.5,
-    "rank_change": 2
-  },
-  {
-    "rank": 73,
     "name": "Josh Cameron",
     "team": "JAX",
     "position": "WR",
-    "position_rank": "WR73",
+    "position_rank": "WR71",
     "bye": "7",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13394.jpg",
     "injury_status": "",
@@ -2421,111 +2387,15 @@
     "sleeper_id": "13394",
     "fp_id": 28137,
     "tff_rank": null,
-    "agg_rank": 73.0,
-    "rank_change": -4
+    "agg_rank": 71.0,
+    "rank_change": 2
   },
   {
-    "rank": 74,
-    "name": "Keon Coleman",
-    "team": "BUF",
-    "position": "WR",
-    "position_rank": "WR74",
-    "bye": "7",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11637.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "11637",
-    "fp_id": 26019,
-    "tff_rank": 83,
-    "agg_rank": 78.5,
-    "rank_change": -4
-  },
-  {
-    "rank": 75,
-    "name": "Jerry Jeudy",
-    "team": "CLE",
-    "position": "WR",
-    "position_rank": "WR75",
-    "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/6783.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "6783",
-    "fp_id": 19201,
-    "tff_rank": 70,
-    "agg_rank": 72.5,
-    "rank_change": -4
-  },
-  {
-    "rank": 76,
-    "name": "Isaac TeSlaa",
-    "team": "DET",
-    "position": "WR",
-    "position_rank": "WR76",
-    "bye": "6",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12535.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "12535",
-    "fp_id": 27446,
-    "tff_rank": 87,
-    "agg_rank": 81.5,
-    "rank_change": -3
-  },
-  {
-    "rank": 77,
+    "rank": 72,
     "name": "Jalen McMillan",
     "team": "TB",
     "position": "WR",
-    "position_rank": "WR77",
+    "position_rank": "WR72",
     "bye": "10",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11618.jpg",
     "injury_status": "",
@@ -2549,15 +2419,143 @@
     "sleeper_id": "11618",
     "fp_id": 23179,
     "tff_rank": 91,
-    "agg_rank": 84.0,
-    "rank_change": 0
+    "agg_rank": 81.5,
+    "rank_change": 5
   },
   {
-    "rank": 78,
+    "rank": 73,
+    "name": "Deebo Samuel Sr.",
+    "team": "SF",
+    "position": "WR",
+    "position_rank": "WR73",
+    "bye": "8",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/5872.jpg",
+    "injury_status": "Questionable",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "5872",
+    "fp_id": 18244,
+    "tff_rank": 61,
+    "agg_rank": 67.0,
+    "rank_change": -2
+  },
+  {
+    "rank": 74,
+    "name": "Jerry Jeudy",
+    "team": "CLE",
+    "position": "WR",
+    "position_rank": "WR74",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/6783.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "6783",
+    "fp_id": 19201,
+    "tff_rank": 70,
+    "agg_rank": 72.0,
+    "rank_change": 1
+  },
+  {
+    "rank": 75,
+    "name": "Tre' Harris",
+    "team": "LAC",
+    "position": "WR",
+    "position_rank": "WR75",
+    "bye": "7",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12509.jpg",
+    "injury_status": "Questionable",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "12509",
+    "fp_id": 26215,
+    "tff_rank": 81,
+    "agg_rank": 78.0,
+    "rank_change": -3
+  },
+  {
+    "rank": 76,
+    "name": "Keon Coleman",
+    "team": "BUF",
+    "position": "WR",
+    "position_rank": "WR76",
+    "bye": "7",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11637.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "11637",
+    "fp_id": 26019,
+    "tff_rank": 83,
+    "agg_rank": 79.5,
+    "rank_change": -2
+  },
+  {
+    "rank": 77,
     "name": "Courtland Sutton",
     "team": "DEN",
     "position": "WR",
-    "position_rank": "WR78",
+    "position_rank": "WR77",
     "bye": "10",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/5045.jpg",
     "injury_status": "",
@@ -2581,111 +2579,47 @@
     "sleeper_id": "5045",
     "fp_id": 17253,
     "tff_rank": 41,
-    "agg_rank": 59.5,
-    "rank_change": -3
+    "agg_rank": 59.0,
+    "rank_change": 1
+  },
+  {
+    "rank": 78,
+    "name": "Isaac TeSlaa",
+    "team": "DET",
+    "position": "WR",
+    "position_rank": "WR78",
+    "bye": "6",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12535.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "12535",
+    "fp_id": 27446,
+    "tff_rank": 87,
+    "agg_rank": 82.5,
+    "rank_change": -2
   },
   {
     "rank": 79,
-    "name": "Rashid Shaheed",
-    "team": "SEA",
-    "position": "WR",
-    "position_rank": "WR79",
-    "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8676.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "8676",
-    "fp_id": 24687,
-    "tff_rank": 51,
-    "agg_rank": 65.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 80,
-    "name": "Cyrus Allen",
-    "team": "KC",
-    "position": "WR",
-    "position_rank": "WR80",
-    "bye": "5",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13413.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "13413",
-    "fp_id": 28424,
-    "tff_rank": 74,
-    "agg_rank": 77.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 81,
-    "name": "Simi Fehoko",
-    "team": "ARI",
-    "position": "WR",
-    "position_rank": "WR81",
-    "bye": "14",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7812.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "7812",
-    "fp_id": 23196,
-    "tff_rank": null,
-    "agg_rank": 81.0,
-    "rank_change": 4
-  },
-  {
-    "rank": 82,
     "name": "Calvin Ridley",
     "team": "TEN",
     "position": "WR",
-    "position_rank": "WR82",
+    "position_rank": "WR79",
     "bye": "9",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/4981.jpg",
     "injury_status": "",
@@ -2709,8 +2643,104 @@
     "sleeper_id": "4981",
     "fp_id": 17258,
     "tff_rank": 76,
-    "agg_rank": 79.0,
-    "rank_change": 5
+    "agg_rank": 77.5,
+    "rank_change": 3
+  },
+  {
+    "rank": 80,
+    "name": "Rashid Shaheed",
+    "team": "SEA",
+    "position": "WR",
+    "position_rank": "WR80",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8676.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "8676",
+    "fp_id": 24687,
+    "tff_rank": 51,
+    "agg_rank": 65.5,
+    "rank_change": -1
+  },
+  {
+    "rank": 81,
+    "name": "Cyrus Allen",
+    "team": "KC",
+    "position": "WR",
+    "position_rank": "WR81",
+    "bye": "5",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13413.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "13413",
+    "fp_id": 28424,
+    "tff_rank": 74,
+    "agg_rank": 77.5,
+    "rank_change": -1
+  },
+  {
+    "rank": 82,
+    "name": "Simi Fehoko",
+    "team": "ARI",
+    "position": "WR",
+    "position_rank": "WR82",
+    "bye": "14",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7812.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "7812",
+    "fp_id": 23196,
+    "tff_rank": null,
+    "agg_rank": 82.0,
+    "rank_change": -1
   },
   {
     "rank": 83,
@@ -2742,7 +2772,7 @@
     "fp_id": 27486,
     "tff_rank": null,
     "agg_rank": 83.0,
-    "rank_change": 1
+    "rank_change": 0
   },
   {
     "rank": 84,
@@ -2774,46 +2804,14 @@
     "fp_id": 23019,
     "tff_rank": 49,
     "agg_rank": 66.5,
-    "rank_change": -1
+    "rank_change": 0
   },
   {
     "rank": 85,
-    "name": "Mike Evans",
-    "team": "SF",
-    "position": "WR",
-    "position_rank": "WR85",
-    "bye": "8",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/2216.jpg",
-    "injury_status": "Questionable",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "2216",
-    "fp_id": 12119,
-    "tff_rank": 27,
-    "agg_rank": 56.0,
-    "rank_change": -4
-  },
-  {
-    "rank": 86,
     "name": "Kevin Coleman Jr.",
     "team": "MIA",
     "position": "WR",
-    "position_rank": "WR86",
+    "position_rank": "WR85",
     "bye": "6",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13338.jpg",
     "injury_status": "",
@@ -2837,79 +2835,47 @@
     "sleeper_id": "13338",
     "fp_id": 28067,
     "tff_rank": null,
-    "agg_rank": 86.0,
-    "rank_change": 0
+    "agg_rank": 85.0,
+    "rank_change": 1
+  },
+  {
+    "rank": 86,
+    "name": "Mike Evans",
+    "team": "SF",
+    "position": "WR",
+    "position_rank": "WR86",
+    "bye": "8",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/2216.jpg",
+    "injury_status": "Questionable",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "2216",
+    "fp_id": 12119,
+    "tff_rank": 27,
+    "agg_rank": 56.5,
+    "rank_change": -1
   },
   {
     "rank": 87,
-    "name": "Treylon Burks",
-    "team": "WAS",
-    "position": "WR",
-    "position_rank": "WR87",
-    "bye": "7",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8135.jpg",
-    "injury_status": "Doubtful",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "8135",
-    "fp_id": 22905,
-    "tff_rank": 111,
-    "agg_rank": 99.0,
-    "rank_change": -5
-  },
-  {
-    "rank": 88,
-    "name": "Tutu Atwell",
-    "team": "LAR",
-    "position": "WR",
-    "position_rank": "WR88",
-    "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7562.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "7562",
-    "fp_id": 20126,
-    "tff_rank": 120,
-    "agg_rank": 104.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 89,
     "name": "Brian Thomas Jr.",
     "team": "JAX",
     "position": "WR",
-    "position_rank": "WR89",
+    "position_rank": "WR87",
     "bye": "7",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11631.jpg",
     "injury_status": "",
@@ -2933,15 +2899,15 @@
     "sleeper_id": "11631",
     "fp_id": 23000,
     "tff_rank": 35,
-    "agg_rank": 62.0,
-    "rank_change": 3
+    "agg_rank": 61.0,
+    "rank_change": 2
   },
   {
-    "rank": 90,
+    "rank": 88,
     "name": "Chris Godwin Jr.",
     "team": "TB",
     "position": "WR",
-    "position_rank": "WR90",
+    "position_rank": "WR88",
     "bye": "10",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/4037.jpg",
     "injury_status": "",
@@ -2965,17 +2931,17 @@
     "sleeper_id": "4037",
     "fp_id": 16406,
     "tff_rank": 37,
-    "agg_rank": 63.5,
-    "rank_change": 0
+    "agg_rank": 62.5,
+    "rank_change": 2
   },
   {
-    "rank": 91,
-    "name": "Roman Wilson",
-    "team": "PIT",
+    "rank": 89,
+    "name": "Tutu Atwell",
+    "team": "LAR",
     "position": "WR",
-    "position_rank": "WR91",
-    "bye": "9",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11630.jpg",
+    "position_rank": "WR89",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7562.jpg",
     "injury_status": "",
     "player_status": "Active",
     "ecr": {
@@ -2994,11 +2960,75 @@
       "sleeper": null
     },
     "news": [],
-    "sleeper_id": "11630",
-    "fp_id": 28896,
-    "tff_rank": 109,
-    "agg_rank": 100.0,
-    "rank_change": 0
+    "sleeper_id": "7562",
+    "fp_id": 20126,
+    "tff_rank": 120,
+    "agg_rank": 104.5,
+    "rank_change": -1
+  },
+  {
+    "rank": 90,
+    "name": "Jalen Nailor",
+    "team": "LV",
+    "position": "WR",
+    "position_rank": "WR90",
+    "bye": "13",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8180.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "8180",
+    "fp_id": 24177,
+    "tff_rank": 65,
+    "agg_rank": 77.5,
+    "rank_change": 4
+  },
+  {
+    "rank": 91,
+    "name": "Ashton Dulin",
+    "team": "IND",
+    "position": "WR",
+    "position_rank": "WR91",
+    "bye": "13",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/6427.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "6427",
+    "fp_id": 18656,
+    "tff_rank": null,
+    "agg_rank": 91.0,
+    "rank_change": 2
   },
   {
     "rank": 92,
@@ -3030,142 +3060,14 @@
     "fp_id": 27805,
     "tff_rank": null,
     "agg_rank": 92.0,
-    "rank_change": 6
+    "rank_change": 0
   },
   {
     "rank": 93,
-    "name": "Ashton Dulin",
-    "team": "IND",
-    "position": "WR",
-    "position_rank": "WR93",
-    "bye": "13",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/6427.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "6427",
-    "fp_id": 18656,
-    "tff_rank": null,
-    "agg_rank": 93.0,
-    "rank_change": 2
-  },
-  {
-    "rank": 94,
-    "name": "Jalen Nailor",
-    "team": "LV",
-    "position": "WR",
-    "position_rank": "WR94",
-    "bye": "13",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8180.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "8180",
-    "fp_id": 24177,
-    "tff_rank": 65,
-    "agg_rank": 79.5,
-    "rank_change": 2
-  },
-  {
-    "rank": 95,
-    "name": "Troy Franklin",
-    "team": "DEN",
-    "position": "WR",
-    "position_rank": "WR95",
-    "bye": "10",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11627.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "11627",
-    "fp_id": 23092,
-    "tff_rank": 96,
-    "agg_rank": 95.5,
-    "rank_change": -1
-  },
-  {
-    "rank": 96,
-    "name": "Carnell Tate",
-    "team": "TEN",
-    "position": "WR",
-    "position_rank": "WR96",
-    "bye": "9",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13279.jpg",
-    "injury_status": "Questionable",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "13279",
-    "fp_id": 26009,
-    "tff_rank": 25,
-    "agg_rank": 60.5,
-    "rank_change": -7
-  },
-  {
-    "rank": 97,
     "name": "Demarcus Robinson",
     "team": "SF",
     "position": "WR",
-    "position_rank": "WR97",
+    "position_rank": "WR93",
     "bye": "8",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/3286.jpg",
     "injury_status": "",
@@ -3189,15 +3091,15 @@
     "sleeper_id": "3286",
     "fp_id": 15665,
     "tff_rank": null,
-    "agg_rank": 97.0,
-    "rank_change": 0
+    "agg_rank": 93.0,
+    "rank_change": 4
   },
   {
-    "rank": 98,
+    "rank": 94,
     "name": "Michael Pittman Jr.",
     "team": "PIT",
     "position": "WR",
-    "position_rank": "WR98",
+    "position_rank": "WR94",
     "bye": "9",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/6819.jpg",
     "injury_status": "",
@@ -3221,15 +3123,15 @@
     "sleeper_id": "6819",
     "fp_id": 19278,
     "tff_rank": 39,
-    "agg_rank": 68.5,
-    "rank_change": 2
+    "agg_rank": 66.5,
+    "rank_change": 4
   },
   {
-    "rank": 99,
+    "rank": 95,
     "name": "Andrei Iosivas",
     "team": "CIN",
     "position": "WR",
-    "position_rank": "WR99",
+    "position_rank": "WR95",
     "bye": "6",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/10226.jpg",
     "injury_status": "",
@@ -3253,15 +3155,15 @@
     "sleeper_id": "10226",
     "fp_id": 25335,
     "tff_rank": 98,
-    "agg_rank": 98.5,
-    "rank_change": 0
+    "agg_rank": 96.5,
+    "rank_change": 4
   },
   {
-    "rank": 100,
+    "rank": 96,
     "name": "John Metchie III",
     "team": "CAR",
     "position": "WR",
-    "position_rank": "WR100",
+    "position_rank": "WR96",
     "bye": "5",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8147.jpg",
     "injury_status": "",
@@ -3284,6 +3186,134 @@
     "news": [],
     "sleeper_id": "8147",
     "fp_id": 22895,
+    "tff_rank": null,
+    "agg_rank": 96.0,
+    "rank_change": 4
+  },
+  {
+    "rank": 97,
+    "name": "Troy Franklin",
+    "team": "DEN",
+    "position": "WR",
+    "position_rank": "WR97",
+    "bye": "10",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11627.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "11627",
+    "fp_id": 23092,
+    "tff_rank": 96,
+    "agg_rank": 96.5,
+    "rank_change": -2
+  },
+  {
+    "rank": 98,
+    "name": "Roman Wilson",
+    "team": "PIT",
+    "position": "WR",
+    "position_rank": "WR98",
+    "bye": "9",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11630.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "11630",
+    "fp_id": 28896,
+    "tff_rank": 109,
+    "agg_rank": 103.5,
+    "rank_change": -7
+  },
+  {
+    "rank": 99,
+    "name": "Dohnte Meyers",
+    "team": "CIN",
+    "position": "WR",
+    "position_rank": "WR99",
+    "bye": "6",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13264.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "13264",
+    "fp_id": 28178,
+    "tff_rank": null,
+    "agg_rank": 99.0,
+    "rank_change": 4
+  },
+  {
+    "rank": 100,
+    "name": "CJ Daniels",
+    "team": "LAR",
+    "position": "WR",
+    "position_rank": "WR100",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13270.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "13270",
+    "fp_id": 28125,
     "tff_rank": null,
     "agg_rank": 100.0,
     "rank_change": 2
@@ -3318,78 +3348,14 @@
     "fp_id": 22684,
     "tff_rank": null,
     "agg_rank": 101.0,
-    "rank_change": 3
+    "rank_change": 0
   },
   {
     "rank": 102,
-    "name": "CJ Daniels",
-    "team": "LAR",
-    "position": "WR",
-    "position_rank": "WR102",
-    "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13270.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "13270",
-    "fp_id": 28125,
-    "tff_rank": null,
-    "agg_rank": 102.0,
-    "rank_change": 1
-  },
-  {
-    "rank": 103,
-    "name": "Dohnte Meyers",
-    "team": "CIN",
-    "position": "WR",
-    "position_rank": "WR103",
-    "bye": "6",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13264.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "13264",
-    "fp_id": 28178,
-    "tff_rank": null,
-    "agg_rank": 103.0,
-    "rank_change": 2
-  },
-  {
-    "rank": 104,
     "name": "Jack Bech",
     "team": "LV",
     "position": "WR",
-    "position_rank": "WR104",
+    "position_rank": "WR102",
     "bye": "13",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12483.jpg",
     "injury_status": "",
@@ -3413,79 +3379,15 @@
     "sleeper_id": "12483",
     "fp_id": 27224,
     "tff_rank": 79,
-    "agg_rank": 91.5,
-    "rank_change": 3
+    "agg_rank": 90.5,
+    "rank_change": 2
   },
   {
-    "rank": 105,
-    "name": "Max Hurleman",
-    "team": "PIT",
-    "position": "WR",
-    "position_rank": "WR105",
-    "bye": "9",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13200.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "13200",
-    "fp_id": 27911,
-    "tff_rank": null,
-    "agg_rank": 105.0,
-    "rank_change": -4
-  },
-  {
-    "rank": 106,
-    "name": "Tez Johnson",
-    "team": "TB",
-    "position": "WR",
-    "position_rank": "WR106",
-    "bye": "10",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12485.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "12485",
-    "fp_id": 27147,
-    "tff_rank": 103,
-    "agg_rank": 104.5,
-    "rank_change": 4
-  },
-  {
-    "rank": 107,
+    "rank": 103,
     "name": "Travis Hunter",
     "team": "JAC",
     "position": "WR",
-    "position_rank": "WR107",
+    "position_rank": "WR103",
     "bye": "7",
     "headshot_url": "",
     "injury_status": "",
@@ -3509,17 +3411,49 @@
     "sleeper_id": null,
     "fp_id": 26034,
     "tff_rank": 67,
-    "agg_rank": 87.0,
-    "rank_change": 2
+    "agg_rank": 85.0,
+    "rank_change": 4
   },
   {
-    "rank": 108,
-    "name": "Van Jefferson",
+    "rank": 104,
+    "name": "Treylon Burks",
     "team": "WAS",
     "position": "WR",
-    "position_rank": "WR108",
+    "position_rank": "WR104",
     "bye": "7",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/6853.jpg",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8135.jpg",
+    "injury_status": "Out",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "8135",
+    "fp_id": 22905,
+    "tff_rank": 111,
+    "agg_rank": 107.5,
+    "rank_change": -17
+  },
+  {
+    "rank": 105,
+    "name": "Tez Johnson",
+    "team": "TB",
+    "position": "WR",
+    "position_rank": "WR105",
+    "bye": "10",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12485.jpg",
     "injury_status": "",
     "player_status": "Active",
     "ecr": {
@@ -3538,18 +3472,82 @@
       "sleeper": null
     },
     "news": [],
-    "sleeper_id": "6853",
-    "fp_id": 19483,
-    "tff_rank": 125,
-    "agg_rank": 116.5,
-    "rank_change": 6
+    "sleeper_id": "12485",
+    "fp_id": 27147,
+    "tff_rank": 103,
+    "agg_rank": 104.0,
+    "rank_change": 1
   },
   {
-    "rank": 109,
+    "rank": 106,
+    "name": "Max Hurleman",
+    "team": "PIT",
+    "position": "WR",
+    "position_rank": "WR106",
+    "bye": "9",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13200.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "13200",
+    "fp_id": 27911,
+    "tff_rank": null,
+    "agg_rank": 106.0,
+    "rank_change": -1
+  },
+  {
+    "rank": 107,
+    "name": "Carnell Tate",
+    "team": "TEN",
+    "position": "WR",
+    "position_rank": "WR107",
+    "bye": "9",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13279.jpg",
+    "injury_status": "Questionable",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "13279",
+    "fp_id": 26009,
+    "tff_rank": 25,
+    "agg_rank": 66.0,
+    "rank_change": -11
+  },
+  {
+    "rank": 108,
     "name": "Marvin Mims Jr.",
     "team": "DEN",
     "position": "WR",
-    "position_rank": "WR109",
+    "position_rank": "WR108",
     "bye": "10",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/9494.jpg",
     "injury_status": "",
@@ -3573,18 +3571,18 @@
     "sleeper_id": "9494",
     "fp_id": 23080,
     "tff_rank": 108,
-    "agg_rank": 108.5,
-    "rank_change": 8
+    "agg_rank": 108.0,
+    "rank_change": 1
   },
   {
-    "rank": 110,
-    "name": "Darius Cooper",
-    "team": "PHI",
+    "rank": 109,
+    "name": "Van Jefferson",
+    "team": "WAS",
     "position": "WR",
-    "position_rank": "WR110",
-    "bye": "10",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13150.jpg",
-    "injury_status": "Out",
+    "position_rank": "WR109",
+    "bye": "7",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/6853.jpg",
+    "injury_status": "",
     "player_status": "Active",
     "ecr": {
       "avg": null,
@@ -3602,18 +3600,18 @@
       "sleeper": null
     },
     "news": [],
-    "sleeper_id": "13150",
-    "fp_id": 27866,
-    "tff_rank": null,
-    "agg_rank": 110.0,
-    "rank_change": -17
+    "sleeper_id": "6853",
+    "fp_id": 19483,
+    "tff_rank": 125,
+    "agg_rank": 117.0,
+    "rank_change": -1
   },
   {
-    "rank": 111,
+    "rank": 110,
     "name": "Deion Burks",
     "team": "IND",
     "position": "WR",
-    "position_rank": "WR111",
+    "position_rank": "WR110",
     "bye": "13",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13333.jpg",
     "injury_status": "",
@@ -3637,47 +3635,15 @@
     "sleeper_id": "13333",
     "fp_id": 27093,
     "tff_rank": null,
-    "agg_rank": 111.0,
-    "rank_change": -3
+    "agg_rank": 110.0,
+    "rank_change": 1
   },
   {
-    "rank": 112,
-    "name": "Kayshon Boutte",
-    "team": "HOU",
-    "position": "WR",
-    "position_rank": "WR112",
-    "bye": "8",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/9504.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "9504",
-    "fp_id": 22989,
-    "tff_rank": 56,
-    "agg_rank": 84.0,
-    "rank_change": -6
-  },
-  {
-    "rank": 113,
+    "rank": 111,
     "name": "Zavion Thomas",
     "team": "CHI",
     "position": "WR",
-    "position_rank": "WR113",
+    "position_rank": "WR111",
     "bye": "10",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13411.jpg",
     "injury_status": "",
@@ -3701,15 +3667,15 @@
     "sleeper_id": "13411",
     "fp_id": 28132,
     "tff_rank": 130,
-    "agg_rank": 121.5,
+    "agg_rank": 120.5,
     "rank_change": 2
   },
   {
-    "rank": 114,
+    "rank": 112,
     "name": "Elijah Moore",
     "team": "PHI",
     "position": "WR",
-    "position_rank": "WR114",
+    "position_rank": "WR112",
     "bye": "10",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7596.jpg",
     "injury_status": "",
@@ -3733,15 +3699,15 @@
     "sleeper_id": "7596",
     "fp_id": 20114,
     "tff_rank": null,
-    "agg_rank": 114.0,
-    "rank_change": 4
+    "agg_rank": 112.0,
+    "rank_change": 2
   },
   {
-    "rank": 115,
+    "rank": 113,
     "name": "KaVontae Turpin",
     "team": "DAL",
     "position": "WR",
-    "position_rank": "WR115",
+    "position_rank": "WR113",
     "bye": "14",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8917.jpg",
     "injury_status": "",
@@ -3765,175 +3731,15 @@
     "sleeper_id": "8917",
     "fp_id": 18520,
     "tff_rank": null,
-    "agg_rank": 115.0,
-    "rank_change": 8
+    "agg_rank": 113.0,
+    "rank_change": 2
   },
   {
-    "rank": 116,
-    "name": "Darnell Mooney",
-    "team": "NYG",
-    "position": "WR",
-    "position_rank": "WR116",
-    "bye": "8",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7090.jpg",
-    "injury_status": "Questionable",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "7090",
-    "fp_id": 19810,
-    "tff_rank": 104,
-    "agg_rank": 110.0,
-    "rank_change": null
-  },
-  {
-    "rank": 117,
-    "name": "Jalen Tolbert",
-    "team": "MIA",
-    "position": "WR",
-    "position_rank": "WR117",
-    "bye": "6",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8117.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "8117",
-    "fp_id": 23770,
-    "tff_rank": 92,
-    "agg_rank": 104.5,
-    "rank_change": null
-  },
-  {
-    "rank": 118,
-    "name": "Xavier Smith",
-    "team": "LAR",
-    "position": "WR",
-    "position_rank": "WR118",
-    "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11168.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "11168",
-    "fp_id": 25627,
-    "tff_rank": null,
-    "agg_rank": 118.0,
-    "rank_change": -5
-  },
-  {
-    "rank": 119,
-    "name": "Bo Melton",
-    "team": "GB",
-    "position": "WR",
-    "position_rank": "WR119",
-    "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8204.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "8204",
-    "fp_id": 24049,
-    "tff_rank": null,
-    "agg_rank": 119.0,
-    "rank_change": 3
-  },
-  {
-    "rank": 120,
-    "name": "Elijah Sarratt",
-    "team": "BAL",
-    "position": "WR",
-    "position_rank": "WR120",
-    "bye": "13",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13268.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "13268",
-    "fp_id": 27463,
-    "tff_rank": 117,
-    "agg_rank": 118.5,
-    "rank_change": 4
-  },
-  {
-    "rank": 121,
+    "rank": 114,
     "name": "Tory Horton",
     "team": "SEA",
     "position": "WR",
-    "position_rank": "WR121",
+    "position_rank": "WR114",
     "bye": "11",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12497.jpg",
     "injury_status": "",
@@ -3957,17 +3763,17 @@
     "sleeper_id": "12497",
     "fp_id": 26022,
     "tff_rank": 89,
-    "agg_rank": 105.0,
-    "rank_change": -10
+    "agg_rank": 101.5,
+    "rank_change": 7
   },
   {
-    "rank": 122,
-    "name": "Xavier Gipson",
-    "team": "NYG",
+    "rank": 115,
+    "name": "Bo Melton",
+    "team": "GB",
     "position": "WR",
-    "position_rank": "WR122",
-    "bye": "8",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11306.jpg",
+    "position_rank": "WR115",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8204.jpg",
     "injury_status": "",
     "player_status": "Active",
     "ecr": {
@@ -3986,20 +3792,148 @@
       "sleeper": null
     },
     "news": [],
-    "sleeper_id": "11306",
-    "fp_id": 25758,
+    "sleeper_id": "8204",
+    "fp_id": 24049,
     "tff_rank": null,
-    "agg_rank": 122.0,
-    "rank_change": -2
+    "agg_rank": 115.0,
+    "rank_change": 4
   },
   {
-    "rank": 123,
-    "name": "Olamide Zaccheaus",
-    "team": "ATL",
+    "rank": 116,
+    "name": "Jalen Tolbert",
+    "team": "MIA",
     "position": "WR",
-    "position_rank": "WR123",
+    "position_rank": "WR116",
+    "bye": "6",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8117.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "8117",
+    "fp_id": 23770,
+    "tff_rank": 92,
+    "agg_rank": 104.0,
+    "rank_change": 1
+  },
+  {
+    "rank": 117,
+    "name": "Xavier Smith",
+    "team": "LAR",
+    "position": "WR",
+    "position_rank": "WR117",
     "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/6271.jpg",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11168.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "11168",
+    "fp_id": 25627,
+    "tff_rank": null,
+    "agg_rank": 117.0,
+    "rank_change": 1
+  },
+  {
+    "rank": 118,
+    "name": "Elijah Sarratt",
+    "team": "BAL",
+    "position": "WR",
+    "position_rank": "WR118",
+    "bye": "13",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13268.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "13268",
+    "fp_id": 27463,
+    "tff_rank": 117,
+    "agg_rank": 117.5,
+    "rank_change": 2
+  },
+  {
+    "rank": 119,
+    "name": "Kayshon Boutte",
+    "team": "HOU",
+    "position": "WR",
+    "position_rank": "WR119",
+    "bye": "8",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/9504.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "9504",
+    "fp_id": 22989,
+    "tff_rank": 56,
+    "agg_rank": 87.5,
+    "rank_change": -7
+  },
+  {
+    "rank": 120,
+    "name": "Darnell Mooney",
+    "team": "NYG",
+    "position": "WR",
+    "position_rank": "WR120",
+    "bye": "8",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7090.jpg",
     "injury_status": "Questionable",
     "player_status": "Active",
     "ecr": {
@@ -4018,18 +3952,18 @@
       "sleeper": null
     },
     "news": [],
-    "sleeper_id": "6271",
-    "fp_id": 18864,
-    "tff_rank": 119,
-    "agg_rank": 121.0,
-    "rank_change": null
+    "sleeper_id": "7090",
+    "fp_id": 19810,
+    "tff_rank": 104,
+    "agg_rank": 112.0,
+    "rank_change": -4
   },
   {
-    "rank": 124,
+    "rank": 121,
     "name": "Colbie Young",
     "team": "CIN",
     "position": "WR",
-    "position_rank": "WR124",
+    "position_rank": "WR121",
     "bye": "6",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13477.jpg",
     "injury_status": "Questionable",
@@ -4053,81 +3987,17 @@
     "sleeper_id": "13477",
     "fp_id": 26037,
     "tff_rank": null,
-    "agg_rank": 124.0,
-    "rank_change": -5
+    "agg_rank": 121.0,
+    "rank_change": 3
   },
   {
-    "rank": 125,
-    "name": "Tai Felton",
-    "team": "MIN",
+    "rank": 122,
+    "name": "Olamide Zaccheaus",
+    "team": "ATL",
     "position": "WR",
-    "position_rank": "WR125",
-    "bye": "6",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12496.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "12496",
-    "fp_id": 27182,
-    "tff_rank": null,
-    "agg_rank": 125.0,
-    "rank_change": -9
-  },
-  {
-    "rank": 126,
-    "name": "Derius Davis",
-    "team": "LAC",
-    "position": "WR",
-    "position_rank": "WR126",
-    "bye": "7",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/10234.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "10234",
-    "fp_id": 25334,
-    "tff_rank": null,
-    "agg_rank": 126.0,
-    "rank_change": null
-  },
-  {
-    "rank": 127,
-    "name": "Efton Chism III",
-    "team": "NE",
-    "position": "WR",
-    "position_rank": "WR127",
+    "position_rank": "WR122",
     "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12542.jpg",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/6271.jpg",
     "injury_status": "",
     "player_status": "Active",
     "ecr": {
@@ -4146,18 +4016,18 @@
       "sleeper": null
     },
     "news": [],
-    "sleeper_id": "12542",
-    "fp_id": 27445,
-    "tff_rank": null,
-    "agg_rank": 127.0,
-    "rank_change": -15
+    "sleeper_id": "6271",
+    "fp_id": 18864,
+    "tff_rank": 119,
+    "agg_rank": 120.5,
+    "rank_change": 1
   },
   {
-    "rank": 128,
+    "rank": 123,
     "name": "Jalin Hyatt",
     "team": "NYG",
     "position": "WR",
-    "position_rank": "WR128",
+    "position_rank": "WR123",
     "bye": "8",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/9497.jpg",
     "injury_status": "",
@@ -4181,8 +4051,168 @@
     "sleeper_id": "9497",
     "fp_id": 25251,
     "tff_rank": null,
+    "agg_rank": 123.0,
+    "rank_change": 5
+  },
+  {
+    "rank": 124,
+    "name": "Derius Davis",
+    "team": "LAC",
+    "position": "WR",
+    "position_rank": "WR124",
+    "bye": "7",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/10234.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "10234",
+    "fp_id": 25334,
+    "tff_rank": null,
+    "agg_rank": 124.0,
+    "rank_change": 2
+  },
+  {
+    "rank": 125,
+    "name": "Xavier Gipson",
+    "team": "NYG",
+    "position": "WR",
+    "position_rank": "WR125",
+    "bye": "8",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11306.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "11306",
+    "fp_id": 25758,
+    "tff_rank": null,
+    "agg_rank": 125.0,
+    "rank_change": -3
+  },
+  {
+    "rank": 126,
+    "name": "Tai Felton",
+    "team": "MIN",
+    "position": "WR",
+    "position_rank": "WR126",
+    "bye": "6",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12496.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "12496",
+    "fp_id": 27182,
+    "tff_rank": null,
+    "agg_rank": 126.0,
+    "rank_change": -1
+  },
+  {
+    "rank": 127,
+    "name": "Kyle Williams",
+    "team": "FA",
+    "position": "WR",
+    "position_rank": "WR127",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/638.jpg",
+    "injury_status": "",
+    "player_status": "Inactive",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "638",
+    "fp_id": 27487,
+    "tff_rank": 75,
+    "agg_rank": 101.0,
+    "rank_change": 5
+  },
+  {
+    "rank": 128,
+    "name": "Jaden Bradley",
+    "team": "WAS",
+    "position": "WR",
+    "position_rank": "WR128",
+    "bye": "7",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13760.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "13760",
+    "fp_id": 28640,
+    "tff_rank": null,
     "agg_rank": 128.0,
-    "rank_change": null
+    "rank_change": 3
   },
   {
     "rank": 129,
@@ -4214,16 +4244,16 @@
     "fp_id": 19739,
     "tff_rank": null,
     "agg_rank": 129.0,
-    "rank_change": null
+    "rank_change": 0
   },
   {
     "rank": 130,
-    "name": "J. Michael Sturdivant",
-    "team": "GB",
+    "name": "Efton Chism III",
+    "team": "NE",
     "position": "WR",
     "position_rank": "WR130",
     "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13770.jpg",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12542.jpg",
     "injury_status": "",
     "player_status": "Active",
     "ecr": {
@@ -4242,146 +4272,18 @@
       "sleeper": null
     },
     "news": [],
-    "sleeper_id": "13770",
-    "fp_id": 26139,
+    "sleeper_id": "12542",
+    "fp_id": 27445,
     "tff_rank": null,
     "agg_rank": 130.0,
-    "rank_change": -9
+    "rank_change": -3
   },
   {
     "rank": 131,
-    "name": "Jaden Bradley",
-    "team": "WAS",
-    "position": "WR",
-    "position_rank": "WR131",
-    "bye": "7",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13760.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "13760",
-    "fp_id": 28640,
-    "tff_rank": null,
-    "agg_rank": 131.0,
-    "rank_change": null
-  },
-  {
-    "rank": 132,
-    "name": "Kyle Williams",
-    "team": "FA",
-    "position": "WR",
-    "position_rank": "WR132",
-    "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/638.jpg",
-    "injury_status": "",
-    "player_status": "Inactive",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "638",
-    "fp_id": 27487,
-    "tff_rank": 75,
-    "agg_rank": 103.5,
-    "rank_change": null
-  },
-  {
-    "rank": 133,
-    "name": "Brycen Tremayne",
-    "team": "CAR",
-    "position": "WR",
-    "position_rank": "WR133",
-    "bye": "5",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11157.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "11157",
-    "fp_id": 25631,
-    "tff_rank": null,
-    "agg_rank": 133.0,
-    "rank_change": null
-  },
-  {
-    "rank": 134,
-    "name": "Tyrell Shavers",
-    "team": "BUF",
-    "position": "WR",
-    "position_rank": "WR134",
-    "bye": "7",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11377.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "11377",
-    "fp_id": 25813,
-    "tff_rank": null,
-    "agg_rank": 134.0,
-    "rank_change": null
-  },
-  {
-    "rank": 135,
     "name": "K.J. Osborn",
     "team": "TEN",
     "position": "WR",
-    "position_rank": "WR135",
+    "position_rank": "WR131",
     "bye": "9",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7066.jpg",
     "injury_status": "",
@@ -4405,17 +4307,17 @@
     "sleeper_id": "7066",
     "fp_id": 19708,
     "tff_rank": null,
-    "agg_rank": 135.0,
-    "rank_change": null
+    "agg_rank": 131.0,
+    "rank_change": 4
   },
   {
-    "rank": 136,
-    "name": "Isaiah Williams",
-    "team": "NYJ",
+    "rank": 132,
+    "name": "Tyrell Shavers",
+    "team": "BUF",
     "position": "WR",
-    "position_rank": "WR136",
-    "bye": null,
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11608.jpg",
+    "position_rank": "WR132",
+    "bye": "7",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11377.jpg",
     "injury_status": "",
     "player_status": "Active",
     "ecr": {
@@ -4434,18 +4336,50 @@
       "sleeper": null
     },
     "news": [],
-    "sleeper_id": "11608",
-    "fp_id": 10977,
+    "sleeper_id": "11377",
+    "fp_id": 25813,
     "tff_rank": null,
-    "agg_rank": 136.0,
-    "rank_change": null
+    "agg_rank": 132.0,
+    "rank_change": 2
   },
   {
-    "rank": 137,
+    "rank": 133,
+    "name": "Darius Cooper",
+    "team": "PHI",
+    "position": "WR",
+    "position_rank": "WR133",
+    "bye": "10",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13150.jpg",
+    "injury_status": "Out",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "13150",
+    "fp_id": 27866,
+    "tff_rank": null,
+    "agg_rank": 133.0,
+    "rank_change": -23
+  },
+  {
+    "rank": 134,
     "name": "Quez Watkins",
     "team": "IND",
     "position": "WR",
-    "position_rank": "WR137",
+    "position_rank": "WR134",
     "bye": "13",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/6927.jpg",
     "injury_status": "",
@@ -4469,111 +4403,111 @@
     "sleeper_id": "6927",
     "fp_id": 19715,
     "tff_rank": null,
+    "agg_rank": 134.0,
+    "rank_change": 3
+  },
+  {
+    "rank": 135,
+    "name": "Brycen Tremayne",
+    "team": "CAR",
+    "position": "WR",
+    "position_rank": "WR135",
+    "bye": "5",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11157.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "11157",
+    "fp_id": 25631,
+    "tff_rank": null,
+    "agg_rank": 135.0,
+    "rank_change": -2
+  },
+  {
+    "rank": 136,
+    "name": "J. Michael Sturdivant",
+    "team": "GB",
+    "position": "WR",
+    "position_rank": "WR136",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13770.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "13770",
+    "fp_id": 26139,
+    "tff_rank": null,
+    "agg_rank": 136.0,
+    "rank_change": -6
+  },
+  {
+    "rank": 137,
+    "name": "Velus Jones Jr.",
+    "team": "SEA",
+    "position": "WR",
+    "position_rank": "WR137",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8223.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "8223",
+    "fp_id": 24214,
+    "tff_rank": null,
     "agg_rank": 137.0,
     "rank_change": null
   },
   {
     "rank": 138,
-    "name": "Andrew Armstrong",
-    "team": "KC",
-    "position": "WR",
-    "position_rank": "WR138",
-    "bye": "5",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12863.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "12863",
-    "fp_id": 26400,
-    "tff_rank": null,
-    "agg_rank": 138.0,
-    "rank_change": null
-  },
-  {
-    "rank": 139,
-    "name": "Chris Moore",
-    "team": "BAL",
-    "position": "WR",
-    "position_rank": "WR139",
-    "bye": "13",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/3269.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "3269",
-    "fp_id": 15654,
-    "tff_rank": null,
-    "agg_rank": 139.0,
-    "rank_change": null
-  },
-  {
-    "rank": 140,
-    "name": "Skyy Moore",
-    "team": "GB",
-    "position": "WR",
-    "position_rank": "WR140",
-    "bye": "11",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8168.jpg",
-    "injury_status": "",
-    "player_status": "Active",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": "8168",
-    "fp_id": 23905,
-    "tff_rank": null,
-    "agg_rank": 140.0,
-    "rank_change": null
-  },
-  {
-    "rank": 141,
     "name": "Dareke Young",
     "team": "LV",
     "position": "WR",
-    "position_rank": "WR141",
+    "position_rank": "WR138",
     "bye": "13",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8527.jpg",
     "injury_status": "",
@@ -4597,17 +4531,17 @@
     "sleeper_id": "8527",
     "fp_id": 24570,
     "tff_rank": null,
-    "agg_rank": 141.0,
-    "rank_change": null
+    "agg_rank": 138.0,
+    "rank_change": 3
   },
   {
-    "rank": 142,
-    "name": "Brandin Cooks",
-    "team": "SF",
+    "rank": 139,
+    "name": "Andrew Armstrong",
+    "team": "KC",
     "position": "WR",
-    "position_rank": "WR142",
-    "bye": "8",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/2197.jpg",
+    "position_rank": "WR139",
+    "bye": "5",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12863.jpg",
     "injury_status": "",
     "player_status": "Active",
     "ecr": {
@@ -4626,18 +4560,50 @@
       "sleeper": null
     },
     "news": [],
-    "sleeper_id": "2197",
-    "fp_id": 12122,
+    "sleeper_id": "12863",
+    "fp_id": 26400,
     "tff_rank": null,
-    "agg_rank": 142.0,
-    "rank_change": null
+    "agg_rank": 139.0,
+    "rank_change": -1
   },
   {
-    "rank": 143,
+    "rank": 140,
+    "name": "Chris Moore",
+    "team": "BAL",
+    "position": "WR",
+    "position_rank": "WR140",
+    "bye": "13",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/3269.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "3269",
+    "fp_id": 15654,
+    "tff_rank": null,
+    "agg_rank": 140.0,
+    "rank_change": -1
+  },
+  {
+    "rank": 141,
     "name": "Jahdae Walker",
     "team": "CHI",
     "position": "WR",
-    "position_rank": "WR143",
+    "position_rank": "WR141",
     "bye": "10",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13079.jpg",
     "injury_status": "",
@@ -4661,17 +4627,17 @@
     "sleeper_id": "13079",
     "fp_id": 27810,
     "tff_rank": null,
-    "agg_rank": 143.0,
-    "rank_change": null
+    "agg_rank": 141.0,
+    "rank_change": 2
   },
   {
-    "rank": 144,
-    "name": "Jamari Thrash",
-    "team": "TEN",
+    "rank": 142,
+    "name": "Skyy Moore",
+    "team": "GB",
     "position": "WR",
-    "position_rank": "WR144",
-    "bye": "9",
-    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11633.jpg",
+    "position_rank": "WR142",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8168.jpg",
     "injury_status": "",
     "player_status": "Active",
     "ecr": {
@@ -4690,18 +4656,114 @@
       "sleeper": null
     },
     "news": [],
-    "sleeper_id": "11633",
-    "fp_id": 26162,
+    "sleeper_id": "8168",
+    "fp_id": 23905,
+    "tff_rank": null,
+    "agg_rank": 142.0,
+    "rank_change": -2
+  },
+  {
+    "rank": 143,
+    "name": "Brandin Cooks",
+    "team": "SF",
+    "position": "WR",
+    "position_rank": "WR143",
+    "bye": "8",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/2197.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "2197",
+    "fp_id": 12122,
+    "tff_rank": null,
+    "agg_rank": 143.0,
+    "rank_change": -1
+  },
+  {
+    "rank": 144,
+    "name": "KeAndre Lambert-Smith",
+    "team": "LAC",
+    "position": "WR",
+    "position_rank": "WR144",
+    "bye": "7",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12670.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "12670",
+    "fp_id": 24372,
     "tff_rank": null,
     "agg_rank": 144.0,
     "rank_change": null
   },
   {
     "rank": 145,
+    "name": "Isaiah Williams",
+    "team": "NYJ",
+    "position": "WR",
+    "position_rank": "WR145",
+    "bye": null,
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11608.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "11608",
+    "fp_id": 10977,
+    "tff_rank": null,
+    "agg_rank": 145.0,
+    "rank_change": -9
+  },
+  {
+    "rank": 146,
     "name": "Jalen Reagor",
     "team": "MIA",
     "position": "WR",
-    "position_rank": "WR145",
+    "position_rank": "WR146",
     "bye": "6",
     "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/6798.jpg",
     "injury_status": "Doubtful",
@@ -4725,7 +4787,967 @@
     "sleeper_id": "6798",
     "fp_id": 19219,
     "tff_rank": null,
+    "agg_rank": 146.0,
+    "rank_change": -1
+  },
+  {
+    "rank": 147,
+    "name": "Devin Duvernay",
+    "team": "BAL",
+    "position": "WR",
+    "position_rank": "WR147",
+    "bye": "13",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/6847.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "6847",
+    "fp_id": 19270,
+    "tff_rank": null,
+    "agg_rank": 147.0,
+    "rank_change": null
+  },
+  {
+    "rank": 148,
+    "name": "Cedrick Wilson Jr.",
+    "team": "DET",
+    "position": "WR",
+    "position_rank": "WR148",
+    "bye": "6",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/5113.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "5113",
+    "fp_id": 17262,
+    "tff_rank": null,
+    "agg_rank": 148.0,
+    "rank_change": null
+  },
+  {
+    "rank": 149,
+    "name": "Britain Covey",
+    "team": "PHI",
+    "position": "WR",
+    "position_rank": "WR149",
+    "bye": "10",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8414.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "8414",
+    "fp_id": 24234,
+    "tff_rank": null,
+    "agg_rank": 149.0,
+    "rank_change": null
+  },
+  {
+    "rank": 150,
+    "name": "Isaiah Bond",
+    "team": "CLE",
+    "position": "WR",
+    "position_rank": "WR150",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12503.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "12503",
+    "fp_id": 24371,
+    "tff_rank": null,
+    "agg_rank": 150.0,
+    "rank_change": null
+  },
+  {
+    "rank": 151,
+    "name": "Jamari Thrash",
+    "team": "TEN",
+    "position": "WR",
+    "position_rank": "WR151",
+    "bye": "9",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11633.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "11633",
+    "fp_id": 26162,
+    "tff_rank": null,
+    "agg_rank": 151.0,
+    "rank_change": -7
+  },
+  {
+    "rank": 152,
+    "name": "Nick Westbrook-Ikhine",
+    "team": "IND",
+    "position": "WR",
+    "position_rank": "WR152",
+    "bye": "13",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7496.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "7496",
+    "fp_id": 19747,
+    "tff_rank": null,
+    "agg_rank": 152.0,
+    "rank_change": null
+  },
+  {
+    "rank": 153,
+    "name": "Jonathan Mingo",
+    "team": "DAL",
+    "position": "WR",
+    "position_rank": "WR153",
+    "bye": "14",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/10225.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "10225",
+    "fp_id": 23030,
+    "tff_rank": null,
+    "agg_rank": 153.0,
+    "rank_change": null
+  },
+  {
+    "rank": 154,
+    "name": "Brandon Aiyuk",
+    "team": "WAS",
+    "position": "WR",
+    "position_rank": "WR154",
+    "bye": "7",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/6803.jpg",
+    "injury_status": "Questionable",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "6803",
+    "fp_id": 19252,
+    "tff_rank": null,
+    "agg_rank": 154.0,
+    "rank_change": null
+  },
+  {
+    "rank": 155,
+    "name": "Malik Benson",
+    "team": "LV",
+    "position": "WR",
+    "position_rank": "WR155",
+    "bye": "13",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13329.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "13329",
+    "fp_id": 26012,
+    "tff_rank": 106,
+    "agg_rank": 130.5,
+    "rank_change": null
+  },
+  {
+    "rank": 156,
+    "name": "Deven Thompkins",
+    "team": "LV",
+    "position": "WR",
+    "position_rank": "WR156",
+    "bye": "13",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8253.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "8253",
+    "fp_id": 24134,
+    "tff_rank": null,
+    "agg_rank": 156.0,
+    "rank_change": null
+  },
+  {
+    "rank": 157,
+    "name": "Jacob Cowing",
+    "team": "SF",
+    "position": "WR",
+    "position_rank": "WR157",
+    "bye": "8",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11616.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "11616",
+    "fp_id": 25289,
+    "tff_rank": null,
+    "agg_rank": 157.0,
+    "rank_change": null
+  },
+  {
+    "rank": 158,
+    "name": "Bryce Lance",
+    "team": "NO",
+    "position": "WR",
+    "position_rank": "WR158",
+    "bye": "8",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13420.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "13420",
+    "fp_id": 28129,
+    "tff_rank": 129,
+    "agg_rank": 143.5,
+    "rank_change": null
+  },
+  {
+    "rank": 159,
+    "name": "Malachi Corley",
+    "team": "CLE",
+    "position": "WR",
+    "position_rank": "WR159",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11617.jpg",
+    "injury_status": "Questionable",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "11617",
+    "fp_id": 26023,
+    "tff_rank": null,
+    "agg_rank": 159.0,
+    "rank_change": null
+  },
+  {
+    "rank": 160,
+    "name": "Greg Dortch",
+    "team": "BUF",
+    "position": "WR",
+    "position_rank": "WR160",
+    "bye": "7",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/5970.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "5970",
+    "fp_id": 18585,
+    "tff_rank": null,
+    "agg_rank": 160.0,
+    "rank_change": null
+  },
+  {
+    "rank": 161,
+    "name": "Qadir Ismail",
+    "team": "CHI",
+    "position": "WR",
+    "position_rank": "WR161",
+    "bye": "10",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12267.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "12267",
+    "fp_id": 26825,
+    "tff_rank": null,
+    "agg_rank": 161.0,
+    "rank_change": null
+  },
+  {
+    "rank": 162,
+    "name": "Tylan Wallace",
+    "team": "CLE",
+    "position": "WR",
+    "position_rank": "WR162",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/7595.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "7595",
+    "fp_id": 19801,
+    "tff_rank": null,
+    "agg_rank": 162.0,
+    "rank_change": null
+  },
+  {
+    "rank": 163,
+    "name": "Phillip Dorsett II",
+    "team": "ARI",
+    "position": "WR",
+    "position_rank": "WR163",
+    "bye": "14",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/2334.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "2334",
+    "fp_id": 13979,
+    "tff_rank": null,
+    "agg_rank": 163.0,
+    "rank_change": null
+  },
+  {
+    "rank": 164,
+    "name": "Cedric Tillman",
+    "team": "NO",
+    "position": "WR",
+    "position_rank": "WR164",
+    "bye": "8",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/10444.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "10444",
+    "fp_id": 25287,
+    "tff_rank": 126,
     "agg_rank": 145.0,
+    "rank_change": null
+  },
+  {
+    "rank": 165,
+    "name": "Tay Martin",
+    "team": "DET",
+    "position": "WR",
+    "position_rank": "WR165",
+    "bye": "6",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8250.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "8250",
+    "fp_id": 24029,
+    "tff_rank": null,
+    "agg_rank": 165.0,
+    "rank_change": null
+  },
+  {
+    "rank": 166,
+    "name": "Jalen Cropper",
+    "team": "NO",
+    "position": "WR",
+    "position_rank": "WR166",
+    "bye": "8",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11506.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "11506",
+    "fp_id": 25359,
+    "tff_rank": null,
+    "agg_rank": 166.0,
+    "rank_change": null
+  },
+  {
+    "rank": 167,
+    "name": "Ke'Shawn Williams",
+    "team": "ARI",
+    "position": "WR",
+    "position_rank": "WR167",
+    "bye": "14",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12971.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "12971",
+    "fp_id": 27724,
+    "tff_rank": null,
+    "agg_rank": 167.0,
+    "rank_change": null
+  },
+  {
+    "rank": 168,
+    "name": "Dillon Bell",
+    "team": "CLE",
+    "position": "WR",
+    "position_rank": "WR168",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13621.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "13621",
+    "fp_id": 28140,
+    "tff_rank": null,
+    "agg_rank": 168.0,
+    "rank_change": null
+  },
+  {
+    "rank": 169,
+    "name": "Luke Grimm",
+    "team": "LAC",
+    "position": "WR",
+    "position_rank": "WR169",
+    "bye": "7",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12803.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "12803",
+    "fp_id": 27601,
+    "tff_rank": null,
+    "agg_rank": 169.0,
+    "rank_change": null
+  },
+  {
+    "rank": 170,
+    "name": "Isaiah Williams",
+    "team": "NYJ",
+    "position": "WR",
+    "position_rank": "WR170",
+    "bye": "13",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11608.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "11608",
+    "fp_id": 26379,
+    "tff_rank": null,
+    "agg_rank": 170.0,
+    "rank_change": -34
+  },
+  {
+    "rank": 171,
+    "name": "Malik McClain",
+    "team": "NYJ",
+    "position": "WR",
+    "position_rank": "WR171",
+    "bye": "13",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/13825.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "13825",
+    "fp_id": 28686,
+    "tff_rank": null,
+    "agg_rank": 171.0,
+    "rank_change": null
+  },
+  {
+    "rank": 172,
+    "name": "Nikko Remigio",
+    "team": "HOU",
+    "position": "WR",
+    "position_rank": "WR172",
+    "bye": "8",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/11320.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "11320",
+    "fp_id": 25772,
+    "tff_rank": null,
+    "agg_rank": 172.0,
+    "rank_change": null
+  },
+  {
+    "rank": 173,
+    "name": "Erik Ezukanma",
+    "team": "PHI",
+    "position": "WR",
+    "position_rank": "WR173",
+    "bye": "10",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/8114.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "8114",
+    "fp_id": 23755,
+    "tff_rank": null,
+    "agg_rank": 173.0,
+    "rank_change": null
+  },
+  {
+    "rank": 174,
+    "name": "David Moore",
+    "team": "CAR",
+    "position": "WR",
+    "position_rank": "WR174",
+    "bye": "5",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/4274.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "4274",
+    "fp_id": 16757,
+    "tff_rank": null,
+    "agg_rank": 174.0,
+    "rank_change": null
+  },
+  {
+    "rank": 175,
+    "name": "Jimmy Horn Jr.",
+    "team": "CLE",
+    "position": "WR",
+    "position_rank": "WR175",
+    "bye": "11",
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/12523.jpg",
+    "injury_status": "",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "12523",
+    "fp_id": 27294,
+    "tff_rank": null,
+    "agg_rank": 175.0,
+    "rank_change": null
+  },
+  {
+    "rank": 176,
+    "name": "DeAndre Carter",
+    "team": "FA",
+    "position": "WR",
+    "position_rank": "WR176",
+    "bye": null,
+    "headshot_url": "https://sleepercdn.com/content/nfl/players/thumb/2750.jpg",
+    "injury_status": "Questionable",
+    "player_status": "Active",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": "2750",
+    "fp_id": 14103,
+    "tff_rank": null,
+    "agg_rank": 176.0,
     "rank_change": null
   }
 ]
