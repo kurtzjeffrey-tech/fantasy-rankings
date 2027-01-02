@@ -157,7 +157,7 @@
     "fp_id": 8150,
     "tff_rank": null,
     "agg_rank": 5.0,
-    "rank_change": 1
+    "rank_change": 0
   },
   {
     "rank": 6,
@@ -189,7 +189,7 @@
     "fp_id": 8070,
     "tff_rank": null,
     "agg_rank": 6.0,
-    "rank_change": -1
+    "rank_change": 0
   },
   {
     "rank": 7,
@@ -417,42 +417,10 @@
   },
   {
     "rank": 14,
-    "name": "Green Bay Packers",
-    "team": "GB",
-    "position": "DST",
-    "position_rank": "DST14",
-    "bye": "11",
-    "headshot_url": "",
-    "injury_status": "",
-    "player_status": "",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": null,
-    "fp_id": 8110,
-    "tff_rank": null,
-    "agg_rank": 14.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 15,
     "name": "Cincinnati Bengals",
     "team": "CIN",
     "position": "DST",
-    "position_rank": "DST15",
+    "position_rank": "DST14",
     "bye": "6",
     "headshot_url": "",
     "injury_status": "",
@@ -476,15 +444,15 @@
     "sleeper_id": null,
     "fp_id": 8060,
     "tff_rank": null,
-    "agg_rank": 15.0,
-    "rank_change": 0
+    "agg_rank": 14.0,
+    "rank_change": 1
   },
   {
-    "rank": 16,
+    "rank": 15,
     "name": "Tennessee Titans",
     "team": "TEN",
     "position": "DST",
-    "position_rank": "DST16",
+    "position_rank": "DST15",
     "bye": "9",
     "headshot_url": "",
     "injury_status": "",
@@ -508,8 +476,40 @@
     "sleeper_id": null,
     "fp_id": 8300,
     "tff_rank": null,
+    "agg_rank": 15.0,
+    "rank_change": 1
+  },
+  {
+    "rank": 16,
+    "name": "Green Bay Packers",
+    "team": "GB",
+    "position": "DST",
+    "position_rank": "DST16",
+    "bye": "11",
+    "headshot_url": "",
+    "injury_status": "",
+    "player_status": "",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": null,
+    "fp_id": 8110,
+    "tff_rank": null,
     "agg_rank": 16.0,
-    "rank_change": 0
+    "rank_change": -2
   },
   {
     "rank": 17,
@@ -961,42 +961,10 @@
   },
   {
     "rank": 31,
-    "name": "Miami Dolphins",
-    "team": "MIA",
-    "position": "DST",
-    "position_rank": "DST31",
-    "bye": "6",
-    "headshot_url": "",
-    "injury_status": "",
-    "player_status": "",
-    "ecr": {
-      "avg": null,
-      "best": null,
-      "worst": null,
-      "std_dev": null,
-      "ecr_vs_adp": null
-    },
-    "adp": {
-      "overall": null,
-      "espn": null,
-      "yahoo": null,
-      "nfl": null,
-      "cbs": null,
-      "sleeper": null
-    },
-    "news": [],
-    "sleeper_id": null,
-    "fp_id": 8160,
-    "tff_rank": null,
-    "agg_rank": 31.0,
-    "rank_change": 0
-  },
-  {
-    "rank": 32,
     "name": "Philadelphia Eagles",
     "team": "PHI",
     "position": "DST",
-    "position_rank": "DST32",
+    "position_rank": "DST31",
     "bye": "10",
     "headshot_url": "",
     "injury_status": "",
@@ -1020,7 +988,39 @@
     "sleeper_id": null,
     "fp_id": 8230,
     "tff_rank": null,
+    "agg_rank": 31.0,
+    "rank_change": 1
+  },
+  {
+    "rank": 32,
+    "name": "Miami Dolphins",
+    "team": "MIA",
+    "position": "DST",
+    "position_rank": "DST32",
+    "bye": "6",
+    "headshot_url": "",
+    "injury_status": "",
+    "player_status": "",
+    "ecr": {
+      "avg": null,
+      "best": null,
+      "worst": null,
+      "std_dev": null,
+      "ecr_vs_adp": null
+    },
+    "adp": {
+      "overall": null,
+      "espn": null,
+      "yahoo": null,
+      "nfl": null,
+      "cbs": null,
+      "sleeper": null
+    },
+    "news": [],
+    "sleeper_id": null,
+    "fp_id": 8160,
+    "tff_rank": null,
     "agg_rank": 32.0,
-    "rank_change": 0
+    "rank_change": -1
   }
 ]
